@@ -20,21 +20,12 @@ While at the moment Capcom was developing vertically scrolling shooters, U.N.Squ
 ![Boss Fight](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse4.mm.bing.net%2Fth%3Fid%3DOIP.7dT0Rr_atcPSjAtv-WgQigHaGe%26pid%3DApi&f=1)
 
 ## Team Members
-_Alejandro Ávila (**Omicrxn**)_:
-* Programmer and Management.
-* Github: [Omicrxn](https://github.com/Omicrxn).
-
-_Bosco Barber_:
-* Programmer.
-*  Github: [boscobarberesbert](https://github.com/boscobarberesbert)
-
-_Carles López (**Carlesli**)_:
-* Art & Design
-* Github: [Carlesli](https://github.com/carlesli)
-
-_Yeray Tarifa (**Yeraytm**)_:
-* QA
-* Github: [Yeraytm](https://github.com/yeraytm)
+|NAME|ROLE|GITHUB|
+|----|----|------|
+|Alejandro Ávila (**Omicrxn**)|Programmer and Management|[Omicrxn](https://github.com/Omicrxn)|
+|Bosco Barber|Programmer|[boscobarberesbert](https://github.com/boscobarberesbert)|
+|Carles López (**Carlesli**)|Art & Design|[Carlesli](https://github.com/carlesli)|
+|Yeray Tarifa (**Yeraytm**)|QA|[Yeraytm](https://github.com/yeraytm)
 ## Index
 
 [Art]
