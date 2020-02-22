@@ -16,6 +16,17 @@ While at the moment Capcom was developing vertically scrolling shooters, U.N.Squ
 
 # Team Members
 _Alejandro Ávila (**Omicrxn**)_:
-* Programmer and Designer.
-* Github: [Omicrxn](https://github.com/Omicrxn)
-_Bosco Barber (**_
+* Programmer and Management.
+* Github: [Omicrxn](https://github.com/Omicrxn).
+
+_Bosco Barber_:
+* Programmer.
+*  Github: [boscobarberesbert](https://github.com/boscobarberesbert)
+
+_Carles López (**Carlesli**)_:
+* Art & Design
+* Github: [Carlesli](https://github.com/carlesli)
+
+_Yeray Tarifa (**Yeraytm**)_:
+* QA
+* Github: [Yeraytm](https://github.com/yeraytm)
