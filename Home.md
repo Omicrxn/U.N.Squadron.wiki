@@ -28,7 +28,7 @@ While at the moment Capcom was developing vertically scrolling shooters, U.N.Squ
 |Yeray Tarifa (**Yeraytm**)|QA|[Yeraytm](https://github.com/yeraytm)
 ## Index
 * [General Analysis](https://github.com/Omicrxn/U.N.Squadron/wiki/General-Analysis)
+* [UI](https://github.com/Omicrxn/U.N.Squadron/wiki/Ui)
 * [Art](https://github.com/Omicrxn/U.N.Squadron/wiki/Art)
 * [Design](https://github.com/Omicrxn/U.N.Squadron/wiki/Design)
 * [Audio](https://github.com/Omicrxn/U.N.Squadron/wiki/Audio)
-* [UI](https://github.com/Omicrxn/U.N.Squadron/wiki/Ui)
