@@ -1,5 +1,5 @@
 ## The Game
 
-# Technical Profile
+## Technical Profile
 
-# History of the game
+## History of the game
