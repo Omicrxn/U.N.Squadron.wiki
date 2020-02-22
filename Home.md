@@ -1,11 +1,12 @@
+# B.A.T.L Studios
+## Team Logo
+## Team Photo
 # U.N.Squadron
 
 ![Logo UNSQUADRON](https://external-content.duckduckgo.com/iu/?u=http%3A%2F%2Ffc05.deviantart.net%2Ffs70%2Ff%2F2011%2F364%2F0%2Fb%2Farea_88_emblem_by_henryme-d4kpe62.jpg&f=1&nofb=1)
 
-# Index
 
-[Art]
-
+## Description
 U.N.SQUADRON was developed and published by Capcom on December 31, 1989. Initially it was developed for the arcade of the same company, the CPS arcade, but it was later launched for the Super NES and Sinclair ZX Spectrum on 1991. It was known in Japan as Area 88 since the game was based on the manga Area 88 created by Kaoru Shintani. It has a secuel game named Carrier Air Wing (U.S.Navy in Japan) which was released in 1990 for the CP system arcade.
 
 ![CPS arcade](https://www.arcade-museum.com/images/122/1228931605.jpg)
@@ -18,7 +19,7 @@ While at the moment Capcom was developing vertically scrolling shooters, U.N.Squ
 ![Airplane Selection Screen](https://external-content.duckduckgo.com/iu/?u=http%3A%2F%2Fimages.nintendolife.com%2Fscreenshots%2F24626%2F300x.jpg&f=1&nofb=1)
 ![Boss Fight](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse4.mm.bing.net%2Fth%3Fid%3DOIP.7dT0Rr_atcPSjAtv-WgQigHaGe%26pid%3DApi&f=1)
 
-# Team Members
+## Team Members
 _Alejandro Ávila (**Omicrxn**)_:
 * Programmer and Management.
 * Github: [Omicrxn](https://github.com/Omicrxn).
@@ -34,3 +35,6 @@ _Carles López (**Carlesli**)_:
 _Yeray Tarifa (**Yeraytm**)_:
 * QA
 * Github: [Yeraytm](https://github.com/yeraytm)
+## Index
+
+[Art]
