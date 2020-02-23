@@ -6,5 +6,7 @@ The game is a typical side scrolling shooter, going against the trend of Capcom'
 
 The player can choose between three mercenary pilots: Shin Kazama, Mickey Simon, and Greg Gates. Each pilot flies a specific plane and has slightly different capabilities.
 
+![U.N. Squadron Player selection](https://upload.wikimedia.org/wikipedia/en/0/01/UN_Squadron_%28character_selection%29.png)
+
 The game was converted to the Super Nintendo Entertainment System and Super Famicom in 1991. Unlike in the arcade version, each pilot can use a range of planes. All pilots start out with $3000 and the basic F8 Crusader, and can buy other aircraft and weapons as they progress.
 ## Controls
