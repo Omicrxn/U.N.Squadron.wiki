@@ -1,4 +1,5 @@
 ## Narrative Structure
+Shin Kazama is engaged to his girlfriend, Ryoko Tsugumo, and is on the verge of graduating flight school. He has dreams of becoming an airline pilot for his fiancée's father's airline corporation, but one night in Paris, his backstabbing false friend Satoru Kanzaki takes him to a bar and has him get drunk enough to trick him into joining the Asran military, where he must serve for 3 years, so that Satoru may take his place as the top pilot of Yamato Airlines and Ryoko's fiancé. And now there's only three ways he can get out: 1. He can serve his three year term, 2. He can buy his way out by earning $1,000,000 from destroying enemies, or 3. He can desert, which is considered a federal crime in Asran. In the fight against Project 4, Shin is joined by two pilots, Mickey Simon and Greg Gates.
 ## Level Analysis
 ## Gameplay
 ## Controls
