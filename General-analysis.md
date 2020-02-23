@@ -6,6 +6,16 @@ The game is a typical side scrolling shooter, going against the trend of other C
 The player can choose between three mercenary pilots: Shin Kazama, Mickey Simon, and Greg Gates. Each pilot flies a specific plane and has slightly different capabilities.
 
 In the Super NES version, each pilot can use a range of planes. All pilots start out with $3000 and the basic F8 Crusader, and can buy other aircraft and weapons as they progress.
+
+Capcom director Yoshiki Okamoto commented that the game was part of a broader strategy of Capcom at the time to appeal to a wider audience by using established characters from other media, as their original characters could be too niche. In addition to Area 88, he cited games based on Willow and Destiny of an Emperor as part of this strategy.
+
+Area 88 was ported to the home console Super Nintendo and released in Japan on July 26 1991. In America and Europe it was re-titled UN Squadron.
+
+Upon release, the Japanese gaming publication Weekly Famitsu gave the Super Famicom (Super Nintendo) version a 28 out of 40 score.
+
+IGN ranked U.N. Squadron 37th on its "Top 100 Super Nintendo Games" list, which made it the highest ranking side scroller shooter game on that list.
+
+Entertainment Weekly gave the Super Nintendo version of the game an A, and picked the game as the #12 greatest game available in 1991.
 ## Technical Profile
 
 ## History of the game
