@@ -1,4 +1,4 @@
-# B.A.T.L Studios
+# B.A.T.L. Studios
 ## Team Logo
 ## Team Photo
 # U.N.Squadron
