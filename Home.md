@@ -1,7 +1,7 @@
 # B.A.T.L. Studios
 ## Team Logo
 ## Team Photo
-# U.N.Squadron
+# U.N. Squadron
 
 ![Logo UNSQUADRON](https://external-content.duckduckgo.com/iu/?u=http%3A%2F%2Ffc05.deviantart.net%2Ffs70%2Ff%2F2011%2F364%2F0%2Fb%2Farea_88_emblem_by_henryme-d4kpe62.jpg&f=1&nofb=1)
 
