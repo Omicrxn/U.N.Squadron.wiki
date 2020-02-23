@@ -20,3 +20,5 @@ Upon release, the Japanese gaming publication Weekly Famitsu gave the Super Fami
 IGN ranked U.N. Squadron 37th on its "Top 100 Super Nintendo Games" list, which made it the highest ranking side scroller shooter game on that list.
 
 Entertainment Weekly gave the Super Nintendo version of the game an A, and picked the game as the #12 greatest game available in 1991.
+
+This game was ported to many 8 bits and 16 bits home computers like: Amstrad CPC, Amiga, Atari St by Tiertex and publised in Europe by U.S. Gold.
