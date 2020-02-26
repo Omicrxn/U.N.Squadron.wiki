@@ -31,7 +31,7 @@ After choosing the fighter we want, the shopkeeper will ask us for a confirmatio
 ![Fighter selection 2](https://user-images.githubusercontent.com/59050279/75359360-94add800-58b4-11ea-82fe-79f52cf286ca.jpg)
 
 ## Weapons selection 1
-The next step before starting the game is the weapon selection. It goes exactly like the fighter selection (in terms of money) but with one difference: we don't necessarily have to choose one each time we start a game/level. Like I've already explained with the fighters, we will be able to buy more advanced or less advanced weapons depending on the money, and depending on the weapon we are looking at, the shopkeeper will tell us if we are able or not to buy the weapon (although the locked weapons are very clear because they appear in a darker way).
+The next step before starting the game is the weapon selection. It goes exactly like the fighter selection (in terms of money) but with one difference: we don't necessarily have to choose one each time we start a game/level. Like I've already explained with the fighters, we will be able to buy more advanced or less advanced weapons depending on the money. Depending on the weapon we are looking at, the shopkeeper will tell us if we are able or not to buy it (although the locked weapons are very clear because they appear in a darker way).
 
 ![Weapons selection 1](https://user-images.githubusercontent.com/59050279/75359395-a1cac700-58b4-11ea-9f0c-51ecde753760.jpg)
 
