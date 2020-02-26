@@ -1,6 +1,6 @@
 # Menu Workflow
 ## Title screen
-Starting from the title screen, we can clearly see the logo of the videogame, with its typography and an unicorn as its symbol. In here, we have two options to choose: GAME START and OPTION MODE.
+Starting from the title screen, we can clearly see the logo of the video game, with its typography and an unicorn as its symbol. In here, we have two options to choose: GAME START and OPTION MODE.
 
 ![Title screen](https://user-images.githubusercontent.com/59050279/75387595-dd30ba00-58e3-11ea-87ca-3c276de7f036.jpg)
 ## Option Mode
