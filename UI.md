@@ -85,44 +85,10 @@ Although that, if we die during the last opportunity, the game will definetly en
 
 ![Game over 2](https://user-images.githubusercontent.com/59050279/75360014-78f70180-58b5-11ea-8fd8-d149120da909.jpg)
 # HUD Analysis
-## In-game Image
+## In-game image
 To do the HUD analysis, because of the fact that we didn't find the spritesheet of it, we took an image from a gameplay and through Photoshop we started extracting the different parts of it.
 
-![In-game Image](https://user-images.githubusercontent.com/59050279/75380334-23335100-58d7-11ea-9dc6-c483ee47d179.png)
+
 ## Full HUD
 As you can see, we deleted all the elements of the gameplay except the HUD (the landscape, the fighter, the enemies, the bullets, etc.), and to explain each part of it, we have saved the different parts separately, but always mantaining the position on the screen.
-
-![Full HUD](https://user-images.githubusercontent.com/59050279/75380019-9be5dd80-58d6-11ea-9f4e-fe61b4f16373.png)
-## 1. Score
-The amount of points accumulated in your career.
-
-![Score](https://user-images.githubusercontent.com/59050279/75380024-a0aa9180-58d6-11ea-9210-10533f2a9e89.png)
-## 2. Level
-This indicates the power level of your Vulcan Cannon.
-
-![Level](https://user-images.githubusercontent.com/59050279/75380033-a43e1880-58d6-11ea-974d-10fe8ad0a3e9.png)
-## 3. Pow & 4. Total
-Pow is the number of Power-Ups needed to increase your Vulcan Cannon Level. Total is the number of Power-Ups you have collected.
-
-![Pow   Total](https://user-images.githubusercontent.com/59050279/75380061-ac965380-58d6-11ea-92fe-73af470bd150.png)
-## 5. Dollars
-This shows the ammount of money in your flight account.
-
-![Dollars](https://user-images.githubusercontent.com/59050279/75380102-bae46f80-58d6-11ea-893b-d529fc4bcf61.png)
-## 6. Fuel
-This gauge shows the amount of fuel left. When you are hit by an enemy, your aircraft will lose fuel and DANGER will flash on the screen. If you're hit while Danger is still flashing on the screen, your aircraft will explode.
-
-![Fuel](https://user-images.githubusercontent.com/59050279/75380110-bf108d00-58d6-11ea-9b55-e2d3b4edbb3a.png)
-## 7. Special Weapons
-This indicates the active special weapon and the amount of shots left.
-
-![Special Weapons](https://user-images.githubusercontent.com/59050279/75380128-c59f0480-58d6-11ea-86a0-1fa65189beb1.png)
-## 8. Helmets
-The number of times you can be shot down.
-
-![Helmets](https://user-images.githubusercontent.com/59050279/75380178-d8b1d480-58d6-11ea-93f0-1e3aecd28430.png)
-## 9. Character
-A picture of your character that changes during the game depending on the situation. For instance if the character is being shot, here will appear a pain face.
-
-![Character](https://user-images.githubusercontent.com/59050279/75380199-df404c00-58d6-11ea-9442-b28e6f4f1924.png)
 # UI elements spritesheet
