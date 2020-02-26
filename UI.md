@@ -84,5 +84,35 @@ If we die, don't worry, we will be able to resurrect (CONTINUE) up to 3 times.
 Although that, if we die during the last opportunity, the game will definetly end. GAME OVER...
 
 ![Game over 2](https://user-images.githubusercontent.com/59050279/75360014-78f70180-58b5-11ea-8fd8-d149120da909.jpg)
+
 # HUD Analysis
+## In-game image
+![HUD image](https://user-images.githubusercontent.com/59050279/75360528-3e419900-58b6-11ea-8280-0cd68fce9dec.png)
+
+## Full HUD
+![Full HUD](https://user-images.githubusercontent.com/59050279/75360538-46013d80-58b6-11ea-9947-9792cf69ab5c.png)
+
+## Score
+![Score](https://user-images.githubusercontent.com/59050279/75360582-56191d00-58b6-11ea-8a60-4b3a87b155de.png)
+
+## Character
+![Character](https://user-images.githubusercontent.com/59050279/75360616-629d7580-58b6-11ea-828c-50989ac2d1f7.png)
+
+## Level
+![Level](https://user-images.githubusercontent.com/59050279/75360643-6cbf7400-58b6-11ea-8469-341aa03008ae.png)
+
+## Money
+![Money](https://user-images.githubusercontent.com/59050279/75360676-734deb80-58b6-11ea-8e95-255863330091.png)
+
+## POW & Total
+![POW   Total](https://user-images.githubusercontent.com/59050279/75360712-7f39ad80-58b6-11ea-8af7-85c680154758.png)
+
+## Lifes
+![Lifes](https://user-images.githubusercontent.com/59050279/75360862-b0b27900-58b6-11ea-8019-778040e18eb0.png)
+
+## Life bar
+![Life bar](https://user-images.githubusercontent.com/59050279/75360905-be67fe80-58b6-11ea-965a-1a3b39a09bc9.png)
+
+## Bomb
+![Bomb](https://user-images.githubusercontent.com/59050279/75360931-c7f16680-58b6-11ea-8aea-7c4df2f781fc.png)
 # UI elements spritesheet
