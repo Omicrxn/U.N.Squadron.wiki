@@ -25,7 +25,7 @@ GETTING STARTED
 3. Once you begin the game, you will be asked to select your character. Press the Control Pad left or right to highlight the character of your choice and press the B button. Choose your mission, jump in the cockpit and get ready to go ballistic!
 4. To end the game at any time, simply turn off the power on your Super Nintendo Entertainment System.
 
-CONTROLLING THE AIRCRAFT
+CONTROLLING THE AIRCRAFT (IN SNES)
 
 |TO DO THIS:|DO THIS:|
 |-----------|--------|
@@ -35,6 +35,7 @@ CONTROLLING THE AIRCRAFT
 |Change the Special Weapon.|Press the X button.|
 |To Pause the Game.|Press the START button.|
 
+RECOMMENDABLE CONTROLS FOR PC (COMPARISON)
 |Control|Keyboard|Gamepad|
 |-------|--------|-------|
 |Up|Up|Up|
