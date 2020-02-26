@@ -38,3 +38,18 @@ Fire the Active Special Weapon. - Press the B button.
 Change the Special Weapon. - Press the X button.
 
 To Pause the Game. - Press the START button.
+
+|Control|Keyboard|Gamepad|
+|-------|--------|-------|
+|Up|Up|Up|
+|Down|Down|Down|
+|Left|Left|Left|
+|Right|Right|Right|
+|Start|Enter|Start|
+|Select|Shift|Select|
+|Y|Z|X|
+|B|X|A|
+|A|C|B|
+|X|S|Y|
+|L|A|L1|
+|R|D|R1|
