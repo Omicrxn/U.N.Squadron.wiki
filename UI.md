@@ -38,7 +38,7 @@ After the briefing is over, we will head to the hangar for a preflight inspectio
 
 ![Target area selection 3](https://user-images.githubusercontent.com/59050279/75387778-1d903800-58e4-11ea-8475-29b62bcc79bc.jpg)
 ## Fighter selection 1
-After choosing the target area, we will have to choose our fighter. We will see a kind of shopkeeper that for the decoration we suppose is located in a kind of hangar or a weapon warehouse. When we walk into the hangar, we'll be greated by our crew chief, McCoy. We will need to use our control pad to move the brackets around the fighter we wish to use and then press the we B button. Depending on the level we are and the money that we have earned in each of them, we will be able to buy more advanced or less advanced fighters; although that, we will always have the possibility to choose the "F8E Crusader", that is available in level one and hasn't got any cost. If a fighter is locked, we will clearly see it because it will appear in a darker way than the others. It should be noted that on the top to the left side of the screen we will also have the face of our character, and below the available money.
+After choosing the target area, we will have to choose our fighter. We will see a kind of shopkeeper that for the decoration we suppose is located in a kind of hangar or a weapon warehouse. When we walk into the hangar, we will be greated by our crew chief, McCoy. We will need to use our control pad to move the brackets around the fighter we wish to use and then press the we B button. Depending on the level we are and the money that we have earned in each of them, we will be able to buy more advanced or less advanced fighters; although that, we will always have the possibility to choose the "F8E Crusader", that is available in level one and hasn't got any cost. If a fighter is locked, we will clearly see it because it will appear in a darker way than the others. It should be noted that on the top to the left side of the screen we will also have the face of our character, and below the available money.
 
 ![Fighter selection 1](https://user-images.githubusercontent.com/59050279/75387788-22ed8280-58e4-11ea-83fe-e73b87a34efa.jpg)
 ## Fighter selection 2
@@ -47,7 +47,7 @@ After choosing the fighter we want, the shopkeeper will ask us for a confirmatio
 ![Fighter selection 2](https://user-images.githubusercontent.com/59050279/75387814-2da81780-58e4-11ea-8945-69b191dfebc1.jpg)
 ## Weapons selection 1
 After we have completed the preflight inspection of our aircraft, McCoy will sell us any special weapons we wish to purchase and we press the B button. We can also press the button again if we wish to return the item.
-So, the next step before starting the game is the weapon selection. It goes exactly like the fighter selection (in terms of money) but with one difference: we don't necessarily have to choose one each time we start a game/level. Like I have already explained with the fighters, we will be able to buy more advanced or less advanced weapons depending on the money. Depending on the weapon we are looking at, the shopkeeper will tell us if we are able to buy it or not (although the locked weapons are very clear because they appear in a darker way).
+So, the next step before starting the game is the weapon selection. It goes exactly like the fighter selection (in terms of money) but with one difference: we do not necessarily have to choose one each time we start a game/level. Like I have already explained with the fighters, we will be able to buy more advanced or less advanced weapons depending on the money. Depending on the weapon we are looking at, the shopkeeper will tell us if we are able to buy it or not (although the locked weapons are very clear because they appear in a darker way).
 
 ![Weapons selection 1](https://user-images.githubusercontent.com/59050279/75387837-37ca1600-58e4-11ea-9ba9-0e2c5fa18832.jpg)
 ## Weapons selection 2
@@ -80,7 +80,7 @@ Although that, if we die during the last opportunity, the game will definetly en
 ![Game over 2](https://user-images.githubusercontent.com/59050279/75387965-6d6eff00-58e4-11ea-871f-5ddfc1ffba08.jpg)
 # HUD Analysis
 ## In-game image
-To do the HUD analysis, because of the fact that we didn't find the spritesheet of it, we took an image from a gameplay and through Photoshop we started extracting the different parts of it.
+To do the HUD analysis, because of the fact that we did not find the spritesheet of it, we took an image from a gameplay and through Photoshop we started extracting the different parts of it.
 
 ![In-game image](https://user-images.githubusercontent.com/59050279/75388108-b3c45e00-58e4-11ea-8954-9faf84c39d5d.png)
 ## Full HUD
@@ -112,11 +112,11 @@ This indicates the active special weapon (in this case a bomb) and the amount of
 
 ![Special Weapons](https://user-images.githubusercontent.com/59050279/75388200-de161b80-58e4-11ea-953f-4f51de9a5337.png)
 ## 8. Helmets
-The number of times we can be shot down before losing the game. Each game we can die three times. Remember that we can lose a game (with three lifes each one) and resurrect up to three times. To make it clear, if we lose the third line of the third game it's GAME OVER.
+The number of times we can be shot down before losing the game. Each game we can die three times. Remember that we can lose a game (with three lifes each one) and resurrect up to three times. To make it clear, if we lose the third line of the third game it is GAME OVER.
 
 ![Helmets](https://user-images.githubusercontent.com/59050279/75388240-eb330a80-58e4-11ea-9041-db009ebd224e.png)
 ## 9. Character
-Near the score we find a picture of the character we have selected. A very important fact is that this picture changes simulating the reaction of the character to the situation. For instance, if it's hit by a missile, the face of the character turns into a pain face.
+Near the score we find a picture of the character we have selected. A very important fact is that this picture changes simulating the reaction of the character to the situation. For instance, if it is hit by a missile, the face of the character turns into a pain face.
 
 ![Character](https://user-images.githubusercontent.com/59050279/75388254-eff7be80-58e4-11ea-993f-9b08623b4023.png)
 # UI elements spritesheet
