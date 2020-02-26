@@ -1,5 +1,6 @@
 ## Menu Workflow
-## Start: Starting from the start screen, we can clearly see the logo of the videogame, with its typography and an unicorn as its symbol. In here, we have two options to choose: Game start and Option mode.
+## Start: 
+Starting from the start screen, we can clearly see the logo of the videogame, with its typography and an unicorn as its symbol. In here, we have two options to choose: Game start and Option mode.
 ![Start](https://user-images.githubusercontent.com/59050279/75359148-439de400-58b4-11ea-9806-4c6e986d7df1.jpg)
 
 ## Option mode: If we go into option mode
