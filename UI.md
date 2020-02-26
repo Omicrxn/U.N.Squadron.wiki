@@ -26,7 +26,7 @@ Just after choosing our player, we will have to choose our fighter. We will see 
 ![Fighter selection 1](https://user-images.githubusercontent.com/59050279/75359328-8c559d00-58b4-11ea-80e9-15ae73e0242c.jpg)
 
 ## Fighter selection 2
-After choosing the fighter we want, the shopkeeper will ask us for a confirmation. It should be noted that during the confirmation we will have a bigger image on the bottom to the right side of the screen in which we will be able to see better the fighter we are looking at.
+After choosing the fighter we want, the shopkeeper will ask us for a confirmation. It should be noted that during the confirmation we will have a bigger image on the bottom to the right side of the screen in which we will be able to see better the fighter we are buying.
 
 ![Fighter selection 2](https://user-images.githubusercontent.com/59050279/75359360-94add800-58b4-11ea-82fe-79f52cf286ca.jpg)
 
