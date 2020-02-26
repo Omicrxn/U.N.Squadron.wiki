@@ -32,10 +32,12 @@ After choosing the fighter we want, the shopkeeper will ask us for a confirmatio
 
 ## Weapons selection 1
 The next step before starting the game is the weapon selection. It goes exactly like the fighter selection (in terms of money) but with one difference: we don't necessarily have to choose one each time we start a game/level. Like I've already explained with the fighters, we will be able to buy more advanced more advanced or less advanced weapons depending on the money, and depending on the weapon we are looking at, the shopkeeper will tell us if we are able or not to buy the weapon (although the locked weapons are very clear because they appear in a darker way).
+
 ![Weapons selection 1](https://user-images.githubusercontent.com/59050279/75359395-a1cac700-58b4-11ea-9f0c-51ecde753760.jpg)
 
 ## Weapons selection 2
 The shopkeeper is a grateful person XD.
+
 ![Weapons selection 2](https://user-images.githubusercontent.com/59050279/75359435-b0b17980-58b4-11ea-9880-3cf2b075da35.jpg)
 
 ## Weapons selection 3
@@ -70,14 +72,17 @@ Depending on the levels that we have lost, the selection of the target area will
 
 ## In-game
 After the selection of the target area we will enter the battlefield.
+
 ![In-game](https://user-images.githubusercontent.com/59050279/75361343-74334d00-58b7-11ea-9739-18b825e82d8c.jpg)
 
 ## Game over 1 (Continue)
 If we die, don't worry, we will be able to resurrect (CONTINUE) up to 3 times.
+
 ![Game over 1 (Continue)](https://user-images.githubusercontent.com/59050279/75359955-6aa8e580-58b5-11ea-8ad3-2c455e9a0a55.jpg)
 
 ## Game over 2
 Although that, if we die during the last opportunity, the game will definetly end. GAME OVER...
+
 ![Game over 2](https://user-images.githubusercontent.com/59050279/75360014-78f70180-58b5-11ea-8fd8-d149120da909.jpg)
 # HUD Analysis
 # UI elements spritesheet
