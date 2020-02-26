@@ -17,6 +17,7 @@ GETTING STARTED
 4. To end the game at any time, simply turn off the power on your Super Nintendo Entertainment System.
 
 CONTROLLING THE AIRCRAFT
+
 TO DO THIS: - DO THIS:
 Fly your Aircraft in any direction. - Press the control pad left, right, up or down.
 Fire the Vulcan Cannon. - Press the Y button.
