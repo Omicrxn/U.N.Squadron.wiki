@@ -1,24 +1,33 @@
 ## Menu Workflow
-## Start: 
+## Start
 Starting from the start screen, we can clearly see the logo of the videogame, with its typography and an unicorn as its symbol. In here, we have two options to choose: Game start and Option mode.
+
 ![Start](https://user-images.githubusercontent.com/59050279/75359148-439de400-58b4-11ea-9806-4c6e986d7df1.jpg)
 
-## Option mode: If we go into option mode
+## Option mode
+If we go into option mode, we have another screen, now with the shape of the unicorn and different sections. In the first one we can select the game level, the second one is for the player to manage the control pad and in the last one we can select the sound mode of the game.
+
 ![Option mode](https://user-images.githubusercontent.com/59050279/75363834-fa04c780-58ba-11ea-81de-bf402d89a4c0.jpg)
 
-## Player selection 1:
+## Player selection 1
+If we choose "Game start", we will get into the player selection. We will be able to choose between three different players. Before to choose, we will be able to see the description of each of them, which is based on the story (in another section of the wiki).
+
 ![Player selection 1](https://user-images.githubusercontent.com/59050279/75359225-65976680-58b4-11ea-877f-4f586de569dd.jpg)
 
-## Player selection 2:
+## Player selection 2
 ![Player selection 2](https://user-images.githubusercontent.com/59050279/75359258-70ea9200-58b4-11ea-817a-545c2f3607d0.jpg)
 
-## Player selection 3:
+## Player selection 3
 ![Player selection 3](https://user-images.githubusercontent.com/59050279/75359273-79db6380-58b4-11ea-862d-b37d4c06de74.jpg)
 
-## Fighter selection 1:
+## Fighter selection 1
+Just after choosing our player, we will have to choose our fighter. We will see a kind of shopkeeper that for the decoration we suppose is located in a kind of hangar or a weapon warehouse. Depending on the level we are and the money that we have earned in each of them, we will be able to buy more advanced or less advanced fighters; although that we will also have the possibility to choose the "F8E", that is available in level one and hasn't got any cost. It should be noted that during the selection we will have a bigger image on the right side of the screen in which we will be able to see better the fighter we are looking at. On the left we will also have the face of our character and below the available money.
+
 ![Fighter selection 1](https://user-images.githubusercontent.com/59050279/75359328-8c559d00-58b4-11ea-80e9-15ae73e0242c.jpg)
 
-## Fighter selection 2:
+## Fighter selection 2
+After choosing the fighter we want, the shopkeeper will ask us for a confirmation.
+
 ![Fighter selection 2](https://user-images.githubusercontent.com/59050279/75359360-94add800-58b4-11ea-82fe-79f52cf286ca.jpg)
 
 ## Weapons selection 1:
