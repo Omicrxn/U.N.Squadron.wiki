@@ -84,8 +84,6 @@ If we die, don't worry, we will be able to resurrect (CONTINUE) up to 3 times.
 Although that, if we die during the last opportunity, the game will definetly end. GAME OVER...
 
 ![Game over 2](https://user-images.githubusercontent.com/59050279/75360014-78f70180-58b5-11ea-8fd8-d149120da909.jpg)
-
-
 # HUD Analysis
 ## In-game image
 To do the HUD analysis, because of the fact that we didn't find the spritesheet of it, we took an image from a gameplay and through Photoshop we started extracting the different parts of it.
@@ -134,6 +132,4 @@ The life bar represents the life left. Each time we consume a life bar we die, a
 The number of bombs left that we can shot. During the game several bombs are given to us, but although that, it's important not to lose concentration and be careful with the waste of bombs.
 
 ![Bomb](https://user-images.githubusercontent.com/59050279/75360931-c7f16680-58b6-11ea-8aea-7c4df2f781fc.png)
-
-
 # UI elements spritesheet
