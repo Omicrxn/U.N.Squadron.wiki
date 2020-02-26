@@ -1,4 +1,4 @@
-## Menu Workflow
+# Menu Workflow
 ## Start
 Starting from the start screen, we can clearly see the logo of the videogame, with its typography and an unicorn as its symbol. In here, we have two options to choose: Game start and Option mode.
 
@@ -62,5 +62,5 @@ After choosing the fighter we want, the shopkeeper will ask us for a confirmatio
 
 ## Game over 2:
 ![Game over 2](https://user-images.githubusercontent.com/59050279/75360014-78f70180-58b5-11ea-8fd8-d149120da909.jpg)
-## HUD Analysis
-## UI elements spritesheet
+# HUD Analysis
+# UI elements spritesheet
