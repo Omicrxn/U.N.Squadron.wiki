@@ -88,7 +88,48 @@ Although that, if we die during the last opportunity, the game will definetly en
 ## In-game image
 To do the HUD analysis, because of the fact that we didn't find the spritesheet of it, we took an image from a gameplay and through Photoshop we started extracting the different parts of it.
 
+![HUD image](https://user-images.githubusercontent.com/59050279/75360528-3e419900-58b6-11ea-8280-0cd68fce9dec.png)
 
 ## Full HUD
 As you can see, we deleted all the elements of the gameplay except the HUD (the landscape, the fighter, the enemies, the bullets, etc.), and to explain each part of it, we have saved the different parts separately, but always mantaining the position on the screen.
+
+![Full HUD](https://user-images.githubusercontent.com/59050279/75360538-46013d80-58b6-11ea-9947-9792cf69ab5c.png)
+
+## Score
+The score tells us the amount of points that we have accumulated. We earn points killing enemies during the levels.
+![Score](https://user-images.githubusercontent.com/59050279/75360582-56191d00-58b6-11ea-8a60-4b3a87b155de.png)
+
+## Character
+Near the score we find a picture of the character we have selected. A very important fact is that this pictures change simulating the reaction of the character to the situation. For instance if the character is hit by a missile, the face of the character turns into a pain face.
+
+![Character](https://user-images.githubusercontent.com/59050279/75360616-629d7580-58b6-11ea-828c-50989ac2d1f7.png)
+
+## Level
+The level does not have much to explain. It is the number of levels or stages that we have overcome.
+
+![Level](https://user-images.githubusercontent.com/59050279/75360643-6cbf7400-58b6-11ea-8469-341aa03008ae.png)
+
+## Money
+The current amount of money that we have. Like I have already explained before, the money goes up or down depending on the enemies we kill and the levels we pass.
+
+![Money](https://user-images.githubusercontent.com/59050279/75360676-734deb80-58b6-11ea-8e95-255863330091.png)
+
+## POW & Total
+During the game and killing enemies, different bonus of power are given to us. The POW is the amount of power that we have at that specific moment. The total is the number of helicopters that we have exploded.
+
+![POW   Total](https://user-images.githubusercontent.com/59050279/75360712-7f39ad80-58b6-11ea-8af7-85c680154758.png)
+
+## Lifes
+The number of lifes left before losing the game. Each game we can die three times. Remember that we can lose a game (with three lifes each one) and resurrect up to three times. To make it clear, if we lose the third line of the third game it's GAME OVER.
+
+![Lifes](https://user-images.githubusercontent.com/59050279/75360862-b0b27900-58b6-11ea-8019-778040e18eb0.png)
+
+## Life bar
+The life bar represents the life left. Each time we consume a life bar we die, and consequently, we lose a life.
+![Life bar](https://user-images.githubusercontent.com/59050279/75360905-be67fe80-58b6-11ea-965a-1a3b39a09bc9.png)
+
+## Bomb
+The number of bombs left that we can shot. During the game several bombs are given to us, but although that, it's important not to lose concentration and be careful with the waste of bombs.
+
+![Bomb](https://user-images.githubusercontent.com/59050279/75360931-c7f16680-58b6-11ea-8aea-7c4df2f781fc.png)
 # UI elements spritesheet
