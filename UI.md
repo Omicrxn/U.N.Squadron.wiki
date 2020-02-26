@@ -7,6 +7,18 @@ Starting from the start screen, we can clearly see the logo of the videogame, wi
 ## Option mode
 If we go into the option mode, we have another screen, now with the shape of the unicorn and different sections. In the first one, we can select the game level; the second one is for the player to manage the control pad and in the third one we can select the sound mode of the game. Finally, we have one last button ("EXIT") to turn back to the start screen.
 
+## Target area selection 1
+At this point, we will have to choose the target area. We will see a map with the different target areas and the enemies scattered around the map.
+
+
+
+## Target area selection 2
+In this screen we will also see our manager that through a text will summarize very briefly the purpose of the battle.
+
+
+
+## Target area selection 3
+Depending on the levels that we have lost, the selection of the target area will turn red and our manager will warn us of the situation.
 
 
 ## Player selection 1
@@ -54,21 +66,6 @@ Finally, to exit the weapons selection menu we just have to press the last butto
 
 
 
-## Target area selection 1
-At this point, we will have to choose the target area. We will see a map with the different target areas and the enemies scattered around the map.
-
-
-
-## Target area selection 2
-In this screen we will also see our manager that through a text will summarize very briefly the purpose of the battle.
-
-
-
-## Target area selection 3
-Depending on the levels that we have lost, the selection of the target area will turn red and our manager will warn us of the situation.
-
-
-
 ## In-game
 After the selection of the target area we will enter the battlefield.
 
@@ -87,48 +84,31 @@ Although that, if we die during the last opportunity, the game will definetly en
 ## In-game image
 To do the HUD analysis, because of the fact that we didn't find the spritesheet of it, we took an image from a gameplay and through Photoshop we started extracting the different parts of it.
 
-
-
 ## Full HUD
 As you can see, we deleted all the elements of the gameplay except the HUD (the landscape, the fighter, the enemies, the bullets, etc.), and to explain each part of it, we have saved the different parts separately, but always mantaining the position on the screen.
 
-
-
-## Score
+## 1. Score
 The score tells us the amount of points that we have accumulated. We earn points killing enemies during the levels.
 
-
-## Character
-Near the score we find a picture of the character we have selected. A very important fact is that this pictures change simulating the reaction of the character to the situation. For instance if the character is hit by a missile, the face of the character turns into a pain face.
-
-
-
-## Level
+## 2. Level
 The level does not have much to explain. It is the number of levels or stages that we have overcome.
 
-
-
-## Money
-The current amount of money that we have. Like I have already explained before, the money goes up or down depending on the enemies we kill and the levels we pass.
-
-
-
-## POW & Total
+## 3. Pow & 4. Total
 During the game and killing enemies, different bonus of power are given to us. The POW is the amount of power that we have at that specific moment. The total is the number of helicopters that we have exploded.
 
+## 5. Dollars
+The current amount of money that we have. Like I have already explained before, the money goes up or down depending on the enemies we kill and the levels we pass.
 
-
-## Lifes
-The number of lifes left before losing the game. Each game we can die three times. Remember that we can lose a game (with three lifes each one) and resurrect up to three times. To make it clear, if we lose the third line of the third game it's GAME OVER.
-
-
-
-## Life bar
+## 6. Fuel
 The life bar represents the life left. Each time we consume a life bar we die, and consequently, we lose a life.
 
+## 7. Helmets
+The number of lifes left before losing the game. Each game we can die three times. Remember that we can lose a game (with three lifes each one) and resurrect up to three times. To make it clear, if we lose the third line of the third game it's GAME OVER.
 
-## Bomb
+## 8. Special Weapons
 The number of bombs left that we can shot. During the game several bombs are given to us, but although that, it's important not to lose concentration and be careful with the waste of bombs.
 
 
+## 9. Character
+Near the score we find a picture of the character we have selected. A very important fact is that this pictures change simulating the reaction of the character to the situation. For instance if the character is hit by a missile, the face of the character turns into a pain face.
 # UI elements spritesheet
