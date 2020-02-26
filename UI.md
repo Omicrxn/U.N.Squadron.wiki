@@ -8,7 +8,7 @@ If we go into the option mode, we have another screen, now with the shape of the
 
 ![Option mode](https://user-images.githubusercontent.com/59050279/75387607-e3269b00-58e3-11ea-9000-7980543bd1c8.jpg)
 ## Player selection 1
-If we choose "GAME START", we will get into the player selection. We will be able to choose between three different players (all of them with an image built-in). Before to choose, we will be able to read the descriptions of each of them, which are based on the story (in another section of the wiki).
+If we choose "GAME START", we will get into the player selection. We will be able to choose between three different players (all of them with an image built-in). Before to choose, we will be able to read the descriptions of each of them, which are based on the story (in another section of the wiki). Each pilot begins his tour of duty with $3000 in his flight account and an unlimited number of F8E Crusader aircraft. As you destroy air and ground targets, money will be added to your flight account. This money can be used to purchase additional aircraft and weapon systems to help increase your chance of survival. And only the best survive.
 
 ![Player selection 1](https://user-images.githubusercontent.com/59050279/75387614-e7eb4f00-58e3-11ea-8010-105e78d2ac68.jpg)
 ## Player selection 2
