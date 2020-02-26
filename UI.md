@@ -85,8 +85,11 @@ Although that, if we die during the last opportunity, the game will definetly en
 
 ![Game over 2](https://user-images.githubusercontent.com/59050279/75360014-78f70180-58b5-11ea-8fd8-d149120da909.jpg)
 
+
 # HUD Analysis
 ## In-game image
+Todo do the HUD analysis, because of the fact that we didn't find the spritesheet of it, we took an image from a gameplay and through Photoshop we started extracting the different parts of it.
+
 ![HUD image](https://user-images.githubusercontent.com/59050279/75360528-3e419900-58b6-11ea-8280-0cd68fce9dec.png)
 
 ## Full HUD
@@ -115,4 +118,6 @@ Although that, if we die during the last opportunity, the game will definetly en
 
 ## Bomb
 ![Bomb](https://user-images.githubusercontent.com/59050279/75360931-c7f16680-58b6-11ea-8aea-7c4df2f781fc.png)
+
+
 # UI elements spritesheet
