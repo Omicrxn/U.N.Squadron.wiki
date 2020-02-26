@@ -27,17 +27,17 @@ GETTING STARTED
 
 CONTROLLING THE AIRCRAFT
 
-TO DO THIS: - DO THIS:
+|TO DO THIS:|DO THIS:|
 
-Fly your Aircraft in any direction. - Press the control pad left, right, up or down.
+|Fly your Aircraft in any direction.|Press the control pad left, right, up or down.|
 
-Fire the Vulcan Cannon. - Press the Y button.
+|Fire the Vulcan Cannon.|Press the Y button|
 
-Fire the Active Special Weapon. - Press the B button.
+|Fire the Active Special Weapon.|Press the B button.|
 
-Change the Special Weapon. - Press the X button.
+|Change the Special Weapon.|Press the X button.|
 
-To Pause the Game. - Press the START button.
+|To Pause the Game.|Press the START button.|
 
 |Control|Keyboard|Gamepad|
 |-------|--------|-------|
