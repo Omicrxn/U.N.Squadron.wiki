@@ -1,6 +1,7 @@
 # Menu Workflow
 ## Start
 Starting from the start screen, we can clearly see the logo of the videogame, with its typography and an unicorn as its symbol. In here, we have two options to choose: GAME START and OPTION MODE.
+
 ![Start](https://user-images.githubusercontent.com/59050279/75359148-439de400-58b4-11ea-9806-4c6e986d7df1.jpg)
 
 ## Option mode
@@ -122,5 +123,6 @@ The number of times you can be shot down.
 ![Helmets](https://user-images.githubusercontent.com/59050279/75380178-d8b1d480-58d6-11ea-93f0-1e3aecd28430.png)
 ## 9. Character
 A picture of your character that changes during the game depending on the situation. For instance if the character is being shot, here will appear a pain face.
+
 ![Character](https://user-images.githubusercontent.com/59050279/75380199-df404c00-58d6-11ea-9442-b28e6f4f1924.png)
 # UI elements spritesheet
