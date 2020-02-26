@@ -4,7 +4,14 @@ Starting from the start screen, we can clearly see the logo of the videogame, wi
 
 ![Title screen](https://user-images.githubusercontent.com/59050279/75387595-dd30ba00-58e3-11ea-87ca-3c276de7f036.jpg)
 ## Option Mode
-If we go into the option mode, we have another screen, now with the shape of the unicorn and different sections. In the first one, we can select the game level; the second one is for the player to manage the control pad and in the third one we can select the sound mode of the game. Finally, we have one last button ("EXIT") to turn back to the start screen.
+To enter the OPTION MODE at the beginning of the game, we just have to move the pointer next to OPTION MODE and press the START button. We can move the control pad up and down to highlight the option we wish to change.
+So, if we go into the option mode, we have another screen, now with the shape of the unicorn and different sections.
+|Sections|Explanation|
+|--------|-----------|
+|Game Level|We can move the controller left or right to change the difficulty level.|
+|Control Pad|Allows us to modify the buttons used to fire or change weapons.|
+|Sound Mode|We can move the controller left or right to switch between Stereo or Monaural sound.|
+|Exit|We can press START to exit back to the title screen.|
 
 ![Option mode](https://user-images.githubusercontent.com/59050279/75387607-e3269b00-58e3-11ea-9000-7980543bd1c8.jpg)
 ## Player selection 1
@@ -16,11 +23,12 @@ If we choose "GAME START", we will get into the player selection. We will be abl
 ## Player selection 3
 ![Player selection 3](https://user-images.githubusercontent.com/59050279/75387671-f6d20180-58e3-11ea-9130-9309f921ec44.jpg)
 ## Target area selection 1
-At this point, we will have to choose the target area. We will see a map with the different target areas and the enemies scattered around the map.
+As we enter the Briefing Room, Commander Saki will ask us to choose a target area on the map behind him.
+At this point, we will have to choose the target area. We will see a map with the different target areas and the enemies scattered around the map. We will be able to press the control pad up or down to highlight the various enemy installations within our area.
 
 ![Target area selection 1](https://user-images.githubusercontent.com/59050279/75387761-1537fd00-58e4-11ea-8936-b99379c56ff4.jpg)
 ## Target area selection 2
-In this screen we will also see our manager that through a text will summarize very briefly the purpose of the battle.
+In this screen we will also see our manager that through a text will summarize very briefly the purpose of the battle. Once we have picked the mission we wish to attempt, if we press the B button Commander Saki will give us information about our target. After the briefing is over, we will head to the hangar for a preflight inspection of our aircraft.
 
 ![Target area selection 2](https://user-images.githubusercontent.com/59050279/75387765-18cb8400-58e4-11ea-9515-f7b071a4a78c.jpg)
 ## Target area selection 3
@@ -28,7 +36,8 @@ Depending on the levels that we have lost, the selection of the target area will
 
 ![Target area selection 3](https://user-images.githubusercontent.com/59050279/75387778-1d903800-58e4-11ea-8475-29b62bcc79bc.jpg)
 ## Fighter selection 1
-Just after choosing our player, we will have to choose our fighter. We will see a kind of shopkeeper that for the decoration we suppose is located in a kind of hangar or a weapon warehouse. Depending on the level we are and the money that we have earned in each of them, we will be able to buy more advanced or less advanced fighters; although that, we will always have the possibility to choose the "F8E Crusader", that is available in level one and hasn't got any cost. If a fighter is locked, we will clearly see it because it will appear in a darker way than the others. It should be noted that on the top to the left side of the screen we will also have the face of our character, and below the available money.
+When we walk into the hangar, we'll be greated by our crew chief, McCoy. We will need to use our control pad to move the brackets around the fighter we wish to use and then press the we B button.
+After choosing the target area, we will have to choose our fighter. We will see a kind of shopkeeper that for the decoration we suppose is located in a kind of hangar or a weapon warehouse. Depending on the level we are and the money that we have earned in each of them, we will be able to buy more advanced or less advanced fighters; although that, we will always have the possibility to choose the "F8E Crusader", that is available in level one and hasn't got any cost. If a fighter is locked, we will clearly see it because it will appear in a darker way than the others. It should be noted that on the top to the left side of the screen we will also have the face of our character, and below the available money.
 
 ![Fighter selection 1](https://user-images.githubusercontent.com/59050279/75387788-22ed8280-58e4-11ea-83fe-e73b87a34efa.jpg)
 ## Fighter selection 2
@@ -36,7 +45,8 @@ After choosing the fighter we want, the shopkeeper will ask us for a confirmatio
 
 ![Fighter selection 2](https://user-images.githubusercontent.com/59050279/75387814-2da81780-58e4-11ea-8945-69b191dfebc1.jpg)
 ## Weapons selection 1
-The next step before starting the game is the weapon selection. It goes exactly like the fighter selection (in terms of money) but with one difference: we don't necessarily have to choose one each time we start a game/level. Like I've already explained with the fighters, we will be able to buy more advanced or less advanced weapons depending on the money. Depending on the weapon we are looking at, the shopkeeper will tell us if we are able or not to buy it (although the locked weapons are very clear because they appear in a darker way).
+After we have completed the preflight inspection of our aircraft, McCoy will sell us any special weapons we wish to purchase and we press the B button. We can also press the button again if we wish to return the item.
+So, the next step before starting the game is the weapon selection. It goes exactly like the fighter selection (in terms of money) but with one difference: we don't necessarily have to choose one each time we start a game/level. Like I've already explained with the fighters, we will be able to buy more advanced or less advanced weapons depending on the money. Depending on the weapon we are looking at, the shopkeeper will tell us if we are able or not to buy it (although the locked weapons are very clear because they appear in a darker way).
 
 ![Weapons selection 1](https://user-images.githubusercontent.com/59050279/75387837-37ca1600-58e4-11ea-9ba9-0e2c5fa18832.jpg)
 ## Weapons selection 2
@@ -52,6 +62,7 @@ If we want to buy something that we already have but without money, the shopkeep
 
 ![Weapons selection 4](https://user-images.githubusercontent.com/59050279/75387913-56301180-58e4-11ea-80b9-be3cf0da65b4.jpg)
 ## Weapons selection 5
+Once we have finished arming our aircraft, we move the brackets to the EXIT sign, hit the B button and get ready for action!
 Finally, to exit the weapons selection menu we just have to press the last button of the screen, located on bottom to the right side of the screen. It clearly puts "EXIT".
 
 ![Weapons selection 5](https://user-images.githubusercontent.com/59050279/75387936-5f20e300-58e4-11ea-8bb8-067813bb8a46.jpg)
@@ -77,31 +88,32 @@ As you can see, we deleted all the elements of the gameplay except the HUD (the 
 
 ![Full HUD](https://user-images.githubusercontent.com/59050279/75388126-b9ba3f00-58e4-11ea-9da4-d92bc22affb6.png)
 ## 1. Score
-The score tells us the amount of points that we have accumulated. We earn points killing enemies during the levels.
+The amount of points accumulated in our career. We earn points killing enemies during the levels.
 
 ![Score](https://user-images.githubusercontent.com/59050279/75388147-c179e380-58e4-11ea-8f9a-eca8e0e1af9e.png)
 ## 2. Level
-The level does not have much to explain. It is the number of levels or stages that we have overcome.
+This indicates the power level of our Vulcan Cannon.
 
 ![Level](https://user-images.githubusercontent.com/59050279/75388163-ca6ab500-58e4-11ea-8d43-78553001d10d.png)
 ## 3. Pow & 4. Total
-During the game and killing enemies, different bonus of power are given to us. The POW is the amount of power that we have at that specific moment. The total is the number of helicopters that we have exploded.
+The number of Power-Ups needed to increase our Vulcan Cannon Level. During the game and killing enemies, different bonus of power (Power-Ups) are given to us. The total is the total number of Power-Ups we have collected.
 
 ![Pow   Total](https://user-images.githubusercontent.com/59050279/75388181-d0f92c80-58e4-11ea-88d7-51f7e4d65a3d.png)
 ## 5. Dollars
-The current amount of money that we have. Like I have already explained before, the money goes up or down depending on the enemies we kill and the levels we pass.
+This shows the amount of money in our flight account. Like I have already explained before, the money goes up or down depending on the enemies we kill and the levels we pass.
 
 ![Dollars](https://user-images.githubusercontent.com/59050279/75388187-d48cb380-58e4-11ea-9688-11fc07ca0093.png)
 ## 6. Fuel
+This gauge shows the amount of fuel left. When we are hit by an enemy, our aircraft will lose fuel and DANGER will flash on the screen. If we are hit while Danger is still flashing on the screen, our aircraft will explode.
 The life bar represents the life left. Each time we consume a life bar we die, and consequently, we lose a life.
 
 ![Fuel](https://user-images.githubusercontent.com/59050279/75388193-d8b8d100-58e4-11ea-9980-dcc2ad40dd40.png)
 ## 7. Special Weapons
-The number of bombs left that we can shot. During the game several bombs are given to us, but although that, it's important not to lose concentration and be careful with the waste of bombs.
+This indictes the active special weapon (in this case the bomb) and the amount of shots left. During the game several special weapons are given to us, but although that, it's important not to lose concentration and be careful with the waste of them.
 
 ![Special Weapons](https://user-images.githubusercontent.com/59050279/75388200-de161b80-58e4-11ea-953f-4f51de9a5337.png)
 ## 8. Helmets
-The number of lifes left before losing the game. Each game we can die three times. Remember that we can lose a game (with three lifes each one) and resurrect up to three times. To make it clear, if we lose the third line of the third game it's GAME OVER.
+The number of times we can be shot down before losing the game. Each game we can die three times. Remember that we can lose a game (with three lifes each one) and resurrect up to three times. To make it clear, if we lose the third line of the third game it's GAME OVER.
 
 ![Helmets](https://user-images.githubusercontent.com/59050279/75388240-eb330a80-58e4-11ea-9041-db009ebd224e.png)
 ## 9. Character
