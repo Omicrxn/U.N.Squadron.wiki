@@ -93,7 +93,6 @@ To do the HUD analysis, because of the fact that we didn't find the spritesheet 
 As you can see, we deleted all the elements of the gameplay except the HUD (the landscape, the fighter, the enemies, the bullets, etc.), and to explain each part of it, we have saved the different parts separately, but always mantaining the position on the screen.
 
 ![Full HUD](https://user-images.githubusercontent.com/59050279/75380019-9be5dd80-58d6-11ea-9f4e-fe61b4f16373.png)
-IN THE COCKPIT
 ## 1. Score
 The amount of points accumulated in your career.
 
