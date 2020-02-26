@@ -10,7 +10,7 @@ If we go into the option mode, we have another screen, now with the shape of the
 ![Option mode](https://user-images.githubusercontent.com/59050279/75363834-fa04c780-58ba-11ea-81de-bf402d89a4c0.jpg)
 
 ## Player selection 1
-If we choose "Game start", we will get into the player selection. We will be able to choose between three different players (all of them with an image built-in). Before to choose, we will be able to read the descriptions of each of them, which are based on the story (in another section of the wiki).
+If we choose "GAME START", we will get into the player selection. We will be able to choose between three different players (all of them with an image built-in). Before to choose, we will be able to read the descriptions of each of them, which are based on the story (in another section of the wiki).
 
 ![Player selection 1](https://user-images.githubusercontent.com/59050279/75359225-65976680-58b4-11ea-877f-4f586de569dd.jpg)
 
