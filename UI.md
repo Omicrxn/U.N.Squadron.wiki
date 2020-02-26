@@ -56,7 +56,7 @@ Finally, to exit the weapons selection menu we just have to press the last butto
 ![Weapons selection 5](https://user-images.githubusercontent.com/59050279/75359502-c7f06700-58b4-11ea-913c-328bb54ee7d7.jpg)
 
 ## Target area selection 1
-At this point, we will have to choose the target area. We will see a map with the different target areas and the enemies scattered around the area.
+At this point, we will have to choose the target area. We will see a map with the different target areas and the enemies scattered around the map.
 
 ![Target area selection 1](https://user-images.githubusercontent.com/59050279/75359545-d8084680-58b4-11ea-9690-4a982c68091a.jpg)
 
@@ -107,7 +107,7 @@ Near the score we find a picture of the character we have selected. A very impor
 ![Character](https://user-images.githubusercontent.com/59050279/75360616-629d7580-58b6-11ea-828c-50989ac2d1f7.png)
 
 ## Level
-The level dosn't have much to explain. It is the number of levels or stages that we have overcome.
+The level does not have much to explain. It is the number of levels or stages that we have overcome.
 
 ![Level](https://user-images.githubusercontent.com/59050279/75360643-6cbf7400-58b6-11ea-8469-341aa03008ae.png)
 
@@ -122,12 +122,12 @@ During the game and killing enemies, different bonus of power are given to us. T
 ![POW   Total](https://user-images.githubusercontent.com/59050279/75360712-7f39ad80-58b6-11ea-8af7-85c680154758.png)
 
 ## Lifes
-The number of lifes left before losing the game. Each game we can die three times. Remember that we can lose a game (with three lifes each one) and resurrect up to three times. To make it clear, if we die the third time of the third game it's GAME OVER.
+The number of lifes left before losing the game. Each game we can die three times. Remember that we can lose a game (with three lifes each one) and resurrect up to three times. To make it clear, if we lose the third line of the third game it's GAME OVER.
 
 ![Lifes](https://user-images.githubusercontent.com/59050279/75360862-b0b27900-58b6-11ea-8019-778040e18eb0.png)
 
 ## Life bar
-The life bar represents the the life left. Each time we consume a life bar we die, and consequently, we lose a life.
+The life bar represents the life left. Each time we consume a life bar we die, and consequently, we lose a life.
 ![Life bar](https://user-images.githubusercontent.com/59050279/75360905-be67fe80-58b6-11ea-965a-1a3b39a09bc9.png)
 
 ## Bomb
