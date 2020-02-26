@@ -10,3 +10,16 @@ The player can choose between three mercenary pilots: Shin Kazama, Mickey Simon,
 
 The game was converted to the Super Nintendo Entertainment System and Super Famicom in 1991. Unlike in the arcade version, each pilot can use a range of planes. All pilots start out with $3000 and the basic F8 Crusader, and can buy other aircraft and weapons as they progress.
 ## Controls
+GETTING STARTED
+1. Insert your UN Squadron game pak into your Super Nintendo Entertainment System and turn the power on.
+2. When the title screen appears, move the cursor next to either Game Start or Option Mode and press the START button.
+3. Once you begin the game, you will be asked to select your character. Press the Control Pad left or right to highlight the character of your choice and press the B button. Choose your mission, jump in the cockpit and get ready to go ballistic!
+4. To end the game at any time, simply turn off the power on your Super Nintendo Entertainment System.
+
+CONTROLLING THE AIRCRAFT
+TO DO THIS: - DO THIS:
+Fly your Aircraft in any direction. - Press the control pad left, right, up or down.
+Fire the Vulcan Cannon. - Press the Y button.
+Fire the Active Special Weapon. - Press the B button.
+Change the Special Weapon. - Press the X button.
+To Pause the Game - Press the START button.
