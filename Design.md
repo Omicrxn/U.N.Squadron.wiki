@@ -19,6 +19,7 @@ GETTING STARTED
 CONTROLLING THE AIRCRAFT
 
 TO DO THIS: - DO THIS:
+
 Fly your Aircraft in any direction. - Press the control pad left, right, up or down.
 Fire the Vulcan Cannon. - Press the Y button.
 Fire the Active Special Weapon. - Press the B button.
