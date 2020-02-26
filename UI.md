@@ -50,7 +50,7 @@ If we want to buy something that we already have but without money, the shopkeep
 
 ![Weapons selection 4](https://user-images.githubusercontent.com/59050279/75359485-c0c95900-58b4-11ea-90ca-4e2d56199890.jpg)
 
-## Weapons selection 5:
+## Weapons selection 5
 Finally, to exit the weapons selection menu we just have to press the last button of the screen, located on bottom to the right side of the screen. It clearly puts "EXIT".
 
 ![Weapons selection 5](https://user-images.githubusercontent.com/59050279/75359502-c7f06700-58b4-11ea-913c-328bb54ee7d7.jpg)
