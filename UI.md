@@ -5,7 +5,7 @@ Starting from the start screen, we can clearly see the logo of the videogame, wi
 ![Start](https://user-images.githubusercontent.com/59050279/75359148-439de400-58b4-11ea-9806-4c6e986d7df1.jpg)
 
 ## Option mode
-If we go into the option mode, we have another screen, now with the shape of the unicorn and different sections. In the first one, we can select the game level; the second one is for the player to manage the control pad; in the third one we can select the sound mode of the game. Finally, we have one last button ("EXIT") to turn back to the start screen.
+If we go into the option mode, we have another screen, now with the shape of the unicorn and different sections. In the first one, we can select the game level; the second one is for the player to manage the control pad and in the third one we can select the sound mode of the game. Finally, we have one last button ("EXIT") to turn back to the start screen.
 
 ![Option mode](https://user-images.githubusercontent.com/59050279/75363834-fa04c780-58ba-11ea-81de-bf402d89a4c0.jpg)
 
