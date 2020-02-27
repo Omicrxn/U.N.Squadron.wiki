@@ -42,7 +42,7 @@ One important aspect of the SNES version of the game is that the levels behave a
 |Fly your Aircraft in any direction. (Down)|🡳|🡳|
 |Fly your Aircraft in any direction. (Left)|🡰|🡰|
 |Fly your Aircraft in any direction. (Right)|🡲|🡲|
-|To Pause the Game. Also to agree|Enter|Start|
+|To Pause the Game. Also to agree.|Enter|Start|
 |Select|Shift|Select|
 |Change the Special Weapon.|Z|X|
 |To agree.|X|A|
