@@ -19,13 +19,13 @@ The game was converted to the Super Nintendo Entertainment System and Super Fami
 |Greg Gates|![image](https://user-images.githubusercontent.com/46872250/75381554-39421100-58d9-11ea-9361-f191af4f0d14.png)|Greg was born in Copenhagen, Denmark. He was the former instructor to the North Atlantic Treaty Organization(N.A.T.O). Greg is the slowest pilot however he recovers from damage the quickest. 
 
 ## Controls
-GETTING STARTED (IN SNES)
+### GETTING STARTED (IN SNES)
 1. Insert your UN Squadron game pak into your Super Nintendo Entertainment System and turn the power on.
 2. When the title screen appears, move the cursor next to either Game Start or Option Mode and press the START button.
 3. Once you begin the game, you will be asked to select your character. Press the Control Pad left or right to highlight the character of your choice and press the B button. Choose your mission, jump in the cockpit and get ready to go ballistic!
 4. To end the game at any time, simply turn off the power on your Super Nintendo Entertainment System.
 
-CONTROLLING THE AIRCRAFT (IN SNES)
+### CONTROLLING THE AIRCRAFT (IN SNES)
 
 |TO DO THIS:|DO THIS:|
 |-----------|--------|
