@@ -38,10 +38,10 @@ One important aspect of the SNES version of the game is that the levels behave a
 RECOMMENDABLE CONTROLS FOR PC (COMPARISON)
 |Control|Keyboard|Gamepad|
 |-------|--------|-------|
-|Up|Up|Up|
-|Down|Down|Down|
-|Left|Left|Left|
-|Right|Right|Right|
+|Up|🡱|🡱|
+|Down|🡳|🡳|
+|Left|🡰|🡰|
+|Right|🡲|🡲|
 |Start|Enter|Start|
 |Select|Shift|Select|
 |Y|Z|X|
