@@ -18,6 +18,10 @@ One important aspect of the SNES version of the game is that the levels behave a
 |Mickey Scymon|![image](https://user-images.githubusercontent.com/46872250/75381571-40691f00-58d9-11ea-914d-f10531c5783b.png)|Born in San Francisco, USA. Former US Navy pilot who served his country fighting in Vietnam. In the videogame he can handle the most special weapons.|
 |Greg Gates|![image](https://user-images.githubusercontent.com/46872250/75381554-39421100-58d9-11ea-9361-f191af4f0d14.png)|Greg was born in Copenhagen, Denmark. He was the former instructor to the North Atlantic Treaty Organization(N.A.T.O). Greg is the slowest pilot however he recovers from damage the quickest. 
 
+### Items
+|Image|Name|Description|
+|-----|----|-----------|
+|
 ## Controls
 ### GETTING STARTED (IN SNES)
 1. Insert your UN Squadron game pak into your Super Nintendo Entertainment System and turn the power on.
