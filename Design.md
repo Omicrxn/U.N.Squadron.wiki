@@ -38,10 +38,10 @@ One important aspect of the SNES version of the game is that the levels behave a
 RECOMMENDABLE CONTROLS FOR PC (COMPARISON)
 |Control|Keyboard|Gamepad|
 |-------|--------|-------|
-|Fly your Aircraft in any direction. Up|🡱|🡱|
-|Fly your Aircraft in any direction. Down|🡳|🡳|
-|Fly your Aircraft in any direction. Left|🡰|🡰|
-|Fly your Aircraft in any direction. Right|🡲|🡲|
+|Fly your Aircraft in any direction. (Up)|🡱|🡱|
+|Fly your Aircraft in any direction. (Down)|🡳|🡳|
+|Fly your Aircraft in any direction. (Left)|🡰|🡰|
+|Fly your Aircraft in any direction. (Right)|🡲|🡲|
 |To Pause the Game.|Enter|Start|
 |Select|Shift|Select|
 |Change the Special Weapon.|Z|X|
