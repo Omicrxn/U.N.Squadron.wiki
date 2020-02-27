@@ -38,28 +38,28 @@ After the briefing is over, we will head to the hangar for a preflight inspectio
 
 ![Target area selection 3](https://user-images.githubusercontent.com/59050279/75387778-1d903800-58e4-11ea-8475-29b62bcc79bc.jpg)
 ## Fighter selection 1
-After choosing the target area, we will have to choose our fighter. We will see a kind of shopkeeper that for the decoration we suppose is located in a kind of hangar or a weapon warehouse. When we walk into the hangar, we will be greated by our crew chief, McCoy. We will need to use our control pad to move the brackets around the fighter we wish to use and then press the we B button. Depending on the level we are and the money that we have earned in each of them, we will be able to buy more advanced or less advanced fighters; although that, we will always have the possibility to choose the "F8E Crusader", that is available in level one and hasn't got any cost. If a fighter is locked, we will clearly see it because it will appear in a darker way than the others. It should be noted that on the top to the left side of the screen we will also have the face of our character, and below the available money.
+After choosing the target area, we will have to choose our fighter. We will see a kind of boss that for the decoration we suppose is located in a kind of hangar or a weapon warehouse. When we walk into the hangar, we will be greated by our crew chief, McCoy. We will need to use our control pad to move the brackets around the fighter we wish to use and then press the we B button. Depending on the level we are and the money that we have earned in each of them, we will be able to buy more advanced or less advanced fighters; although that, we will always have the possibility to choose the "F8E Crusader", that is available in level one and hasn't got any cost. If a fighter is locked, we will clearly see it because it will appear in a darker way than the others. It should be noted that on the top to the left side of the screen we will also have the face of our character, and below the available money.
 
 ![Fighter selection 1](https://user-images.githubusercontent.com/59050279/75387788-22ed8280-58e4-11ea-83fe-e73b87a34efa.jpg)
 ## Fighter selection 2
-After choosing the fighter we want, the shopkeeper will ask us for a confirmation. It should be noted that during the confirmation we will have a bigger image on the bottom to the right side of the screen in which we will be able to see better the fighter we are buying.
+After choosing the fighter we want, the crew chief will ask us for a confirmation. It should be noted that during the confirmation we will have a bigger image on the bottom to the right side of the screen in which we will be able to see better the fighter we are buying.
 
 ![Fighter selection 2](https://user-images.githubusercontent.com/59050279/75387814-2da81780-58e4-11ea-8945-69b191dfebc1.jpg)
 ## Weapons selection 1
 After we have completed the preflight inspection of our aircraft, McCoy will sell us any special weapons we wish to purchase and we press the B button. We can also press the button again if we wish to return the item.
-So, the next step before starting the game is the weapon selection. It goes exactly like the fighter selection (in terms of money) but with one difference: we do not necessarily have to choose one each time we start a game/level. Like I have already explained with the fighters, we will be able to buy more advanced or less advanced weapons depending on the money. Depending on the weapon we are looking at, the shopkeeper will tell us if we are able to buy it or not (although the locked weapons are very clear because they appear in a darker way).
+So, the next step before starting the game is the weapon selection. It goes exactly like the fighter selection (in terms of money) but with one difference: we do not necessarily have to choose one each time we start a game/level. Like I have already explained with the fighters, we will be able to buy more advanced or less advanced weapons depending on the money. Depending on the weapon we are looking at, the crew chief will tell us if we are able to buy it or not (although the locked weapons are very clear because they appear in a darker way).
 
 ![Weapons selection 1](https://user-images.githubusercontent.com/59050279/75387837-37ca1600-58e4-11ea-9ba9-0e2c5fa18832.jpg)
 ## Weapons selection 2
-The shopkeeper is a grateful person XD.
+The crew chief is a grateful person XD.
 
 ![Weapons selection 2](https://user-images.githubusercontent.com/59050279/75387869-46183200-58e4-11ea-899f-25fb5c96b452.jpg)
 ## Weapons selection 3
-Like I have already explained, the shopkeeper will remind us if we try to buy a weapon that is not available.
+Like I have already explained, the crew chief will remind us if we try to buy a weapon that is not available.
 
 ![Weapons selection 3](https://user-images.githubusercontent.com/59050279/75387900-4dd7d680-58e4-11ea-8833-4700d6bf5e79.jpg)
 ## Weapons selection 4
-If we want to buy something that we already have but without money, the shopkeeper will obviously be surprised XD.
+If we want to buy something that we already have but without money, the crew chief will obviously be surprised XD.
 
 ![Weapons selection 4](https://user-images.githubusercontent.com/59050279/75387913-56301180-58e4-11ea-80b9-be3cf0da65b4.jpg)
 ## Weapons selection 5
@@ -108,11 +108,11 @@ This gauge shows the amount of fuel left. When we are hit by an enemy, our aircr
 
 ![Fuel](https://user-images.githubusercontent.com/59050279/75388193-d8b8d100-58e4-11ea-9980-dcc2ad40dd40.png)
 ## 7. Special Weapons
-This indicates the active special weapon (in this case a bomb) and the amount of shots left. During the game several special weapons are given to us, but although that, it's important not to lose concentration and be careful with the waste of them.
+This indicates the active special weapon (in this case a bomb) and the amount of shots left. During the game several special weapons are given to us, but although that, it is important not to lose concentration and be careful with the waste of them.
 
 ![Special Weapons](https://user-images.githubusercontent.com/59050279/75388200-de161b80-58e4-11ea-953f-4f51de9a5337.png)
 ## 8. Helmets
-The number of times we can be shot down before losing the game. Each game we can die three times. Remember that we can lose a game (with three lifes each one) and resurrect up to three times. To make it clear, if we lose the third line of the third game it is GAME OVER.
+The number of times we can be shot down before losing the game. Each game we can die three times. Remember that we can lose a game (with three lifes each one) and resurrect up to three times. To make it clear, if we lose the third live of the third game it is GAME OVER.
 
 ![Helmets](https://user-images.githubusercontent.com/59050279/75388240-eb330a80-58e4-11ea-9041-db009ebd224e.png)
 ## 9. Character
