@@ -38,15 +38,15 @@ One important aspect of the SNES version of the game is that the levels behave a
 RECOMMENDABLE CONTROLS FOR PC (COMPARISON)
 |Control|Keyboard|Gamepad|
 |-------|--------|-------|
-|Up|🡱|🡱|
-|Down|🡳|🡳|
-|Left|🡰|🡰|
-|Right|🡲|🡲|
-|Start|Enter|Start|
+|Fly your Aircraft in any direction. Up|🡱|🡱|
+|Fly your Aircraft in any direction. Down|🡳|🡳|
+|Fly your Aircraft in any direction. Left|🡰|🡰|
+|Fly your Aircraft in any direction. Right|🡲|🡲|
+|To Pause the Game.|Enter|Start|
 |Select|Shift|Select|
-|Y|Z|X|
+|Change the Special Weapon.|Z|X|
 |B|X|A|
-|A|C|B|
-|X|S|Y|
+|Fire the Active Special Weapon.|C|B|
+|Fire the Vulcan Cannon.|S|Y|
 |L|A|L1|
 |R|D|R1|
