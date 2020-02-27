@@ -122,7 +122,7 @@ Near the score we find a picture of the character we have selected. A very impor
 
 # UI elements spritesheet
 ## Typography
-![Typography](https://user-images.githubusercontent.com/59050279/75460210-77930b00-5981-11ea-85b2-a6ce768a7d4a.png)
+![Typography](https://user-images.githubusercontent.com/59050279/75467907-a2cf2780-598c-11ea-9df9-1342a598adf0.png)
 ## Option selection icon
 ![Option selection icon](https://user-images.githubusercontent.com/59050279/75467209-a0b89900-598b-11ea-94c8-2ee098d5a48e.png)
 ## Player selection buttons
