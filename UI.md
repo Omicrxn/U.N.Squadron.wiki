@@ -84,7 +84,7 @@ To do the HUD analysis, because of the fact that we did not find the spritesheet
 
 ![In-game image](https://user-images.githubusercontent.com/59050279/75388108-b3c45e00-58e4-11ea-8954-9faf84c39d5d.png)
 ## Full HUD
-As you can see, we deleted all the elements of the gameplay except the HUD (the landscape, the fighter, the enemies, the bullets, etc.), and to explain each part of it, we have saved the different parts separately, but always mantaining the position on the screen.
+As you can see, we deleted all the elements of the gameplay except the HUD (the landscape, the fighter, the enemies, the bullets, etc.), and to explain each part of it, we have saved the different parts separately, but always mantaining the position on the screen. We are already in the cockpit!
 
 ![Full HUD](https://user-images.githubusercontent.com/59050279/75388126-b9ba3f00-58e4-11ea-9da4-d92bc22affb6.png)
 ## 1. Score
