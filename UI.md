@@ -29,7 +29,7 @@ We will see a map with the different target areas and the enemies scattered arou
 
 ![Target area selection 1](https://user-images.githubusercontent.com/59050279/75387761-1537fd00-58e4-11ea-8936-b99379c56ff4.jpg)
 ## Target area selection 2
-In this screen we will also see our manager that through a text will summarize very briefly the purpose of the battle. Once we have picked the mission we wish to attempt, if we press the B button Commander Saki will give us information about our target.
+Once we have picked the mission we wish to attempt, if we press the B button Commander Saki will give us information about our target summarizing very briefly and through a text the purpose of the battle.
 
 ![Target area selection 2](https://user-images.githubusercontent.com/59050279/75387765-18cb8400-58e4-11ea-9515-f7b071a4a78c.jpg)
 ## Target area selection 3
