@@ -42,11 +42,11 @@ RECOMMENDABLE CONTROLS FOR PC (COMPARISON)
 |Fly your Aircraft in any direction. (Down)|🡳|🡳|
 |Fly your Aircraft in any direction. (Left)|🡰|🡰|
 |Fly your Aircraft in any direction. (Right)|🡲|🡲|
-|To Pause the Game.|Enter|Start|
+|Agree and to Pause the Game.|Enter|Start|
 |Select|Shift|Select|
 |Change the Special Weapon.|Z|X|
-|-|X|A|
-|Fire the Active Special Weapon.|C|B|
+|Agree.|X|A|
+|Agree and fire the Active Special Weapon.|C|B|
 |Fire the Vulcan Cannon.|S|Y|
 |Travel through the options. (Left)|A|L1|
 |Travel through the options. (Right)|D|R1|
