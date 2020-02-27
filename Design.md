@@ -35,7 +35,7 @@ One important aspect of the SNES version of the game is that the levels behave a
 |Change the Special Weapon.|Press the X button.|
 |To Pause the Game.|Press the START button.|
 
-RECOMMENDABLE CONTROLS FOR PC (COMPARISON)
+### RECOMMENDABLE CONTROLS FOR PC (COMPARISON)
 |Function|Keyboard|Gamepad|
 |-------|--------|-------|
 |Fly your Aircraft in any direction. (Up)|🡱|🡱|
