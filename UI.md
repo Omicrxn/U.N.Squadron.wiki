@@ -90,33 +90,32 @@ As you can see, we deleted all the elements of the gameplay except the HUD (the 
 ## 1. Score
 The amount of points accumulated in our career. We earn points killing enemies during the levels.
 
-![Score](https://user-images.githubusercontent.com/59050279/75388147-c179e380-58e4-11ea-8f9a-eca8e0e1af9e.png)
+![Score](https://user-images.githubusercontent.com/59050279/75457880-54665c80-597d-11ea-91a1-ca59b23ac2a3.jpg)
 ## 2. Level
 This indicates the power level of our Vulcan Cannon.
 
-![Level](https://user-images.githubusercontent.com/59050279/75388163-ca6ab500-58e4-11ea-8d43-78553001d10d.png)
+![Level](https://user-images.githubusercontent.com/59050279/75457874-52040280-597d-11ea-8c40-ee0f6c1a6391.jpg)
 ## 3. Pow & 4. Total
 Pow is the number of Power-Ups needed to increase our Vulcan Cannon Level. During the game and killing enemies, different bonus of power (Power-Ups) are given to us. The total is the total number of Power-Ups we have collected.
 
-![Pow   Total](https://user-images.githubusercontent.com/59050279/75388181-d0f92c80-58e4-11ea-88d7-51f7e4d65a3d.png)
+![Pow   Total](https://user-images.githubusercontent.com/59050279/75457877-53352f80-597d-11ea-911d-051aa512790d.jpg)
 ## 5. Dollars
 This shows the amount of money in our flight account. Like I have already explained before, the money goes up or down depending on the enemies we kill and the levels we pass.
 
-![Dollars](https://user-images.githubusercontent.com/59050279/75388187-d48cb380-58e4-11ea-9688-11fc07ca0093.png)
+![Dollars](https://user-images.githubusercontent.com/59050279/75457867-4f091200-597d-11ea-83c5-ed69e1afcece.jpg)
 ## 6. Fuel
 This gauge shows the amount of fuel left. When we are hit by an enemy, our aircraft will lose fuel and DANGER will flash on the screen. If we are hit while Danger is still flashing on the screen, our aircraft will explode. Each time we consume a fuel bar, we die, and consequently, we lose a helmet.
 
-![Fuel](https://user-images.githubusercontent.com/59050279/75388193-d8b8d100-58e4-11ea-9980-dcc2ad40dd40.png)
+![Fuel](https://user-images.githubusercontent.com/59050279/75457868-4fa1a880-597d-11ea-8fab-748b6a40a25d.jpg)
 ## 7. Special Weapons
 This indicates the active special weapon (in this case a bomb) and the amount of shots left. During the game several special weapons are given to us, but although that, it is important not to lose concentration and be careful with the waste of them.
 
-![Special Weapons](https://user-images.githubusercontent.com/59050279/75388200-de161b80-58e4-11ea-953f-4f51de9a5337.png)
+![Special Weapons](https://user-images.githubusercontent.com/59050279/75457884-55978980-597d-11ea-8046-25acf23883d7.jpg)
 ## 8. Helmets
 The number of times we can be shot down before losing the game. Each game we can die three times. Remember that we can lose a game (with three lifes each one) and resurrect up to three times. To make it clear, if we lose the third live of the third game it is GAME OVER.
 
-![Helmets](https://user-images.githubusercontent.com/59050279/75388240-eb330a80-58e4-11ea-9041-db009ebd224e.png)
+![Helmets](https://user-images.githubusercontent.com/59050279/75457870-50d2d580-597d-11ea-9629-2f706fe6ee73.jpg)
 ## 9. Character
 Near the score we find a picture of the character we have selected. A very important fact is that this picture changes simulating the reaction of the character to the situation. For instance, if it is hit by a missile, the face of the character turns into a pain face.
 
-![Character](https://user-images.githubusercontent.com/59050279/75388254-eff7be80-58e4-11ea-993f-9b08623b4023.png)
-# UI elements spritesheet
+![Character](https://user-images.githubusercontent.com/59050279/75457859-4b758b00-597d-11ea-8764-77828b9cccdd.jpg)
