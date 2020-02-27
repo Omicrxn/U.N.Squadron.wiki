@@ -123,3 +123,15 @@ Near the score we find a picture of the character we have selected. A very impor
 # UI elements spritesheet
 ## Typography
 ![Typography](https://user-images.githubusercontent.com/59050279/75460210-77930b00-5981-11ea-85b2-a6ce768a7d4a.png)
+## Option selection icon
+![Option selection icon](https://user-images.githubusercontent.com/59050279/75467209-a0b89900-598b-11ea-94c8-2ee098d5a48e.png)
+## Player selection buttons
+![Player selection buttons](https://user-images.githubusercontent.com/59050279/75467278-b463ff80-598b-11ea-9ae8-45707b240501.png)
+## Target area selection indicator
+![Target area selection indicator](https://user-images.githubusercontent.com/59050279/75467301-bc23a400-598b-11ea-94ef-b7a6be2c035d.png)
+## Fighter selection buttons
+![Fighter selection buttons](https://user-images.githubusercontent.com/59050279/75467316-c180ee80-598b-11ea-95cb-36a20354e206.png)
+## Weapon selection buttons
+![Weapons selection buttons](https://user-images.githubusercontent.com/59050279/75467323-c5147580-598b-11ea-93d1-16392aa92460.png)
+## HUD
+![Full HUD](https://user-images.githubusercontent.com/59050279/75467428-ea08e880-598b-11ea-80d4-984804c7a99f.png)
