@@ -48,9 +48,9 @@ One important aspect of the SNES version of the game is that the levels behave a
 |Fly your Aircraft in any direction. (Right)|🡲|🡲|
 |To Pause the Game. Also to enter the game.|Enter|Start|
 |Select|Shift|Select|
-|Change the Special Weapon.|Z|X|
-|To agree.|X|A|
-|Fire the Active Special Weapon. Also to agree.|C|B|
-|Fire the Vulcan Cannon.|S|Y|
+|Change the Special Weapon.|S|X|
+|To agree.|F|A|
+|Fire the Active Special Weapon. Also to agree.|D|B|
+|Fire the Vulcan Cannon.|F && SPACE|Y|
 |Travel through the options. (Left)|A|L1|
 |Travel through the options. (Right)|D|R1|
