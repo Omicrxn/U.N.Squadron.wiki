@@ -21,15 +21,15 @@ One important aspect of the SNES version of the game is that the levels behave a
 ### Non-Player Characters
 
 
-###Buildings 
+### Buildings 
 
 ### Items
 |Image|Name|Description|
 |-----|----|-----------|
 
-###Enemies
+### Enemies
 
-###Bosses
+### Bosses
 
 ## Controls
 ### GETTING STARTED (IN SNES)
