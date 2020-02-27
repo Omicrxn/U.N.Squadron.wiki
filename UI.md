@@ -119,3 +119,6 @@ The number of times we can be shot down before losing the game. Each game we can
 Near the score we find a picture of the character we have selected. A very important fact is that this picture changes simulating the reaction of the character to the situation. For instance, if it is hit by a missile, the face of the character turns into a pain face.
 
 ![Character](https://user-images.githubusercontent.com/59050279/75457859-4b758b00-597d-11ea-8764-77828b9cccdd.jpg)
+
+# UI elements spritesheet
+![Typography](https://user-images.githubusercontent.com/59050279/75460210-77930b00-5981-11ea-85b2-a6ce768a7d4a.png)
