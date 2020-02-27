@@ -121,4 +121,5 @@ Near the score we find a picture of the character we have selected. A very impor
 ![Character](https://user-images.githubusercontent.com/59050279/75457859-4b758b00-597d-11ea-8764-77828b9cccdd.jpg)
 
 # UI elements spritesheet
+## Typography
 ![Typography](https://user-images.githubusercontent.com/59050279/75460210-77930b00-5981-11ea-85b2-a6ce768a7d4a.png)
