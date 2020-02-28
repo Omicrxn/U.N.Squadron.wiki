@@ -62,6 +62,6 @@ One important aspect of the SNES version of the game is that the levels behave a
 |Change the Special Weapon.|S|X|
 |To agree.|F|A|
 |Fire the Active Special Weapon. Also to agree.|D|B|
-|Fire the Vulcan Cannon.|F & SPACE|Y|
+|Fire the Vulcan Cannon.|F & Space|Y|
 |Travel through the options. (Left)|A|L1|
 |Travel through the options. (Right)|D|R1|
