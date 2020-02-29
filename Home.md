@@ -28,8 +28,8 @@ While at the moment Capcom was developing vertically scrolling shooters, U.N.Squ
 |Carles López|Art & Design|[carlesli](https://github.com/carlesli)|
 |Yeray Tarifa|QA|[yeraytm](https://github.com/yeraytm)
 ## Index
-* [Art](https://github.com/Omicrxn/U.N.Squadron/wiki/Art)
-* [Audio](https://github.com/Omicrxn/U.N.Squadron/wiki/Audio)
-* [Design](https://github.com/Omicrxn/U.N.Squadron/wiki/Design)
 * [General Analysis](https://github.com/Omicrxn/U.N.Squadron/wiki/General-Analysis)
+* [Design](https://github.com/Omicrxn/U.N.Squadron/wiki/Design)
 * [UI](https://github.com/Omicrxn/U.N.Squadron/wiki/Ui)
+* [Audio](https://github.com/Omicrxn/U.N.Squadron/wiki/Audio)
+* [Art](https://github.com/Omicrxn/U.N.Squadron/wiki/Art)
