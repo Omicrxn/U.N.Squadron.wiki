@@ -7,7 +7,8 @@ The video game has a total of 10 levels. Since we weren't able to find the sprit
 *Some descriptions or part of them may be taken from the [U.N. Squadron Manual](https://www.gamesdatabase.org/Media/SYSTEM/Nintendo_SNES/manual/Formated/U.N._Squadron_-_1991_-_Capcom_Co.,_Ltd..pdf) of the original game for SNES.
 
 ** All the money is in-game and earned by destroying enemies, there are no external purchases available.
-
+*** The difficulty of each level is just orientative and will be ranked from 0-6 **following our criteria**. Even though the game has different difficulty modes the rank will be applied based on the difficulty of every mission in comparison with the other levels inside the same difficulty mode. For example: The first mission has a Rank:0 difficulty in every mode even though in hard mode is considerably more difficult than in easy mode, but since the difficulty increases in every mission, the rank's ratio between missions maintains the same inside each mode.
+****All building names are invented by us since we couldn't find the name.
 ### Playable Characters
 |Image|Name|Description|
 |---------|-----|-----------|
@@ -46,6 +47,7 @@ The video game has a total of 10 levels. Since we weren't able to find the sprit
 |-|Sailing Missile|Fires a mssile straight up.|
 |-|Mega Crush|A high altitude missile which rains down lasers.
 
+###Items
 |Image|Name|Description|
 |-----|----|-----------|
 |-|Orange Power-Up|Adds 1 to your POW total.|
@@ -56,19 +58,27 @@ The video game has a total of 10 levels. Since we weren't able to find the sprit
 |-|Mech (Mobi-Chan)| Destroys all enemies on the screen. Mobi-Chan appears in several Capcom games.It is redesigned from the Mobilsuit from [Side Arms:Hyper Dyne game](https://capcom.fandom.com/wiki/Side_Arms:_Hyper_Dyne).|
 |-|Unicorn|Sourrounds your aircraft with a shield.|
 |-|Fuel Tanks|Partially refills your fuel tank.|
+
 ## Mission 1: Frontline Base
-### Dificulty
-
+### Dificulty:
+Rank:0. It is the first level and thus very easy.
 ### Items
-|Image|Name|Description|
-|-----|----|-----------|
-
+|Image|Name|How to obtain|Rarity|
+|-----|----|-------------|------|
+|-|Orange Power-Ups|It drops when enemies are destroyed.|Common|
+|-|Blue Power-Ups|It drops when enemies are destroyed.|Uncommon|
+|-|Mech|It drops by shooting to a certain area of the sky.(Usually above the last building)|
 ### Buildings 
-
+|Image|Name|Function|
+|-----|----|--------|
+|-|Platform|Damages you on collision and some of them have ground enemies on top.|
+|-|Tower|Damages you con collision|
 
 
 ### Enemies
-
+|Image|Name|Money|Description|
+|-----|----|-----|-----------|
+|-|Green Helicopters||Slow helicopter which 
 ### Bosses
 ## Gameplay
 U.N. Squadron is a side scrolling shooter and belongs to the shoot'em up subgenre. You can choose one out of three pilots to fight against Project 4, a group of terrorists who is approaching to your base named Area 88. Each pilot has slightly different abilities which will help you along the game (_see **Playable Characters** description below to know the abilities of each pilot_).
