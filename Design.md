@@ -2,7 +2,7 @@
 U.N Squadron (Area 88 in Japan) is based on the manga of the same name. Shin Kazama has been lied to sign a contract to fight for the air force base named Area 88 in order to free Aslan. The kingdom of Aslan has been taken over by a group of arm dealers called Project 4. All the middle east has been destroyed except the mercenary base. In the Area 88 Shin befriends Mickey Simon and Greg Gates which are used to the war. Shin's freedom can only be accomplished in three ways: by spending 3 years on Area 88, buying his freedom for 1.000.000$ or deserting which will result in federal crime in Aslan. Shin is encouraged to buy his freedom getting the money by fighting and destroying the enemies.
 
 ## Level Analysis
-The videogame has a total of 10 levels. Since we weren't able to find the sprites of some items, even though there will be no image, a description and name of all items will be found below. 
+The video game has a total of 10 levels. Since we weren't able to find the sprites of some items, even though there will be no image, a description and name of all items will be found below. 
 
 *Some descriptions or part of them may be taken from the [U.N. Squadron Manual](https://www.gamesdatabase.org/Media/SYSTEM/Nintendo_SNES/manual/Formated/U.N._Squadron_-_1991_-_Capcom_Co.,_Ltd..pdf) of the original game for SNES.
 
@@ -13,13 +13,13 @@ The videogame has a total of 10 levels. Since we weren't able to find the sprite
 |---------|-----|-----------|
 |Shin Kazama|![image](https://user-images.githubusercontent.com/46872250/75381432-039d2800-58d9-11ea-840b-f3586df39e54.png)|In the narrative he is the main character, born in Tokyo, Japan. He wants to marry his girlfriend Ryoko Tsugumo and become an airline pilot for the company of Ryoko's father. However his friend Kanzaki lied tricked him and made him join Area 88 thus crushing his dreams. In the game, Shin levels his power the quickest but it is also the weakest of all three pilots.|
 |Mickey Scymon|![image](https://user-images.githubusercontent.com/46872250/75381571-40691f00-58d9-11ea-914d-f10531c5783b.png)|Born in San Francisco, USA. Former US Navy pilot who served his country fighting in Vietnam. In the videogame he can handle the most special weapons.|
-|Greg Gates|![image](https://user-images.githubusercontent.com/46872250/75381554-39421100-58d9-11ea-9361-f191af4f0d14.png)|Greg was born in Copenhagen, Denmark. He was the former instructor to the North Atlantic Treaty Organization(N.A.T.O). Greg is the slowest pilot however he recovers from damage the quickest. 
+|Greg Gates|![image](https://user-images.githubusercontent.com/46872250/75381554-39421100-58d9-11ea-9361-f191af4f0d14.png)|Greg was born in Copenhagen, Denmark. He was the former instructor to the North Atlantic Treaty Organisation(N.A.T.O). Greg is the slowest pilot however he recovers from damage the quickest. 
 
 ### Non-Player Characters
 |Name|Image|Description|
 |----|-----|-----------|
 |Commander Saki Vashtal|-|The commander of Area 88. He appears at the level selection screen and tells you to choose a level and after choosing it, he describes a bit the level.|
-|McCoy|-|He is the owner of the weapons and aircraft shop at Area 88. He appears after choosing the level and tells you to choose or buy an aircraft, then he proceeds to show you a list of special weapons that you can buy to use at the level. The weapons available will depend on the aircraft choosed.
+|McCoy|-|He is the owner of the weapons and aircraft shop at Area 88. He appears after choosing the level and tells you to choose or buy an aircraft, then he proceeds to show you a list of special weapons that you can buy to use at the level. The weapons available will depend on the aircraft chosen.
 ### Aircraft of the UN Squadron
 |Name|Image|Cost|Max Level|Speed Class|Description|
 |----|-----|----|-----------------------|-----------|-----------|
@@ -29,13 +29,27 @@ The videogame has a total of 10 levels. Since we weren't able to find the sprite
 |A10A Thunderbolt|-|$350.000|3+3|D|The A10A Thunderbolt is primarily used to attack ground based targets. It features a twin vulcan cannon and a good selection of ground based weapons.|
 |YF23 Stealth Ray|-|$500.000|6|B|The YF23 is the latest design in stealth aircraft. The Stealth Ray is undetectable to homing missiles and can use the vertical missile launcher.|
 |F200 Efreet|-|$1.000.000|7|B|The latest in fighter technology. Developed by the Soviet Union, the Efreet is capable of handling all known weapon systems.|
-### Dificulty
 
-### Buildings 
+### Weapon Systems
+*The cost of weapons depends on the aircraft chosen.
+|Name|Image|Description|
+|---------|-----|-----------|
+|Cluster|-|Makes a circle of explosion around your aircraft.|
+|Falcon Missile|-|An air-to-ground missile.|
+|Phoenix Missile|-|Once fired, each missile will lock onto its own target.|
+|Super Shell|-|A Plasma Bolt of tremendous destructive power.|
+
+
+
+## Mission 1: Frontline Base
+### Dificulty
 
 ### Items
 |Image|Name|Description|
 |-----|----|-----------|
+### Buildings 
+
+
 
 ### Enemies
 
