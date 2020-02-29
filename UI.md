@@ -123,6 +123,8 @@ Near the score we find a picture of the character we have selected. A very impor
 # UI elements spritesheet
 ## Typography
 ![Typography](https://user-images.githubusercontent.com/59050279/75467907-a2cf2780-598c-11ea-9df9-1342a598adf0.png)
+The Typo can be downloaded here: [U.N. Squadron (E).zip](https://github.com/Omicrxn/U.N.Squadron/files/4270375/U.N.Squadron.E.zip)
+
 ## Option selection icon
 ![Option selection icon](https://user-images.githubusercontent.com/59050279/75467209-a0b89900-598b-11ea-94c8-2ee098d5a48e.png)
 ## Player selection buttons
