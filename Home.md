@@ -1,7 +1,7 @@
 # B.A.T.L. Studios
 ## Team Logo
 ## Team Photo
-![](file:///C:/Users/ytari/Downloads/MVIMG_20200228_104856.jpg)
+![MVIMG_20200228_104856](https://user-images.githubusercontent.com/60881573/75612071-9bd91e00-5b20-11ea-8bc1-0a6c47d46632.jpg)
 # U.N. Squadron
 
 ![Logo UNSQUADRON](https://external-content.duckduckgo.com/iu/?u=http%3A%2F%2Ffc05.deviantart.net%2Ffs70%2Ff%2F2011%2F364%2F0%2Fb%2Farea_88_emblem_by_henryme-d4kpe62.jpg&f=1&nofb=1)
