@@ -7,7 +7,9 @@ The video game has a total of 10 levels. Since we weren't able to find the sprit
 *Some descriptions or part of them may be taken from the [U.N. Squadron Manual](https://www.gamesdatabase.org/Media/SYSTEM/Nintendo_SNES/manual/Formated/U.N._Squadron_-_1991_-_Capcom_Co.,_Ltd..pdf) of the original game for SNES.
 
 ** All the money is in-game and earned by destroying enemies, there are no external purchases available.
+
 *** The difficulty of each level is just orientative and will be ranked from 0-6 **following our criteria**. Even though the game has different difficulty modes the rank will be applied based on the difficulty of every mission in comparison with the other levels inside the same difficulty mode. For example: The first mission has a Rank:0 difficulty in every mode even though in hard mode is considerably more difficult than in easy mode, but since the difficulty increases in every mission, the rank's ratio between missions maintains the same inside each mode.
+
 ****All building names are invented by us since we couldn't find the name.
 ### Playable Characters
 |Image|Name|Description|
