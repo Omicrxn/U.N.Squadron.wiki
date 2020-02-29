@@ -2,16 +2,21 @@
 U.N Squadron (Area 88 in Japan) is based on the manga of the same name. Shin Kazama has been lied to sign a contract to fight for the air force base named Area 88 in order to free Aslan. The kingdom of Aslan has been taken over by a group of arm dealers called Project 4. All the middle east has been destroyed except the mercenary base. In the Area 88 Shin befriends Mickey Simon and Greg Gates which are used to the war. Shin's freedom can only be accomplished in three ways: by spending 3 years on Area 88, buying his freedom for 1.000.000$ or deserting which will result in federal crime in Aslan. Shin is encouraged to buy his freedom getting the money by fighting and destroying the enemies.
 
 ## Level Analysis
-### Dificulty
-### Characters
-|Character|Image|Description|
+The videogame has a total of 10 levels. Since we weren't able to find the sprites of some items, even though there will be no image, a description and name of all items will be found below.
+
+### Playable Characters
+|Name|Image|Description|
 |---------|-----|-----------|
 |Shin Kazama|![image](https://user-images.githubusercontent.com/46872250/75381432-039d2800-58d9-11ea-840b-f3586df39e54.png)|In the narrative he is the main character, born in Tokyo, Japan. He wants to marry his girlfriend Ryoko Tsugumo and become an airline pilot for the company of Ryoko's father. However his friend Kanzaki lied tricked him and made him join Area 88 thus crushing his dreams. In the game, Shin levels his power the quickest but it is also the weakest of all three pilots.|
 |Mickey Scymon|![image](https://user-images.githubusercontent.com/46872250/75381571-40691f00-58d9-11ea-914d-f10531c5783b.png)|Born in San Francisco, USA. Former US Navy pilot who served his country fighting in Vietnam. In the videogame he can handle the most special weapons.|
 |Greg Gates|![image](https://user-images.githubusercontent.com/46872250/75381554-39421100-58d9-11ea-9361-f191af4f0d14.png)|Greg was born in Copenhagen, Denmark. He was the former instructor to the North Atlantic Treaty Organization(N.A.T.O). Greg is the slowest pilot however he recovers from damage the quickest. 
 
 ### Non-Player Characters
-
+|Name|Image|Description|
+|----|-----|-----------|
+|Commander Saki Vashtal|-|The commander of Area 88. He appears at the level selection screen and tells you to choose a level and after choosing it, he describes a bit the level.|
+|McCoy|-|He is the owner of the weapons and aircraft shop at Area 88. He appears after choosing the level and tells you to choose or buy an aircraft, then he proceeds to show you a list of special weapons that you can buy to use at the level. The weapons available will depend on the aircraft choosed.
+### Dificulty
 
 ### Buildings 
 
@@ -30,8 +35,6 @@ The main objective of the game is to destroy or dodge a lot of enemies and their
 Before starting each level, the player can purchase planes and choose which one is it going to be used in the level. Each plane has its own capabilities and stats. After choosing the plane, you can purchase special weapons which will help you in specific moments, some have a huge area of effect while others are good for dealing damage to ground enemies, etc. The money is earned by destroying enemies and completing levels. The difficulty curve of this game is a bit high at the beggining but well balanced as you approach to the game this is why it takes a while to get used to this game but after it is played a several times it is not extremely difficult. One characteristic that benefits the player is that the enemies have the same behaviours along the levels so if the player memorizes the spawning and movement of the enemies the only thing that has to be taken care of is the bullets since their movement is determined by the player's position at the moment of shooting.
 
 One important aspect of the SNES version of the game is that the levels behave as an enemy itself. Every time you die or complete a level, all the levels move along the map getting closer to your base every time. When one level gets to your base it starts destroying it. The only way to avoid this is to complete the levels because each time you do it, the level icon turns to an 88 and stops moving.
-
-
 
 ## Controls
 ### GETTING STARTED (IN SNES)
