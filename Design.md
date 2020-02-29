@@ -6,6 +6,8 @@ The videogame has a total of 10 levels. Since we weren't able to find the sprite
 
 *Some descriptions or part of them may be taken from the [U.N. Squadron Manual](https://www.gamesdatabase.org/Media/SYSTEM/Nintendo_SNES/manual/Formated/U.N._Squadron_-_1991_-_Capcom_Co.,_Ltd..pdf) of the original game for SNES.
 
+** All the money is in-game and earned by destroying enemies, there are no external purchases available.
+
 ### Playable Characters
 |Name|Image|Description|
 |---------|-----|-----------|
@@ -19,14 +21,14 @@ The videogame has a total of 10 levels. Since we weren't able to find the sprite
 |Commander Saki Vashtal|-|The commander of Area 88. He appears at the level selection screen and tells you to choose a level and after choosing it, he describes a bit the level.|
 |McCoy|-|He is the owner of the weapons and aircraft shop at Area 88. He appears after choosing the level and tells you to choose or buy an aircraft, then he proceeds to show you a list of special weapons that you can buy to use at the level. The weapons available will depend on the aircraft choosed.
 ### Aircraft of the UN Squadron
-|Name|Image|Max Vulcan Cannon Level|Speed Class|Description|
-|----|-----|-----------------------|-----------|-----------|
-|F8E Crusader|-|5|C|The most basic of all available fighter aircraft. F8E can hit both air and ground targets effectively.|
-|F20 Tiger Shark|-|5|B|An upgraded version of the F8E Crusader with enhanced air-to-air and air-to-ground capabilities.|
-|F14D Tomcat|-|5|A| The F14D Tomcat is the fastest and most agile fighter aircraft available. Made primarily for air-to-air combar, the F14D features minimal ground based weapons.|
-|A10A Thunderbolt|-|3+3|D|The A10A Thunderbolt is primarily used to attack ground based targets. It features a twin vulcan cannon and a good selection of ground based weapons.|
-|YF23 Stealth Ray|-|6|B|The YF23 is the latest design in stealth aircraft. The Stealth Ray is undetectable to homing missiles and can use the vertical missile launcher.|
-|F200 Efreet|-|7|B|The latest in fighter technology. Developed by the Soviet Union, the Efreet is capable of handling all known weapon systems.|
+|Name|Image|Cost|Max Level|Speed Class|Description|
+|----|-----|----|-----------------------|-----------|-----------|
+|F8E Crusader|-|Free|5|C|The most basic of all available fighter aircraft. F8E can hit both air and ground targets effectively.|
+|F20 Tiger Shark|-|$250.000|5|B|An upgraded version of the F8E Crusader with enhanced air-to-air and air-to-ground capabilities.|
+|F14D Tomcat|-|$300.000|5|A| The F14D Tomcat is the fastest and most agile fighter aircraft available. Made primarily for air-to-air combar, the F14D features minimal ground based weapons.|
+|A10A Thunderbolt|-|$350.000|3+3|D|The A10A Thunderbolt is primarily used to attack ground based targets. It features a twin vulcan cannon and a good selection of ground based weapons.|
+|YF23 Stealth Ray|-|$500.000|6|B|The YF23 is the latest design in stealth aircraft. The Stealth Ray is undetectable to homing missiles and can use the vertical missile launcher.|
+|F200 Efreet|-|$1.000.000|7|B|The latest in fighter technology. Developed by the Soviet Union, the Efreet is capable of handling all known weapon systems.|
 ### Dificulty
 
 ### Buildings 
