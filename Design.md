@@ -47,7 +47,7 @@ The video game has a total of 10 levels. Since we weren't able to find the sprit
 |-|Sailing Missile|Fires a mssile straight up.|
 |-|Mega Crush|A high altitude missile which rains down lasers.
 
-###Items
+### Items
 |Image|Name|Description|
 |-----|----|-----------|
 |-|Orange Power-Up|Adds 1 to your POW total.|
@@ -83,7 +83,67 @@ Rank:0. It is the first level and thus very easy.
 |-|Tank|$300|Ground enemy which moves forwards and backwards. Aims you with his cannon and shoots.|
 |-|Green Turret|$500|Ground enemy which doesn't move. Has a cannon which aims at you and shoots.|
 |-|Orange Turret|$500|Ground enemy which doesn't move. Has a cannon which aims at you and shoots.|
-### Bosses
+|-|Big Turret|$800|Ground enemy which doesn't move. Fires bursts of 12 bullets divided in two rows with 6 bullets each.|
+### Boss
+|Image|Name|Description|
+|-----|----|-----------|
+|-|Missile Tank|Big Tank which has two attacks. The first one is a burst of 4 rockets, the second is single auto-aimed rocket shooting.| 
+## Mission 1: Frontline Base
+### Dificulty:
+Rank:0. It is the first level and thus very easy.
+### Items
+|Image|Name|How to obtain|Rarity|
+|-----|----|-------------|------|
+|-|Orange Power-Ups|It drops when enemies are destroyed.|Common|
+|-|Blue Power-Ups|It drops when enemies are destroyed.|Uncommon|
+|-|Mech|It drops by shooting to a certain area of the sky|
+### Buildings 
+|Image|Name|Function|
+|-----|----|--------|
+|-|Platform|Damages you on collision and some of them have ground enemies on top.|
+|-|Tower|Damages you con collision|
+
+
+### Enemies
+|Image|Name|Money|Description|
+|-----|----|-----|-----------|
+|-|Green Helicopters|$300|Slow helicopter which moves in all directions and shoots.|
+|-|Orange Helicopter|$300|Slightly faster than green helicopters but there is no other difference|
+|-|Tank|$300|Ground enemy which moves forwards and backwards. Aims you with his cannon and shoots.|
+|-|Green Turret|$500|Ground enemy which doesn't move. Has a cannon which aims at you and shoots.|
+|-|Orange Turret|$500|Ground enemy which doesn't move. Has a cannon which aims at you and shoots.|
+|-|Big Turret|$800|Ground enemy which doesn't move. Fires bursts of 12 bullets divided in two rows with 6 bullets each.|
+### Boss
+|Image|Name|Description|
+|-----|----|-----------|
+|-|Missile Tank|Big Tank which has two attacks. The first one is a burst of 4 rockets, the second is single auto-aimed rocket shooting.|
+
+## Mission 2: Thunderstorm
+### Dificulty:
+Rank:1. Only air enemies, high quantity of them but moderated number of shootings.
+### Items
+|Image|Name|Rarity|
+|-----|----|------|
+|-|Orange Power-Ups|Common|
+|-|Blue Power-Ups|Uncommon|
+|-|Mech|Uncommon|
+|-|Fuel Tank|Rare|
+### Buildings 
+There are no buildings in this level
+### Enemies
+|Image|Name|Money|Description|
+|-----|----|-----|-----------|
+|-|Green Helicopters|$300|Slow helicopter which moves in all directions and shoots.|
+|-|Orange Helicopter|$300|Slightly faster than green helicopters but there is no other difference|
+|-|Tank|$300|Ground enemy which moves forwards and backwards. Aims you with his cannon and shoots.|
+|-|Green Turret|$500|Ground enemy which doesn't move. Has a cannon which aims at you and shoots.|
+|-|Orange Turret|$500|Ground enemy which doesn't move. Has a cannon which aims at you and shoots.|
+|-|Big Turret|$800|Ground enemy which doesn't move. Fires bursts of 12 bullets divided in two rows with 6 bullets each.|
+### Boss
+|Image|Name|Description|
+|-----|----|-----------|
+|-|Missile Tank|Big Tank which has two attacks. The first one is a burst of 4 rockets, the second is single auto-aimed rocket shooting.|
+ 
 ## Gameplay
 U.N. Squadron is a side scrolling shooter and belongs to the shoot'em up subgenre. You can choose one out of three pilots to fight against Project 4, a group of terrorists who is approaching to your base named Area 88. Each pilot has slightly different abilities which will help you along the game (_see **Playable Characters** description below to know the abilities of each pilot_).
 
