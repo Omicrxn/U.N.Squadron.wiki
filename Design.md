@@ -78,7 +78,11 @@ Rank:0. It is the first level and thus very easy.
 ### Enemies
 |Image|Name|Money|Description|
 |-----|----|-----|-----------|
-|-|Green Helicopters||Slow helicopter which 
+|-|Green Helicopters|$300|Slow helicopter which moves in all directions and shoots.|
+|-|Orange Helicopter|$300|Slightly faster than green helicopters but there is no other difference|
+|-|Tank|$300|Ground enemy which moves forwards and backwards. Aims you with his cannon and shoots.|
+|-|Green Turret|$500|Ground enemy which doesn't move. Has a cannon which aims at you and shoots.|
+|-|Orange Turret|$500|Ground enemy which doesn't move. Has a cannon which aims at you and shoots.|
 ### Bosses
 ## Gameplay
 U.N. Squadron is a side scrolling shooter and belongs to the shoot'em up subgenre. You can choose one out of three pilots to fight against Project 4, a group of terrorists who is approaching to your base named Area 88. Each pilot has slightly different abilities which will help you along the game (_see **Playable Characters** description below to know the abilities of each pilot_).
