@@ -1,5 +1,5 @@
 # B.A.T.L. Studios
-##Team Logo
+## Team Logo
 ## Team Photo
 ![MVIMG_20200228_104856](https://user-images.githubusercontent.com/60881573/75612071-9bd91e00-5b20-11ea-8bc1-0a6c47d46632.jpg)
 # U.N. Squadron
