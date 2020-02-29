@@ -9,44 +9,60 @@ The video game has a total of 10 levels. Since we weren't able to find the sprit
 ** All the money is in-game and earned by destroying enemies, there are no external purchases available.
 
 ### Playable Characters
-|Name|Image|Description|
+|Image|Name|Description|
 |---------|-----|-----------|
-|Shin Kazama|![image](https://user-images.githubusercontent.com/46872250/75381432-039d2800-58d9-11ea-840b-f3586df39e54.png)|In the narrative he is the main character, born in Tokyo, Japan. He wants to marry his girlfriend Ryoko Tsugumo and become an airline pilot for the company of Ryoko's father. However his friend Kanzaki lied tricked him and made him join Area 88 thus crushing his dreams. In the game, Shin levels his power the quickest but it is also the weakest of all three pilots.|
-|Mickey Scymon|![image](https://user-images.githubusercontent.com/46872250/75381571-40691f00-58d9-11ea-914d-f10531c5783b.png)|Born in San Francisco, USA. Former US Navy pilot who served his country fighting in Vietnam. In the videogame he can handle the most special weapons.|
-|Greg Gates|![image](https://user-images.githubusercontent.com/46872250/75381554-39421100-58d9-11ea-9361-f191af4f0d14.png)|Greg was born in Copenhagen, Denmark. He was the former instructor to the North Atlantic Treaty Organisation(N.A.T.O). Greg is the slowest pilot however he recovers from damage the quickest. 
+|![image](https://user-images.githubusercontent.com/46872250/75381432-039d2800-58d9-11ea-840b-f3586df39e54.png)|Shin Kazama|In the narrative he is the main character, born in Tokyo, Japan. He wants to marry his girlfriend Ryoko Tsugumo and become an airline pilot for the company of Ryoko's father. However his friend Kanzaki lied tricked him and made him join Area 88 thus crushing his dreams. In the game, Shin levels his power the quickest but it is also the weakest of all three pilots.|
+|![image](https://user-images.githubusercontent.com/46872250/75381571-40691f00-58d9-11ea-914d-f10531c5783b.png)|Mickey Scymon|Born in San Francisco, USA. Former US Navy pilot who served his country fighting in Vietnam. In the videogame he can handle the most special weapons.|
+|![image](https://user-images.githubusercontent.com/46872250/75381554-39421100-58d9-11ea-9361-f191af4f0d14.png)|Greg Gates|Greg was born in Copenhagen, Denmark. He was the former instructor to the North Atlantic Treaty Organisation(N.A.T.O). Greg is the slowest pilot however he recovers from damage the quickest. 
 
 ### Non-Player Characters
-|Name|Image|Description|
+|Image|Name|Description|
 |----|-----|-----------|
-|Commander Saki Vashtal|-|The commander of Area 88. He appears at the level selection screen and tells you to choose a level and after choosing it, he describes a bit the level.|
-|McCoy|-|He is the owner of the weapons and aircraft shop at Area 88. He appears after choosing the level and tells you to choose or buy an aircraft, then he proceeds to show you a list of special weapons that you can buy to use at the level. The weapons available will depend on the aircraft chosen.
+|-|Commander Saki Vashtal|The commander of Area 88. He appears at the level selection screen and tells you to choose a level and after choosing it, he describes a bit the level.|
+|-|McCoy|He is the owner of the weapons and aircraft shop at Area 88. He appears after choosing the level and tells you to choose or buy an aircraft, then he proceeds to show you a list of special weapons that you can buy to use at the level. The weapons available will depend on the aircraft chosen.
 ### Aircraft of the UN Squadron
-|Name|Image|Cost|Max Level|Speed Class|Description|
+|Image|Name|Cost|Max Level|Speed Class|Description|
 |----|-----|----|-----------------------|-----------|-----------|
-|F8E Crusader|-|Free|5|C|The most basic of all available fighter aircraft. F8E can hit both air and ground targets effectively.|
-|F20 Tiger Shark|-|$250.000|5|B|An upgraded version of the F8E Crusader with enhanced air-to-air and air-to-ground capabilities.|
-|F14D Tomcat|-|$300.000|5|A| The F14D Tomcat is the fastest and most agile fighter aircraft available. Made primarily for air-to-air combar, the F14D features minimal ground based weapons.|
-|A10A Thunderbolt|-|$350.000|3+3|D|The A10A Thunderbolt is primarily used to attack ground based targets. It features a twin vulcan cannon and a good selection of ground based weapons.|
-|YF23 Stealth Ray|-|$500.000|6|B|The YF23 is the latest design in stealth aircraft. The Stealth Ray is undetectable to homing missiles and can use the vertical missile launcher.|
-|F200 Efreet|-|$1.000.000|7|B|The latest in fighter technology. Developed by the Soviet Union, the Efreet is capable of handling all known weapon systems.|
+|-|F8E Crusader|Free|5|C|The most basic of all available fighter aircraft. F8E can hit both air and ground targets effectively.|
+|-|F20 Tiger Shark|$250.000|5|B|An upgraded version of the F8E Crusader with enhanced air-to-air and air-to-ground capabilities.|
+|-|F14D Tomcat|$300.000|5|A| The F14D Tomcat is the fastest and most agile fighter aircraft available. Made primarily for air-to-air combar, the F14D features minimal ground based weapons.|
+|-|A10A Thunderbolt|$350.000|3+3|D|The A10A Thunderbolt is primarily used to attack ground based targets. It features a twin vulcan cannon and a good selection of ground based weapons.|
+|-|YF23 Stealth Ray|$500.000|6|B|The YF23 is the latest design in stealth aircraft. The Stealth Ray is undetectable to homing missiles and can use the vertical missile launcher.|
+|-|F200 Efreet|$1.000.000|7|B|The latest in fighter technology. Developed by the Soviet Union, the Efreet is capable of handling all known weapon systems.|
 
 ### Weapon Systems
 *The cost of weapons depends on the aircraft chosen.
-|Name|Image|Description|
+|Image|Name|Description|
 |---------|-----|-----------|
-|Cluster|-|Makes a circle of explosion around your aircraft.|
-|Falcon Missile|-|An air-to-ground missile.|
-|Phoenix Missile|-|Once fired, each missile will lock onto its own target.|
-|Super Shell|-|A Plasma Bolt of tremendous destructive power.|
+|-|Cluster|Makes a circle of explosion around your aircraft.|
+|-|Falcon Missile|An air-to-ground missile.|
+|-|Phoenix Missile|Once fired, each missile will lock onto its own target.|
+|-|Super Shell|A Plasma Bolt of tremendous destructive power.|
+|-|Bullup|Fires 5 missile shots in different directions.|
+|-|Thunder Laser|Fires 3 forward lasers.|
+|-|Bombs|A conventional bomb which must be dropped on its target.|
+|-|Napalm|When detonated, this bomb engulf the area in flames.|
+|-|Gunpod|Fires a vulcan cannon diagonally, up and to the right.|
+|-|Sailing Missile|Fires a mssile straight up.|
+|-|Mega Crush|A high altitude missile which rains down lasers.
 
-
-
+|Image|Name|Description|
+|-----|----|-----------|
+|-|Orange Power-Up|Adds 1 to your POW total.|
+|-|Blue Power-Up|Adds 3 to your POW total.|
+|-|Yashichi|Refills the fuel tank.Yashichi appears in other Capcom games, sometimes as an item, sometimes as decoration. It is inspired by the pinwheel from the TV show [ Mito Kōmon](https://en.wikipedia.org/wiki/Mito_Kōmon)|
+|-|Weapons Rack|Partially refills your current special Weapon.|
+|-|Star|Adds $5000 to your flight account.|
+|-|Mech (Mobi-Chan)| Destroys all enemies on the screen. Mobi-Chan appears in several Capcom games.It is redesigned from the Mobilsuit from [Side Arms:Hyper Dyne game](https://capcom.fandom.com/wiki/Side_Arms:_Hyper_Dyne).|
+|-|Unicorn|Sourrounds your aircraft with a shield.|
+|-|Fuel Tanks|Partially refills your fuel tank.|
 ## Mission 1: Frontline Base
 ### Dificulty
 
 ### Items
 |Image|Name|Description|
 |-----|----|-----------|
+
 ### Buildings 
 
 
