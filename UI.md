@@ -136,4 +136,4 @@ The typography can be downloaded here: [U.N. Squadron (E).zip](https://github.co
 ## Weapon selection buttons
 ![Weapons selection buttons](https://user-images.githubusercontent.com/59050279/75467323-c5147580-598b-11ea-93d1-16392aa92460.png)
 ## HUD
-![Full HUD](https://user-images.githubusercontent.com/59050279/75467428-ea08e880-598b-11ea-80d4-984804c7a99f.png)
+![HUD](https://user-images.githubusercontent.com/59050279/75636498-a1695d80-5c1f-11ea-8c7d-b7083502b59f.png)
