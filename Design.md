@@ -181,7 +181,7 @@ Rank: 3. It is very similar to the forest fortress but with a desert environment
 |![Blue Jet](https://user-images.githubusercontent.com/46872250/75632366-913f8700-5bfb-11ea-9fe6-708e96f97501.png)|Blue Jet|$300|Easy to kill jet which shoots quite often.|
 |![Medium Camuflage Jet](https://user-images.githubusercontent.com/46872250/75632359-900e5a00-5bfb-11ea-9d12-c1b81ce81e43.png)|Medium camouflage jet|$300|Easy to kill jet, moderate shooting velocity.|
 |![Big Camuflage Jet](https://user-images.githubusercontent.com/46872250/75632363-90a6f080-5bfb-11ea-92ee-e24ce2cf7672.png)|Big camouflage jet|$600|Fast jet which moves in a horizontal 'U' shape. Sometimes they appear in groups of 4 which fly very close making a huge amount of damage if collided.|
-|Truck|$300|Truck with a rocket launcher attached.|
+|![Truck](https://user-images.githubusercontent.com/46872250/75633609-96560380-5c06-11ea-9cae-c1a78bfdb083.png)|Truck|$300|Truck with a rocket launcher attached.|
 |![Grey Tank](https://user-images.githubusercontent.com/46872250/75633290-eaabb400-5c03-11ea-8ee1-b7fb2ab1e023.png)|Grey Tank|$600|Ground-moving enemy which shoots bullets.|
 |![Grey Missile Turret](https://user-images.githubusercontent.com/46872250/75633100-6278df00-5c02-11ea-8877-6c43cec7dd3c.png)|Grey Missile Turret|$300|Ground-static enemy which shoots missiles.|
 |![Orange Missile Turret](https://user-images.githubusercontent.com/46872250/75633102-63117580-5c02-11ea-8252-7fa3835fe2d1.png)|Orange Missile Turret|$300|Ground-static enemy which shoots missiles.|
@@ -352,8 +352,7 @@ Rank: 6. A huge amount of enemies and a hard boss.
 |![Grey Missile Turret](https://user-images.githubusercontent.com/46872250/75633100-6278df00-5c02-11ea-8877-6c43cec7dd3c.png)|Grey Missile Turret|$300|Ground-static enemy which shoots missiles.|
 |![Orange Missile Turret](https://user-images.githubusercontent.com/46872250/75633102-63117580-5c02-11ea-8252-7fa3835fe2d1.png)|Orange Missile Turret|$300|Ground-static enemy which shoots missiles.|
 |![Harpoon](https://user-images.githubusercontent.com/46872250/75633899-580e1380-5c09-11ea-9a39-1a97b2fdd5f2.png)|Harpoon|$300|Static enemy which shoots harpoons.|
-|![Guided Turret](https://user-images.githubusercontent.com/46872250/75633901-58a6aa00-5c09-11ea-8b72-1276aa19d7fd.png)
-|Mini Guided Turrets|$600|
+|![Guided Turret](https://user-images.githubusercontent.com/46872250/75633901-58a6aa00-5c09-11ea-8b72-1276aa19d7fd.png)|Mini Guided Turrets|$600|Turrets attached to a platform that moves through a railway.|
 ### Boss
 |Image|Name|Description|
 |-----|----|-----------|
