@@ -191,7 +191,7 @@ Rank: 3. It is very similar to the forest fortress but with a desert environment
 |-----|----|-----------|
 |-|Ground Carrier|Large Carrier which has 3 weapons. The first one is a rocket shuttle, the second an aircraft shuttle and the third is a missile launcher with a bullet turret attached.|
 
-## Mission 5: Mini Stealth Fighters.
+## Mission 5: Mini Stealth Fighters
 ### Difficulty:
 Rank: 2. This is a very short level with few enemies and the boss attacks are easy to dodge.
 ### Items
