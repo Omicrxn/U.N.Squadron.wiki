@@ -144,14 +144,14 @@ Rank: 4. Very fast-paced level but has a high number of enemies and a quite diff
 |-|Small camouflage jet|$300|Easy to kill jet, slow shooting velocity.|
 |-|Big camouflage jet|$600|Fast jet which moves in a horizontal 'U' shape. Sometimes they appear in groups of 4 which fly very close making a huge amount of damage if collided.|
 |-|Blue Jet|$300|Easy to kill jet which shoots quite often.|
-|-|Gray Jet|$300|Easy to kill jet which shoots very slowly. They hover.|
+|-|Grey Jet|$300|Easy to kill jet which shoots very slowly. They hover.|
 |-|Small Orange Jet|$300|Easy to kill jet which shoots very slowly.|
 |-|Brown Plane|$300|Slow jet which shoots often. They hover.|
 |-|Grey Missile Tank|$600|Ground-moving enemy which shoots missiles.|
 |-|Orange Missile Tank|$600|Ground-moving enemy which shoots missiles.|
 |-|Grey Missile Turret|$300|Ground-static enemy which shoots missiles.|
 |-|Orange Missile Turret|$300|Ground-static enemy which shoots missiles.|
-|FlameThrower|$800|Ground-static enemy which shoots flames vertically.|
+|-|FlameThrower|$800|Ground-static enemy which shoots flames vertically.|
 
 ### Boss
 |Image|Name|Description|
@@ -285,9 +285,79 @@ Rank: 4. Lots of enemies.
 ### Boss
 |Image|Name|Description|
 |-----|----|-----------|
-|-|SR-71 Blackbird.|Big airplane, it attacks by launching clusters that explode into small auto-aimed missiles.|
+|-|SR-71 Blackbird|Big airplane, it attacks by launching clusters that explode into small auto-aimed missiles.|
 
+## Mission 9: Cave
+### Difficulty: 
+Rank: 5. A huge amount of enemies and a hard boss.
 
+### Items
+|Image|Name|Rarity|
+|-----|----|------|
+|-|Orange Power-Ups|Common|
+|-|Blue Power-Ups|Uncommon|
+|-|Unicorn|Legendary|
+
+### Buildings
+There are no buildings on this level.
+### Enemies
+|Image|Name|Money|Description|
+|-----|----|-----|-----------|
+|-|Medium camouflage jet|$300|Easy to kill jet, moderate shooting velocity.|
+|-|Grey Jet|$300|Easy to kill jet which shoots very slowly. They hover.| 
+|-|Blue Jet|$300|Easy to kill jet which shoots quite often.|
+|-|Brown Plane|$300|Slow jet which shoots often. They hover.|
+|-|Orange Plane|$300|Slow jet which shoots often. They hover.|
+|-|Small Grey Turret|$500|Static enemy, can be found in ceiling and bottom. Fires bullets.|
+|-|Small Orange Turret|$500|Static enemy, can be found in ceiling and bottom. Fires bullets.|
+|-|Green Turret|$500|Ground enemy which doesn't move. Has a cannon which aims at you and shoots.|
+|-|Orange Turret|$500|Ground enemy which doesn't move. Has a cannon which aims at you and shoots.|
+|-|Big Turret|$800|Ground enemy which doesn't move. Fires bursts of 12 bullets divided into two rows with 6 bullets each.|
+|-|FlameThrower|$800|Ground-static enemy which shoots flames vertically.|
+### Boss
+|Image|Name|Description|
+|-----|----|-----------|
+|-|Ceiling Machine|Big machine that moves on the ceiling, can only be destroyed shooting at the center of it. It has two flamethrowers attached. Aside from the boss, on the ground, there are multiple turrets and flamethrowers appearing from the sides.|
+
+## Mission 10: Project 4 Base
+### Difficulty: 
+Rank: 6. A huge amount of enemies and a hard boss.
+
+### Items
+|Image|Name|Rarity|
+|-----|----|------|
+|-|Orange Power-Ups|Common|
+|-|Blue Power-Ups|Uncommon|
+|-|Mech|Uncommon|
+|-|Unicorn|Legendary|
+
+### Buildings
+|Image|Name|Function|
+|-----|----|--------|
+|-|Flying Rocks|Rocks that fly and when destroyed they split into three little flying rocks.|
+### Enemies
+|Image|Name|Money|Description|
+|-----|----|-----|-----------|
+|-|Green Helicopters|$300|Slow helicopter which moves in all directions and shoots.|
+|-|Orange Helicopter|$300|Slightly faster than green helicopters but there is no other difference|
+|-|Medium camouflage jet|$300|Easy to kill jet, moderate shooting velocity.|
+|-|Blue Jet|$300|Easy to kill jet which shoots quite often.|
+|-|Grey Jet|$300|Easy to kill jet which shoots very slowly. They hover.|
+|-|Brown Plane|$300|Slow jet which shoots often. They hover.|
+|-|Orange Plane|$300|Slow jet which shoots often. They hover.|
+|-|Grey Tank|$600|Ground-moving enemy which shoots bullets.|
+|-|Small Grey Turret|$500|Static enemy, can be found in ceiling and bottom. Fires bullets.|
+|-|Small Orange Turret|$500|Static enemy, can be found in ceiling and bottom. Fires bullets.|
+|-|Green Turret|$500|Ground enemy which doesn't move. Has a cannon which aims at you and shoots.|
+|-|Grey Missile Turret|$300|Ground-static enemy which shoots missiles.|
+|-|Orange Missile Turret|$300|Ground-static enemy which shoots missiles.|
+|-|Harpoon|$300|Static enemy which shoots harpoons.|
+|-|Mini Guided Turrets|$600|
+### Boss
+|Image|Name|Description|
+|-----|----|-----------|
+|-|Sub Boss: Giant VTOL aircraft|This boss launches vertical missiles from the back, releases turrets that attach to the ground and then shoot and finally has a machine gun attached to the front part of the aircraft.|
+|-|Final Boss: Project 4 Ship|This aircraft has a lot of medium turrets attached to it, to defeat we need to destroy the center of the aircraft and destroy the blue orb inside it.|
 
 ## Gameplay
 U.N. Squadron is a side-scrolling shooter and belongs to the shoot'em up subgenre. You can choose one out of three pilots to fight against Project 4, a group of terrorists who are approaching your base named Area 88. Each pilot has slightly different abilities which will help you along with the game (_see **Playable Characters** description below to know the abilities of each pilot_).
