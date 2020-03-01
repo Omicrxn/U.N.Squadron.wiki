@@ -202,7 +202,7 @@ There are no buildings on this level.
 |Image|Name|Money|Description|
 |-----|----|-----|-----------|
 |-|Small camouflage jet|$300|Easy to kill jet, slow shooting velocity.|
-|-|Gray Jet|$300|Easy to kill jet which shoots very slowly. They hover.|
+|-|Grey Jet|$300|Easy to kill jet which shoots very slowly. They hover.|
 ### Boss
 |Image|Name|Description|
 |-----|----|-----------|
@@ -253,6 +253,41 @@ There are no buildings on this level.
 |Image|Name|Description|
 |-----|----|-----------|
 |-|Battleship 'Minks'|Minks is a battleship with a very good arsenal. It has all small and big turrets as well as small rapid fire missile launchers.|
+
+
+## Mission 8: Canyon
+### Difficulty: 
+Rank: 4. Lots of enemies.
+
+### Items
+|Image|Name|Rarity|
+|-----|----|------|
+|-|Orange Power-Ups|Common|
+|-|Blue Power-Ups|Uncommon|
+
+### Buildings
+|Image|Name|Function|
+|-----|----|--------|
+|-|Cannons in rock|Its function is to block the way and damage our plane with bullets.|
+### Enemies
+|Image|Name|Money|Description|
+|-----|----|-----|-----------|
+|-|Green Helicopters|$300|Slow helicopter which moves in all directions and shoots.|
+|-|Orange Helicopter|$300|Slightly faster than green helicopters but there is no other difference|
+|-|Medium camouflage jet|$300|Easy to kill jet, moderate shooting velocity.|
+|-|Blue Jet|$300|Easy to kill jet which shoots quite often.|
+|-|Stealth Fighters|$300|They move slowly in diagonal to the right and then turn around very fast and go horizontally to the left while shooting.|
+|-|Orange Stealth Fighters|$300|They move slowly in diagonal to the right and then turn around very fast and go horizontally to the left while shooting. They are a bit faster than the Stealth Fighters.|
+|-|Grey Missile Turret|$300|Ground-static enemy which shoots missiles.|
+|-|Bomber|$300|Aircraft that shoots bombs.|
+|-|Truck|$300|Truck with a rocket launcher attached.|
+
+### Boss
+|Image|Name|Description|
+|-----|----|-----------|
+|-|SR-71 Blackbird.|Big airplane, it attacks by launching clusters that explode into small auto-aimed missiles.|
+
+
 
 ## Gameplay
 U.N. Squadron is a side-scrolling shooter and belongs to the shoot'em up subgenre. You can choose one out of three pilots to fight against Project 4, a group of terrorists who are approaching your base named Area 88. Each pilot has slightly different abilities which will help you along with the game (_see **Playable Characters** description below to know the abilities of each pilot_).
