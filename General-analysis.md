@@ -1,15 +1,16 @@
 ## History of the game
-U.N. Squadron, originally known as Area 88 in Japan, is a shoot’em up single-player game (horizontal scrolling shooter) that was released by Capcom for arcade systems. Its story was originally from the Kaoru Shintani’s manga also called Area 88, featuring the same main characters, that was made a third party OVA in 1985 to create a TV series and this game. 
+U.N. Squadron, originally known as Area 88 in Japan, is a shoot’em up single-player game (horizontal scrolling shooter) that was released by Capcom for arcade systems that used the CPS arcade hardware developed by Capcom itself. Its story was originally from the Kaoru Shintani’s manga also called Area 88, featuring the same main characters, that was made a third party OVA in 1985 to create a TV series and this game. 
 
-The arcade version of Area 88 was launched in August 1989. It was followed by its SNES version that was released on 26 July, 1991 in Japan; September, 1991 for North America and December, 1992 for Europe. The main idea for the game, as Capcom director Yoshiki Okamoto commented is to use the image of known characters from other media to attract a wider audience but changing the mission of the squad; in this case to fight the terrorist group of Project 4.
+The arcade version of Area 88 was launched in August 1989. It was followed by its Super Nintendo Entertainment System (SNES) version that was released on 26 July, 1991 in Japan; September, 1991 for North America and December, 1992 for Europe. The main idea for the game, as Capcom director Yoshiki Okamoto commented is to use the image of known characters from other media to attract a wider audience but changing the mission of the squad; in this case to fight the terrorist group of Project 4.
 
-![un_squadron_caratula](https://user-images.githubusercontent.com/60881573/75626710-2cb80400-5bca-11ea-8989-da63c31e4afb.jpg)
+![un_squadron_caratula](https://user-images.githubusercontent.com/60881573/75626710-2cb80400-5bca-11ea-8989-da63c31e4afb.jpg)![u n  caratula](https://user-images.githubusercontent.com/60881573/75626707-2033ab80-5bca-11ea-9f6f-2b86c491240f.png)
 
 ## The Game
 U.N. Squadron is an arcade scrolling shooter game released by Capcom in 1989. The title was competing with other Capcom games such as 1942 and 1943: The Battle of Midway (but these were vertical scrolling games), and its descendant: Carrier Air Wing that brought the best from the last three.
 
 ![1181242184167](https://user-images.githubusercontent.com/60881573/75625758-74865d80-5bc1-11ea-8266-316addfc12eb.jpg)
-![u n  caratula](https://user-images.githubusercontent.com/60881573/75626707-2033ab80-5bca-11ea-9f6f-2b86c491240f.png)
+
+The Japanese gaming magazine, Weekly Famitsu gave the Super Famicom (or SNES) version a 28 out of 40 score; IGN placed the title in the 37th position on the "Top 100 Super Nintendo Games" ranking that, in fact, is the highest ranked scroller shooter game. Furthermore, Entertainment Weekly gave the SNES version an A and ranked the game as the #12 greatest game of 1991.
 
 ### Similar games
 From the competition, U.N. Squadron had to stand out between games like: 
