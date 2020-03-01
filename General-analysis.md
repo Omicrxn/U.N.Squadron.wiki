@@ -1,7 +1,9 @@
 ## History of the game
 U.N. Squadron, originally known as Area 88 in Japan, was released by Capcom for arcade systems and used the CPS arcade hardware, developed by Capcom itself. Its story was originally from the Kaoru Shintani’s manga also called Area 88, featuring the same main characters, that was made a third party OVA in 1985 to create a TV series and this game. 
 
-The arcade version of Area 88 was launched in August 1989. It was followed by its Super Nintendo Entertainment System (SNES) version that was released on 26 July, 1991 in Japan; September, 1991 for North America and December, 1992 for Europe. The main idea for the game, as Capcom director Yoshiki Okamoto commented is to use the image of known characters from other media to attract a wider audience but changing the mission of the squad; in this case to fight the terrorist group of Project 4.
+The arcade version of Area 88 (only in Japan) was launched in August 1989. It was followed by its Super Nintendo Entertainment System (SNES) version that was released on 26 July, 1991 in Japan; September, 1991 for North America and December, 1992 for Europe. The title was also ported to 8-bit computers and others; such as: Amiga, Atari ST, Commodore 64, ZX Spectrum etc.
+
+The main idea for the game, as Capcom director Yoshiki Okamoto commented is to use the image of known characters from other media to attract a wider audience but changing the mission of the squad; in this case to fight the terrorist group of Project 4.
 
 ![un_squadron_caratula](https://user-images.githubusercontent.com/60881573/75626710-2cb80400-5bca-11ea-8989-da63c31e4afb.jpg)![u n  caratula](https://user-images.githubusercontent.com/60881573/75626707-2033ab80-5bca-11ea-9f6f-2b86c491240f.png)
 
