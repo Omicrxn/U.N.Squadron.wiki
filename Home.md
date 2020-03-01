@@ -13,7 +13,6 @@ U.N. Squadron was developed and published by Capcom on December 31, 1989. Initia
 While at the moment Capcom was developing vertically scrolling shooters, U.N.Squadron was a side-scrolling shooter with great graphics for the time. One of the main attributes that makes U.N.Squadron stand out from the rest of shooters is it's RPG elements with a lot of customization. You can buy new airplanes and equip them with the weapons you choose.
 
 ![Gameplay](https://gamefabrique.com/storage/screenshots/snes/un-squadron-03.png)
-
 ## Team Members
 |NAME|ROLE|GITHUB|
 |----|----|------|
