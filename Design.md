@@ -247,12 +247,12 @@ There are no buildings on this level.
 |![Blue Jet](https://user-images.githubusercontent.com/46872250/75632366-913f8700-5bfb-11ea-9fe6-708e96f97501.png)|Blue Jet|$300|Easy to kill jet which shoots quite often.|
 |![Big Camuflage Jet](https://user-images.githubusercontent.com/46872250/75632363-90a6f080-5bfb-11ea-92ee-e24ce2cf7672.png)|Big camouflage jet|$600|Fast jet which moves in a horizontal 'U' shape. Sometimes they appear in groups of 4 which fly very close making a huge amount of damage if collided.|
 |![Big Orange Jet](https://user-images.githubusercontent.com/46872250/75632364-90a6f080-5bfb-11ea-8401-645308668942.png)|Big Orange jet|$600|Fast jet which moves in a horizontal 'U' shape. Sometimes they appear in groups of 4 which fly very close making a huge amount of damage if collided.|
-|-|Stealth Fighters|$300|They move slowly in diagonal to the right and then turn around very fast and go horizontally to the left while shooting.|
-|-|Boats|$300|Water enemies, when they are near us, they fire missiles vertically.|
+|![Stealth Fighters](https://user-images.githubusercontent.com/46872250/75633548-f009fe00-5c05-11ea-8c29-e1c9f4cdc83c.png)|Stealth Fighters|$300|They move slowly in diagonal to the right and then turn around very fast and go horizontally to the left while shooting.|
+|![Boat](https://user-images.githubusercontent.com/46872250/75633547-ef716780-5c05-11ea-9a67-9c01c779e5da.png)|Boats|$300|Water enemies, when they are near us, they fire missiles vertically.|
 ### Boss
 |Image|Name|Description|
 |-----|----|-----------|
-|-|Battleship 'Minks'|Minks is a battleship with a very good arsenal. It has all small and big turrets as well as small rapid fire missile launchers.|
+|![Minks](https://user-images.githubusercontent.com/46872250/75633551-f8623900-5c05-11ea-8248-9da12e3c2a24.png)|Battleship 'Minks'|Minks is a battleship with a very good arsenal. It has all small and big turrets as well as small rapid fire missile launchers.|
 
 
 ## Mission 8: Canyon
@@ -276,16 +276,16 @@ Rank: 4. Lots of enemies.
 |![Orange Helicopter](https://user-images.githubusercontent.com/46872250/75631724-8e419800-5bf5-11ea-943f-23376216a58b.png)|Orange Helicopter|$300|Slightly faster than green helicopters but there is no other difference|
 |![Medium Camuflage Jet](https://user-images.githubusercontent.com/46872250/75632359-900e5a00-5bfb-11ea-9d12-c1b81ce81e43.png)|Medium camouflage jet|$300|Easy to kill jet, moderate shooting velocity.|
 |![Blue Jet](https://user-images.githubusercontent.com/46872250/75632366-913f8700-5bfb-11ea-9fe6-708e96f97501.png)|Blue Jet|$300|Easy to kill jet which shoots quite often.|
-|-|Stealth Fighters|$300|They move slowly in diagonal to the right and then turn around very fast and go horizontally to the left while shooting.|
-|-|Orange Stealth Fighters|$300|They move slowly in diagonal to the right and then turn around very fast and go horizontally to the left while shooting. They are a bit faster than the Stealth Fighters.|
+|![Stealth Fighters](https://user-images.githubusercontent.com/46872250/75633548-f009fe00-5c05-11ea-8c29-e1c9f4cdc83c.png)|Stealth Fighters|$300|They move slowly in diagonal to the right and then turn around very fast and go horizontally to the left while shooting.|
+|![Orange Stealth Fighter](https://user-images.githubusercontent.com/46872250/75633608-95bd6d00-5c06-11ea-9fc7-07e0a176ad3b.png)|Orange Stealth Fighters|$300|They move slowly in diagonal to the right and then turn around very fast and go horizontally to the left while shooting. They are a bit faster than the Stealth Fighters.|
 |![Grey Missile Turret](https://user-images.githubusercontent.com/46872250/75633100-6278df00-5c02-11ea-8877-6c43cec7dd3c.png)|Grey Missile Turret|$300|Ground-static enemy which shoots missiles.|
-|-|Bomber|$300|Aircraft that shoots bombs.|
-|-|Truck|$300|Truck with a rocket launcher attached.|
+|![Bomber](https://user-images.githubusercontent.com/46872250/75633631-dd43f900-5c06-11ea-8a18-5c586a354ff1.png)|Bomber|$300|Aircraft that shoots bombs.|
+|![Truck](https://user-images.githubusercontent.com/46872250/75633609-96560380-5c06-11ea-9cae-c1a78bfdb083.png)|Truck|$300|Truck with a rocket launcher attached.|
 
 ### Boss
 |Image|Name|Description|
 |-----|----|-----------|
-|-|SR-71 Blackbird|Big airplane, it attacks by launching clusters that explode into small auto-aimed missiles.|
+|![SR-71](https://user-images.githubusercontent.com/46872250/75633654-23995800-5c07-11ea-80de-6cc6e6c40dcb.png)|SR-71 Blackbird|Big airplane, it attacks by launching clusters that explode into small auto-aimed missiles.|
 
 ## Mission 9: Cave
 ### Difficulty: 
