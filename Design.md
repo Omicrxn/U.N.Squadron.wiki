@@ -40,29 +40,29 @@ The video game has a total of 10 levels. Since we weren't able to find the sprit
 *The cost of weapons depends on the aircraft chosen.
 |Image|Name|Description|
 |---------|-----|-----------|
-|-|Cluster|Makes a circle of explosion around your aircraft.|
-|-|Falcon Missile|An air-to-ground missile.|
-|-|Phoenix Missile|Once fired, each missile will lock onto its own target.|
-|-|Super Shell|A Plasma Bolt of tremendous destructive power.|
-|-|Bullup|Fires 5 missile shots in different directions.|
-|-|Thunder Laser|Fires 3 forward lasers.|
-|-|Bombs|A conventional bomb which must be dropped on its target.|
-|-|Napalm|When detonated, this bomb engulf the area in flames.|
-|-|Gunpod|Fires a Vulcan cannon diagonally, up and to the right.|
-|-|Sailing Missile|Fires a missile straight up.|
-|-|Mega Crush|A high altitude missile that rains down lasers.
+|![Untitled-1](https://user-images.githubusercontent.com/46872250/75631273-c8a93600-5bf1-11ea-93b3-f3df3dca1520.png)|Cluster|Makes a circle of explosion around your aircraft.|
+|![Untitled-3](https://user-images.githubusercontent.com/46872250/75631275-c941cc80-5bf1-11ea-9e20-6488274a18f9.png)|Falcon Missile|An air-to-ground missile.|
+|![Untitled-2](https://user-images.githubusercontent.com/46872250/75631274-c941cc80-5bf1-11ea-9915-b196a7056226.png)|Phoenix Missile|Once fired, each missile will lock onto its own target.|
+|![Untitled-5](https://user-images.githubusercontent.com/46872250/75631277-c9da6300-5bf1-11ea-81c8-2d88295441c6.png)|Super Shell|A Plasma Bolt of tremendous destructive power.|
+|![Untitled-4](https://user-images.githubusercontent.com/46872250/75631276-c941cc80-5bf1-11ea-88d3-91da622db703.png)|Bullup|Fires 5 missile shots in different directions.|
+|![Untitled-6](https://user-images.githubusercontent.com/46872250/75631279-c9da6300-5bf1-11ea-9d0c-792f05e2fe45.png)|Thunder Laser|Fires 3 forward lasers.|
+|![Untitled-7](https://user-images.githubusercontent.com/46872250/75631280-ca72f980-5bf1-11ea-88b9-227bb50a56e1.png)|Bombs|A conventional bomb which must be dropped on its target.|
+|![Untitled-8](https://user-images.githubusercontent.com/46872250/75631282-ca72f980-5bf1-11ea-896b-a7e7ceda9326.png)|Napalm|When detonated, this bomb engulf the area in flames.|
+|![Untitled-9](https://user-images.githubusercontent.com/46872250/75631283-ca72f980-5bf1-11ea-9d15-2ffabc58a0c8.png)|Gunpod|Fires a Vulcan cannon diagonally, up and to the right.|
+|![Untitled-10](https://user-images.githubusercontent.com/46872250/75631284-ca72f980-5bf1-11ea-8a6b-d5babfc74013.png)|Sailing Missile|Fires a missile straight up.|
+|![Untitled-11](https://user-images.githubusercontent.com/46872250/75631326-263d8280-5bf2-11ea-96f7-486fbaa27c46.png)|Mega Crush|A high altitude missile that rains down lasers.
 
 ### Items
 |Image|Name|Description|
-|-----|----|-----------|
-|-|Orange Power-Up|Adds 1 to your POW total.|
-|-|Blue Power-Up|Adds 3 to your POW total.|
-|-|Yashichi|Refills the fuel tank. Yashichi appears in other Capcom games, sometimes as an item, sometimes as a decoration. It is inspired by the pinwheel from the TV show [ Mito Kōmon](https://en.wikipedia.org/wiki/Mito_Kōmon)|
-|-|Weapons Rack|Partially refills your current special Weapon.|
-|-|Star|Adds $5000 to your flight account.|
-|-|Mech (Mobi-Chan)| Destroys all enemies on the screen. Mobi-Chan appears in several Capcom games. It is redesigned from the Mobilsuit from [Side Arms: Hyper Dyne game](https://capcom.fandom.com/wiki/Side_Arms:_Hyper_Dyne).|
-|-|Unicorn|Sourrounds your aircraft with a shield.|
-|-|Fuel Tanks|Partially refills your fuel tank.|
+|:-----:|:----:|:-----------:|
+|![image](https://user-images.githubusercontent.com/46872250/75630764-af05ef80-5bed-11ea-899c-cd49cfb13ae4.png)|Orange Power-Up|Adds 1 to your POW total.|
+|![Untitled-1](https://user-images.githubusercontent.com/46872250/75630631-ce504d00-5bec-11ea-970a-ce8bee78334b.png)|Blue Power-Up|Adds 3 to your POW total.|
+|![Untitled-1](https://user-images.githubusercontent.com/46872250/75630816-13c14a00-5bee-11ea-9751-03d0a759532d.png)|Yashichi|Refills the fuel tank. Yashichi appears in other Capcom games, sometimes as an item, sometimes as a decoration. It is inspired by the pinwheel from the TV show [ Mito Kōmon](https://en.wikipedia.org/wiki/Mito_Kōmon)|
+|![Untitled-1](https://user-images.githubusercontent.com/46872250/75630878-9ba75400-5bee-11ea-9849-aef6f1a1aee9.png)|Weapons Rack|Partially refills your current special Weapon.|
+|![Untitled-1](https://user-images.githubusercontent.com/46872250/75630975-2c7e2f80-5bef-11ea-8ecc-162ea1dafd13.png)|Star|Adds $5000 to your flight account.|
+|![Untitled-1](https://user-images.githubusercontent.com/46872250/75631073-1f157500-5bf0-11ea-8034-6cab5b7bae8c.png)|Mech (Mobi-Chan)| Destroys all enemies on the screen. Mobi-Chan appears in several Capcom games. It is redesigned from the Mobilsuit from [Side Arms: Hyper Dyne game](https://capcom.fandom.com/wiki/Side_Arms:_Hyper_Dyne).|
+|![Untitled-1](https://user-images.githubusercontent.com/46872250/75631013-972f6b00-5bef-11ea-9180-e11cf8d0264f.png)|Unicorn|Sourrounds your aircraft with a shield.|
+|![Untitled-1](https://user-images.githubusercontent.com/46872250/75630922-db6e3b80-5bee-11ea-8940-c05e2874acec.png)|Fuel Tanks|Partially refills your fuel tank.|
 
 ## Mission 1: Frontline Base
 ### Difficulty:
