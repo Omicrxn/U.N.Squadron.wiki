@@ -8,8 +8,12 @@ Select a player/ Choose area: https://github.com/Omicrxn/U.N.Squadron/blob/maste
 ![image](https://user-images.githubusercontent.com/59049900/75629063-2b450680-5bdf-11ea-927e-36b3575ac90d.png)
 ![image](https://user-images.githubusercontent.com/59049900/75629099-7b23cd80-5bdf-11ea-9c51-0a8aa0c26c2f.png)
 Store: https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/music%20un/soundtrack/shop.ogg
+
 ![image](https://user-images.githubusercontent.com/59049900/75629130-a1e20400-5bdf-11ea-8ffe-a42e62429181.png)
 
+Frontline Base: 
+https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/music%20un/soundtrack/front-line_base.ogg
+![image](https://user-images.githubusercontent.com/59049900/75629152-d35acf80-5bdf-11ea-9dae-a1a1e5a9f615.png)
 
 ## FX
 There are lots of sounds for the various weapons and explosions, as well as a collision sound effect that almost makes you feel the impact. These effects are all in a file called "events".
