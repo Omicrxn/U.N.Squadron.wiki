@@ -146,7 +146,7 @@ Rank: 4. Very fast-paced level but has a high number of enemies and a quite diff
 |-|Blue Jet|$300|Easy to kill jet which shoots quite often.|
 |-|Gray Jet|$300|Easy to kill jet which shoots very slowly. They hover.|
 |-|Small Orange Jet|$300|Easy to kill jet which shoots very slowly.|
-|-|Brown Jet|$300|Slow jet which shoots often. They hover.|
+|-|Brown Plane|$300|Slow jet which shoots often. They hover.|
 |-|Grey Missile Tank|$600|Ground-moving enemy which shoots missiles.|
 |-|Orange Missile Tank|$600|Ground-moving enemy which shoots missiles.|
 |-|Grey Missile Turret|$300|Ground-static enemy which shoots missiles.|
@@ -198,6 +198,8 @@ Rank: 2. This is a very short level with few enemies and the boss attacks are ea
 There are no items in this level.
 
 ### Enemies
+|Image|Name|Money|Description|
+|-----|----|-----|-----------|
 |-|Small camouflage jet|$300|Easy to kill jet, slow shooting velocity.|
 |-|Gray Jet|$300|Easy to kill jet which shoots very slowly. They hover.|
 ### Boss
@@ -205,6 +207,20 @@ There are no items in this level.
 |-----|----|-----------|
 |-|Mini Stealth Fighters|Three mini stealth jets which shoot small bombs .|
 
+## Mission 6: Ocean 1
+### Difficulty:
+Rank: 3. The boss is more or less hard but since the level starts right into the boss fight, is not that difficult compared to other missions. Some small enemies appear from time to time  
+
+### Items
+There are no items in this level.
+### Enemies
+|Image|Name|Money|Description|
+|-----|----|-----|-----------|
+|-|Brown Jet|$300|Small jet which flights diagonally while shooting a bullet or two.|
+### Boss
+|Image|Name|Description|
+|-----|----|-----------|
+|-|Nuclear Submarine 'Seavet'|This boss is constantly emerging and submerging from the water. It has three main attacks. The first one the submarine emerges slowly from water and launches a row of missiles, in the second attack the submarine emerges rapidly from water in diagonal and at the same time, it fires a missile, if our player is flying low, either the missile or the submarine collides with us thus damaging our aircraft. In the last attack the submarine goes under the water and fires a row of missiles, it is very similar to the first attack. If the missiles are destroyed in the first attack or they get to the sky in the third attack, the missiles will explode and release small bombs.|
 ## Gameplay
 U.N. Squadron is a side-scrolling shooter and belongs to the shoot'em up subgenre. You can choose one out of three pilots to fight against Project 4, a group of terrorists who are approaching your base named Area 88. Each pilot has slightly different abilities which will help you along with the game (_see **Playable Characters** description below to know the abilities of each pilot_).
 
