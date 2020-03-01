@@ -16,25 +16,25 @@ The video game has a total of 10 levels. Since we weren't able to find the sprit
 
 ### Playable Characters
 |Image|Name|Description|
-|---------|-----|-----------|
+|:----: |:----: |:----: |
 |![image](https://user-images.githubusercontent.com/46872250/75381432-039d2800-58d9-11ea-840b-f3586df39e54.png)|Shin Kazama|In the narrative, he is the main character, born in Tokyo, Japan. He wants to marry his girlfriend Ryoko Tsugumo and become an airline pilot for the company of Ryoko's father. However, his friend Kanzaki lied tricked him and made him join Area 88 thus crushing his dreams. In the game, Shin levels his power the quickest but it is also the weakest of all three pilots.|
 |![image](https://user-images.githubusercontent.com/46872250/75381571-40691f00-58d9-11ea-914d-f10531c5783b.png)|Mickey Scymon|Born in San Francisco, USA. Former US Navy pilot who served his country fighting in Vietnam. In the videogame, he can handle the most special weapons.|
 |![image](https://user-images.githubusercontent.com/46872250/75381554-39421100-58d9-11ea-9361-f191af4f0d14.png)|Greg Gates|Greg was born in Copenhagen, Denmark. He was the former instructor to the North Atlantic Treaty Organisation(N.A.T.O). Greg is the slowest pilot however he recovers from the damage the quickest. 
 
 ### Non-Player Characters
 |Image|Name|Description|
-|----|-----|-----------|
-|-|Commander Saki Vashtal|The commander of Area 88. He appears at the level selection screen and tells you to choose a level and after choosing it, he describes a bit the level.|
-|-|McCoy|He is the owner of the weapons and aircraft shop at Area 88. He appears after choosing the level and tells you to choose or buy an aircraft, then he proceeds to show you a list of special weapons that you can buy to use at the level. The weapons available will depend on the aircraft chosen.
+|:----: |:----: |:----: |
+|![image](https://user-images.githubusercontent.com/46872250/75629877-3b141900-5be6-11ea-9202-4ff874a81fe1.png)|Commander Saki Vashtal|The commander of Area 88. He appears at the level selection screen and tells you to choose a level and after choosing it, he describes a bit the level.|
+|![Untitled-1](https://user-images.githubusercontent.com/46872250/75629962-0a80af00-5be7-11ea-8ecc-fc03cf9a2525.png)|McCoy|He is the owner of the weapons and aircraft shop at Area 88. He appears after choosing the level and tells you to choose or buy an aircraft, then he proceeds to show you a list of special weapons that you can buy to use at the level. The weapons available will depend on the aircraft chosen.
 ### Aircraft of the UN Squadron
 |Image|Name|Cost|Max Level|Speed Class|Description|
-|----|-----|----|-----------------------|-----------|-----------|
-|-|F8E Crusader|Free|5|C|The most basic of all available fighter aircraft. F8E can hit both air and ground targets effectively.|
-|-|F20 Tiger Shark|$250.000|5|B|An upgraded version of the F8E Crusader with enhanced air-to-air and air-to-ground capabilities.|
-|-|F14D Tomcat|$300.000|5|A| The F14D Tomcat is the fastest and most agile fighter aircraft available. Made primarily for air-to-air combat, the F14D features minimal ground-based weapons.|
-|-|A10A Thunderbolt|$350.000|3+3|D|The A10A Thunderbolt is primarily used to attack ground-based targets. It features a twin Vulcan cannon and a good selection of ground-based weapons.|
-|-|YF23 Stealth Ray|$500.000|6|B|The YF23 is the latest design in stealth aircraft. The Stealth Ray is undetectable to homing missiles and can use the vertical missile launcher.|
-|-|F200 Efreet|$1.000.000|7|B|The latest in fighter technology. Developed by the Soviet Union, the Efreet is capable of handling all known weapon systems.|
+|:----: |:----: |:----: |:----: |:----: |:----: |
+|![image](https://user-images.githubusercontent.com/46872250/75630090-eb365180-5be7-11ea-9ba0-959c42c54a96.png)|F8E Crusader|Free|5|C|The most basic of all available fighter aircraft. F8E can hit both air and ground targets effectively.|
+|![Untitled-1](https://user-images.githubusercontent.com/46872250/75630208-f8077500-5be8-11ea-8053-d13520d36853.png)|F20 Tiger Shark|$250.000|5|B|An upgraded version of the F8E Crusader with enhanced air-to-air and air-to-ground capabilities.|
+|![image](https://user-images.githubusercontent.com/46872250/75630302-d490fa00-5be9-11ea-8f5a-4dffd2eefc6b.png)|F14D Tomcat|$300.000|5|A| The F14D Tomcat is the fastest and most agile fighter aircraft available. Made primarily for air-to-air combat, the F14D features minimal ground-based weapons.|
+|![Untitled-1](https://user-images.githubusercontent.com/46872250/75630377-a364f980-5bea-11ea-9862-9868f37440c2.png)|A10A Thunderbolt|$350.000|3+3|D|The A10A Thunderbolt is primarily used to attack ground-based targets. It features a twin Vulcan cannon and a good selection of ground-based weapons.|
+|![image](https://user-images.githubusercontent.com/46872250/75630541-df4c8e80-5beb-11ea-8440-c12612f3c943.png)|YF23 Stealth Ray|$500.000|6|B|The YF23 is the latest design in stealth aircraft. The Stealth Ray is undetectable to homing missiles and can use the vertical missile launcher.|
+|![Untitled-2](https://user-images.githubusercontent.com/46872250/75630587-5c780380-5bec-11ea-944f-17b1b66bec0e.png)|F200 Efreet|$1.000.000|7|B|The latest in fighter technology. Developed by the Soviet Union, the Efreet is capable of handling all known weapon systems.|
 
 ### Weapon Systems
 *The cost of weapons depends on the aircraft chosen.
