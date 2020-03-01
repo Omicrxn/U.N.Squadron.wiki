@@ -4,19 +4,22 @@ U.N Squadron (Area 88 in Japan) is based on the manga of the same name. Shin Kaz
 ## Level Analysis
 The video game has a total of 10 levels. Since we weren't able to find the sprites of some items, even though there will be no image, a description and name of all items will be found below. 
 
-*Some descriptions or part of them may be taken from the [U.N. Squadron Manual](https://www.gamesdatabase.org/Media/SYSTEM/Nintendo_SNES/manual/Formated/U.N._Squadron_-_1991_-_Capcom_Co.,_Ltd..pdf) of the original game for SNES.
+-Some descriptions or part of them may be taken from the [U.N. Squadron Manual](https://www.gamesdatabase.org/Media/SYSTEM/Nintendo_SNES/manual/Formated/U.N._Squadron_-_1991_-_Capcom_Co.,_Ltd..pdf) of the original game for SNES.
 
-** All the money is in-game and earned by destroying enemies, there are no external purchases available.
+-All the money is in-game and earned by destroying enemies, there are no external purchases available.
 
-*** The difficulty of each level is just orientative and will be ranked from 0-6 **following our criteria**. Even though the game has different difficulty modes the rank will be applied based on the difficulty of every mission in comparison with the other levels inside the same difficulty mode. For example: The first mission has a Rank:0 difficulty in every mode even though in hard mode is considerably more difficult than in easy mode, but since the difficulty increases in every mission, the rank's ratio between missions maintains the same inside each mode.
+-The difficulty of each level is just orientative and will be ranked from 0-6 **following our criteria**. Even though the game has different difficulty modes the rank will be applied based on the difficulty of every mission in comparison with the other levels inside the same difficulty mode. For example: The first mission has a Rank:0 difficulty in every mode even though in hard mode is considerably more difficult than in easy mode, but since the difficulty increases in every mission, the rank's ratio between missions maintains the same inside each mode.
 
-****All building names are invented by us since we couldn't find the name.
+-All building names are invented by us since we couldn't find the name.
+
+-There are 10 missions and they can be played in any order. We will number the missions in the order we have played them.
+
 ### Playable Characters
 |Image|Name|Description|
 |---------|-----|-----------|
-|![image](https://user-images.githubusercontent.com/46872250/75381432-039d2800-58d9-11ea-840b-f3586df39e54.png)|Shin Kazama|In the narrative he is the main character, born in Tokyo, Japan. He wants to marry his girlfriend Ryoko Tsugumo and become an airline pilot for the company of Ryoko's father. However his friend Kanzaki lied tricked him and made him join Area 88 thus crushing his dreams. In the game, Shin levels his power the quickest but it is also the weakest of all three pilots.|
-|![image](https://user-images.githubusercontent.com/46872250/75381571-40691f00-58d9-11ea-914d-f10531c5783b.png)|Mickey Scymon|Born in San Francisco, USA. Former US Navy pilot who served his country fighting in Vietnam. In the videogame he can handle the most special weapons.|
-|![image](https://user-images.githubusercontent.com/46872250/75381554-39421100-58d9-11ea-9361-f191af4f0d14.png)|Greg Gates|Greg was born in Copenhagen, Denmark. He was the former instructor to the North Atlantic Treaty Organisation(N.A.T.O). Greg is the slowest pilot however he recovers from damage the quickest. 
+|![image](https://user-images.githubusercontent.com/46872250/75381432-039d2800-58d9-11ea-840b-f3586df39e54.png)|Shin Kazama|In the narrative, he is the main character, born in Tokyo, Japan. He wants to marry his girlfriend Ryoko Tsugumo and become an airline pilot for the company of Ryoko's father. However, his friend Kanzaki lied tricked him and made him join Area 88 thus crushing his dreams. In the game, Shin levels his power the quickest but it is also the weakest of all three pilots.|
+|![image](https://user-images.githubusercontent.com/46872250/75381571-40691f00-58d9-11ea-914d-f10531c5783b.png)|Mickey Scymon|Born in San Francisco, USA. Former US Navy pilot who served his country fighting in Vietnam. In the videogame, he can handle the most special weapons.|
+|![image](https://user-images.githubusercontent.com/46872250/75381554-39421100-58d9-11ea-9361-f191af4f0d14.png)|Greg Gates|Greg was born in Copenhagen, Denmark. He was the former instructor to the North Atlantic Treaty Organisation(N.A.T.O). Greg is the slowest pilot however he recovers from the damage the quickest. 
 
 ### Non-Player Characters
 |Image|Name|Description|
@@ -28,8 +31,8 @@ The video game has a total of 10 levels. Since we weren't able to find the sprit
 |----|-----|----|-----------------------|-----------|-----------|
 |-|F8E Crusader|Free|5|C|The most basic of all available fighter aircraft. F8E can hit both air and ground targets effectively.|
 |-|F20 Tiger Shark|$250.000|5|B|An upgraded version of the F8E Crusader with enhanced air-to-air and air-to-ground capabilities.|
-|-|F14D Tomcat|$300.000|5|A| The F14D Tomcat is the fastest and most agile fighter aircraft available. Made primarily for air-to-air combar, the F14D features minimal ground based weapons.|
-|-|A10A Thunderbolt|$350.000|3+3|D|The A10A Thunderbolt is primarily used to attack ground based targets. It features a twin vulcan cannon and a good selection of ground based weapons.|
+|-|F14D Tomcat|$300.000|5|A| The F14D Tomcat is the fastest and most agile fighter aircraft available. Made primarily for air-to-air combat, the F14D features minimal ground-based weapons.|
+|-|A10A Thunderbolt|$350.000|3+3|D|The A10A Thunderbolt is primarily used to attack ground-based targets. It features a twin Vulcan cannon and a good selection of ground-based weapons.|
 |-|YF23 Stealth Ray|$500.000|6|B|The YF23 is the latest design in stealth aircraft. The Stealth Ray is undetectable to homing missiles and can use the vertical missile launcher.|
 |-|F200 Efreet|$1.000.000|7|B|The latest in fighter technology. Developed by the Soviet Union, the Efreet is capable of handling all known weapon systems.|
 
@@ -45,24 +48,24 @@ The video game has a total of 10 levels. Since we weren't able to find the sprit
 |-|Thunder Laser|Fires 3 forward lasers.|
 |-|Bombs|A conventional bomb which must be dropped on its target.|
 |-|Napalm|When detonated, this bomb engulf the area in flames.|
-|-|Gunpod|Fires a vulcan cannon diagonally, up and to the right.|
-|-|Sailing Missile|Fires a mssile straight up.|
-|-|Mega Crush|A high altitude missile which rains down lasers.
+|-|Gunpod|Fires a Vulcan cannon diagonally, up and to the right.|
+|-|Sailing Missile|Fires a missile straight up.|
+|-|Mega Crush|A high altitude missile that rains down lasers.
 
 ### Items
 |Image|Name|Description|
 |-----|----|-----------|
 |-|Orange Power-Up|Adds 1 to your POW total.|
 |-|Blue Power-Up|Adds 3 to your POW total.|
-|-|Yashichi|Refills the fuel tank.Yashichi appears in other Capcom games, sometimes as an item, sometimes as decoration. It is inspired by the pinwheel from the TV show [ Mito Kōmon](https://en.wikipedia.org/wiki/Mito_Kōmon)|
+|-|Yashichi|Refills the fuel tank. Yashichi appears in other Capcom games, sometimes as an item, sometimes as a decoration. It is inspired by the pinwheel from the TV show [ Mito Kōmon](https://en.wikipedia.org/wiki/Mito_Kōmon)|
 |-|Weapons Rack|Partially refills your current special Weapon.|
 |-|Star|Adds $5000 to your flight account.|
-|-|Mech (Mobi-Chan)| Destroys all enemies on the screen. Mobi-Chan appears in several Capcom games.It is redesigned from the Mobilsuit from [Side Arms:Hyper Dyne game](https://capcom.fandom.com/wiki/Side_Arms:_Hyper_Dyne).|
+|-|Mech (Mobi-Chan)| Destroys all enemies on the screen. Mobi-Chan appears in several Capcom games. It is redesigned from the Mobilsuit from [Side Arms: Hyper Dyne game](https://capcom.fandom.com/wiki/Side_Arms:_Hyper_Dyne).|
 |-|Unicorn|Sourrounds your aircraft with a shield.|
 |-|Fuel Tanks|Partially refills your fuel tank.|
 
 ## Mission 1: Frontline Base
-### Dificulty:
+### Difficulty:
 Rank:0. It is the first level and thus very easy.
 ### Items
 |Image|Name|How to obtain|Rarity|
@@ -76,52 +79,22 @@ Rank:0. It is the first level and thus very easy.
 |-|Platform|Damages you on collision and some of them have ground enemies on top.|
 |-|Tower|Damages you con collision|
 
-
 ### Enemies
 |Image|Name|Money|Description|
 |-----|----|-----|-----------|
 |-|Green Helicopters|$300|Slow helicopter which moves in all directions and shoots.|
 |-|Orange Helicopter|$300|Slightly faster than green helicopters but there is no other difference|
-|-|Tank|$300|Ground enemy which moves forwards and backwards. Aims you with his cannon and shoots.|
+|-|Tank|$300|Ground enemy which moves forwards and backward. Aims you with his cannon and shoots.|
 |-|Green Turret|$500|Ground enemy which doesn't move. Has a cannon which aims at you and shoots.|
 |-|Orange Turret|$500|Ground enemy which doesn't move. Has a cannon which aims at you and shoots.|
-|-|Big Turret|$800|Ground enemy which doesn't move. Fires bursts of 12 bullets divided in two rows with 6 bullets each.|
+|-|Big Turret|$800|Ground enemy which doesn't move. Fires bursts of 12 bullets divided into two rows with 6 bullets each.|
 ### Boss
 |Image|Name|Description|
 |-----|----|-----------|
 |-|Missile Tank|Big Tank which has two attacks. The first one is a burst of 4 rockets, the second is single auto-aimed rocket shooting.| 
-## Mission 1: Frontline Base
-### Dificulty:
-Rank:0. It is the first level and thus very easy.
-### Items
-|Image|Name|How to obtain|Rarity|
-|-----|----|-------------|------|
-|-|Orange Power-Ups|It drops when enemies are destroyed.|Common|
-|-|Blue Power-Ups|It drops when enemies are destroyed.|Uncommon|
-|-|Mech|It drops by shooting to a certain area of the sky|
-### Buildings 
-|Image|Name|Function|
-|-----|----|--------|
-|-|Platform|Damages you on collision and some of them have ground enemies on top.|
-|-|Tower|Damages you con collision|
-
-
-### Enemies
-|Image|Name|Money|Description|
-|-----|----|-----|-----------|
-|-|Green Helicopters|$300|Slow helicopter which moves in all directions and shoots.|
-|-|Orange Helicopter|$300|Slightly faster than green helicopters but there is no other difference|
-|-|Tank|$300|Ground enemy which moves forwards and backwards. Aims you with his cannon and shoots.|
-|-|Green Turret|$500|Ground enemy which doesn't move. Has a cannon which aims at you and shoots.|
-|-|Orange Turret|$500|Ground enemy which doesn't move. Has a cannon which aims at you and shoots.|
-|-|Big Turret|$800|Ground enemy which doesn't move. Fires bursts of 12 bullets divided in two rows with 6 bullets each.|
-### Boss
-|Image|Name|Description|
-|-----|----|-----------|
-|-|Missile Tank|Big Tank which has two attacks. The first one is a burst of 4 rockets, the second is single auto-aimed rocket shooting.|
 
 ## Mission 2: Thunderstorm
-### Dificulty:
+### Difficulty:
 Rank:1. Only air enemies, high quantity of them but moderated number of shootings.
 ### Items
 |Image|Name|Rarity|
@@ -131,23 +104,55 @@ Rank:1. Only air enemies, high quantity of them but moderated number of shooting
 |-|Mech|Uncommon|
 |-|Fuel Tank|Rare|
 ### Buildings 
-There are no buildings in this level
+There are no buildings on this level
 ### Enemies
 |Image|Name|Money|Description|
 |-----|----|-----|-----------|
-|-|Green Aircraft|$300|Slow helicopter which moves in all directions and shoots.|
-|-|Orange Helicopter|$300|Slightly faster than green helicopters but there is no other difference|
-|-|Tank|$300|Ground enemy which moves forwards and backwards. Aims you with his cannon and shoots.|
-|-|Green Turret|$500|Ground enemy which doesn't move. Has a cannon which aims at you and shoots.|
-|-|Orange Turret|$500|Ground enemy which doesn't move. Has a cannon which aims at you and shoots.|
-|-|Big Turret|$800|Ground enemy which doesn't move. Fires bursts of 12 bullets divided in two rows with 6 bullets each.|
+|-|Medium camouflage jet|$300|Easy to kill jet, slow shooting velocity, and linear movement.|
+|-|Orange jet|$600|Fast jet which moves in a horizontal 'U' shape. Sometimes they appear in groups of 4 which fly very close making a huge amount of damage if collided.|
+|-|Big camouflage jet|$600|Fast jet which moves in a horizontal 'U' shape. Sometimes they appear in groups of 4 which fly very close making a huge amount of damage if collided.|
+|-|Blue Jet|$300|Easy to kill jet which shoots quite often.|
+|-|Green Fighter Plane|$1200|Big aircraft which moves up and down and shoots propelled hooks|
+|-|Propelled hooks|$0|Bullet from the Green Fighter Plane which deals a huge amount of damage if collides with your aircraft and moves horizontally to the left. Even though it is a bullet, it behaves like an enemy.|
 ### Boss
 |Image|Name|Description|
 |-----|----|-----------|
-|-|Missile Tank|Big Tank which has two attacks. The first one is a burst of 4 rockets, the second is single auto-aimed rocket shooting.|
- 
+|-|Stealth Bomber|Big stealth bomber which has a manta ray shape. It shoots grenades that explode liberating bullets in a circular radius. Less often the stealth bomber will shoot a burst of bullets from his behind.|
+
+## Mission 3: Forst Fortress
+### Difficulty:
+Rank: 4. Very fast-paced level but has a high number of enemies and a quite difficult boss. It is important to dodge a lot because there will be a lot of bullets coming in all directions.
+### Items
+|Image|Name|Rarity|
+|-----|----|------|
+|-|Orange Power-Ups|Common|
+|-|Blue Power-Ups|Uncommon|
+|-|Yashichi|Ultra-Rare|
+|-|Star|Ultra-Rare|
+
+### Buildings 
+|Image|Name|Function|
+|-----|----|--------|
+|-|Small Bunker|Structure which protects the enemy that is inside such as a flamethrower.|
+|-|Big Bunker|Protects the jets while they take-off from the structure.The jets keep spawning until the bunker is destroyed.|
+|-|Missile shuttle|Shoot a huge amount of missiles which only move vertically. Cannot be destroyed.|
+|-|Tree|Difficults the visibility. Some of them can be destroyed.|
+
+##Enemies
+|Image|Name|Money|Description|
+|-----|----|-----|-----------|
+|-|Small camouflage jet|$300|Easy to kill jet, slow shooting velocity, and linear movement.|
+|-|Medium camouflage jet|$600|Fast jet which moves in a horizontal 'U' shape. Sometimes they appear in groups of 4 which fly very close making a huge amount of damage if collided.|
+|-|Blue Jet|$300|Easy to kill jet which shoots quite often.|
+|Gray Jet|$300|Easy to kill jet which shoots very slowly.|
+|-|Grey Missile Tank|$600|Ground-moving enemy which shoots missiles.|
+|-|Orange Missile Tank|$600|Ground-moving enemy which shoots missiles.|
+|-|Grey Missile Turret|$300|Ground-static enemy which shoots missiles.|
+|FlameThrower|$800|Ground-static enemy which shoots flames vertically.|
+
+
 ## Gameplay
-U.N. Squadron is a side scrolling shooter and belongs to the shoot'em up subgenre. You can choose one out of three pilots to fight against Project 4, a group of terrorists who is approaching to your base named Area 88. Each pilot has slightly different abilities which will help you along the game (_see **Playable Characters** description below to know the abilities of each pilot_).
+U.N. Squadron is a side-scrolling shooter and belongs to the shoot'em up subgenre. You can choose one out of three pilots to fight against Project 4, a group of terrorists who are approaching your base named Area 88. Each pilot has slightly different abilities which will help you along with the game (_see **Playable Characters** description below to know the abilities of each pilot_).
 
 The main objective of the game is to destroy or dodge a lot of enemies and their bullets in order to get to the boss level. While not necessary, it is very important to have good reflexes due to the high number of enemies and their shots. It is not mandatory to kill all enemies to end the level, the only thing needed is to defeat the boss. In each level the player can pick-up power ups, there are different ones, the most frequent ones (orange and blue) will be added to the total number of POW. Once the player has enough POW, the level of the shooting, others which are less frequent do other things like refill your fuel tank or your current special weapon, give you money, etc (_See **Special Items** section to know more_).  Unlike most of this genre games at the time of its launch, U.N. Squadron had a slightly different but common feature in Capcom's games. The health is a bar which drains totally after you have been damaged and while this happends you can only receive one more damage point, however if you manage to survive for a few seconds, the bar refills itself with one less point of its previous capacity. Once you die, you loose one helmet, when the number of helmets gets to zero the game is over. Even though you get to a game over screen there is still another chance.
 
