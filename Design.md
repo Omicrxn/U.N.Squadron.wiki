@@ -173,7 +173,7 @@ Rank: 3. It is very similar to the forest fortress but with a desert environment
 |-----|----|--------|
 |-|Caves|Small cave which has an enemy inside. It serves as a barrier.|
 
-##Enemies
+## Enemies
 |Image|Name|Money|Description|
 |-----|----|-----|-----------|
 |-|Green Helicopters|$300|Slow helicopter which moves in all directions and shoots.|
@@ -196,7 +196,8 @@ Rank: 3. It is very similar to the forest fortress but with a desert environment
 Rank: 2. This is a very short level with few enemies and the boss attacks are easy to dodge.
 ### Items
 There are no items in this level.
-
+### Buildings
+There are no buildings on this level.
 ### Enemies
 |Image|Name|Money|Description|
 |-----|----|-----|-----------|
@@ -209,10 +210,12 @@ There are no items in this level.
 
 ## Mission 6: Ocean 1
 ### Difficulty:
-Rank: 3. The boss is more or less hard but since the level starts right into the boss fight, is not that difficult compared to other missions. Some small enemies appear from time to time  
+Rank: 3. The boss is more or less hard but since the level starts right into the boss fight, is not that difficult compared to other missions. Some small enemies appear from time to time. 
 
 ### Items
-There are no items in this level.
+There are no items on this level.
+### Buildings
+There are no buildings on this level.
 ### Enemies
 |Image|Name|Money|Description|
 |-----|----|-----|-----------|
@@ -221,6 +224,36 @@ There are no items in this level.
 |Image|Name|Description|
 |-----|----|-----------|
 |-|Nuclear Submarine 'Seavet'|This boss is constantly emerging and submerging from the water. It has three main attacks. The first one the submarine emerges slowly from water and launches a row of missiles, in the second attack the submarine emerges rapidly from water in diagonal and at the same time, it fires a missile, if our player is flying low, either the missile or the submarine collides with us thus damaging our aircraft. In the last attack the submarine goes under the water and fires a row of missiles, it is very similar to the first attack. If the missiles are destroyed in the first attack or they get to the sky in the third attack, the missiles will explode and release small bombs.|
+
+## Mission 7: Ocean 2
+### Difficulty:
+Rank: 4. This level is quite difficult since you get easily surrounded by lots of enemies. The boss is not very difficult if you dodge all the bullets and missils but it is difficult to get to the boss with a high amount of life and this is what makes the boss battle hard.
+
+### Items
+|Image|Name|Rarity|
+|-----|----|------|
+|-|Orange Power-Ups|Common|
+|-|Blue Power-Ups|Uncommon|
+|-|Unicron|Legendary|
+|-|Weapons Rack|Ultra rare|
+### Buildings
+There are no buildings on this level.
+### Enemies
+|Image|Name|Money|Description|
+|-----|----|-----|-----------|
+|-|Green Helicopters|$300|Slow helicopter which moves in all directions and shoots.|
+|-|Orange Helicopter|$300|Slightly faster than green helicopters but there is no other difference|
+|-|Small camouflage jet|$300|Easy to kill jet, slow shooting velocity.|
+|-|Blue Jet|$300|Easy to kill jet which shoots quite often.|
+|-|Big camouflage jet|$600|Fast jet which moves in a horizontal 'U' shape. Sometimes they appear in groups of 4 which fly very close making a huge amount of damage if collided.|
+|-|Big Orange jet|$600|Fast jet which moves in a horizontal 'U' shape. Sometimes they appear in groups of 4 which fly very close making a huge amount of damage if collided.|
+|-|Stealth Fighters|$300|They move slowly in diagonal to the right and then turn around very fast and go horizontally to the left while shooting.|
+|-|Boats|$300|Water enemies, when they are near us, they fire missiles vertically.|
+### Boss
+|Image|Name|Description|
+|-----|----|-----------|
+|-|Battleship 'Minks'|Minks is a battleship with a very good arsenal. It has all small and big turrets as well as small rapid fire missile launchers.|
+
 ## Gameplay
 U.N. Squadron is a side-scrolling shooter and belongs to the shoot'em up subgenre. You can choose one out of three pilots to fight against Project 4, a group of terrorists who are approaching your base named Area 88. Each pilot has slightly different abilities which will help you along with the game (_see **Playable Characters** description below to know the abilities of each pilot_).
 
