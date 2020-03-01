@@ -83,9 +83,9 @@ Rank:0. It is the first level and thus very easy.
 |Image|Name|Money|Description|
 |-----|----|-----|-----------|
 |![image](https://user-images.githubusercontent.com/46872250/75631669-3440d280-5bf5-11ea-8050-e0acebf532cc.png)|Green Helicopters|$300|Slow helicopter which moves in all directions and shoots.|
-|![Untitled-1](https://user-images.githubusercontent.com/46872250/75631724-8e419800-5bf5-11ea-943f-23376216a58b.png)|Orange Helicopter|$300|Slightly faster than green helicopters but there is no other difference|
+|![Orange Helicopter](https://user-images.githubusercontent.com/46872250/75631724-8e419800-5bf5-11ea-943f-23376216a58b.png)|Orange Helicopter|$300|Slightly faster than green helicopters but there is no other difference|
 |![Green_Tank](https://user-images.githubusercontent.com/46872250/75631934-64897080-5bf7-11ea-8eb8-c5339bf154a9.png)|Tank|$300|Ground enemy which moves forwards and backward. Aims you with his cannon and shoots.|
-|![Untitled-2](https://user-images.githubusercontent.com/46872250/75631837-9817cb00-5bf6-11ea-8105-e940f247441a.png)|Green Turret|$500|Ground enemy which doesn't move. Has a cannon which aims at you and shoots.|
+|![Green Turret](https://user-images.githubusercontent.com/46872250/75631837-9817cb00-5bf6-11ea-8105-e940f247441a.png)|Green Turret|$500|Ground enemy which doesn't move. Has a cannon which aims at you and shoots.|
 |![Orange Turret](https://user-images.githubusercontent.com/46872250/75631891-0a88ab00-5bf7-11ea-8b3d-c05ec642312d.png)|Orange Turret|$500|Ground enemy which doesn't move. Has a cannon which aims at you and shoots.|
 |![Big Turret](https://user-images.githubusercontent.com/46872250/75631961-b7fbbe80-5bf7-11ea-9bd1-e65125df5948.png)|$800|Ground enemy which doesn't move. Fires bursts of 12 bullets divided into two rows with 6 bullets each.|
 ### Boss
@@ -133,17 +133,17 @@ Rank: 4. Very fast-paced level but has a high number of enemies and a quite diff
 ### Buildings 
 |Image|Name|Function|
 |-----|----|--------|
-|![Small Bunker](https://user-images.githubusercontent.com/46872250/75632592-dcf33000-5bfd-11ea-9250-90f51a35adf5.png)|Small Bunker|Structure which protects the enemy that is inside such as a flamethrower.|
+|![Small Bunker](https://user-images.githubusercontent.com/46872250/75632612-204d9e80-5bfe-11ea-9cbf-ccb1e0e31e07.png)|Small Bunker|Structure which protects the enemy that is inside such as a flamethrower.|
 |![Big Bunker](https://user-images.githubusercontent.com/46872250/75632594-dd8bc680-5bfd-11ea-830b-233f56a7360c.png)|Big Bunker|Protects the jets while they take-off from the structure. The jets keep spawning until the bunker is destroyed.|
 |![Missile shuttle](https://user-images.githubusercontent.com/46872250/75632590-dc5a9980-5bfd-11ea-9830-908bddd25912.png)|Missile shuttle|Shoot a huge amount of missiles that only move vertically. Cannot be destroyed.|
 |![Tree](https://user-images.githubusercontent.com/46872250/75632593-dcf33000-5bfd-11ea-9922-0915aa60e35f.png)|Tree|Difficults the visibility. Some of them can be destroyed.|
 
-##Enemies
+## Enemies
 |Image|Name|Money|Description|
 |-----|----|-----|-----------|
 |-|Small camouflage jet|$300|Easy to kill jet, slow shooting velocity.|
-|-|Big camouflage jet|$600|Fast jet which moves in a horizontal 'U' shape. Sometimes they appear in groups of 4 which fly very close making a huge amount of damage if collided.|
-|-|Blue Jet|$300|Easy to kill jet which shoots quite often.|
+|![Big Camuflage Jet](https://user-images.githubusercontent.com/46872250/75632363-90a6f080-5bfb-11ea-92ee-e24ce2cf7672.png)|Big camouflage jet|$600|Fast jet which moves in a horizontal 'U' shape. Sometimes they appear in groups of 4 which fly very close making a huge amount of damage if collided.|
+|![Blue Jet](https://user-images.githubusercontent.com/46872250/75632366-913f8700-5bfb-11ea-9fe6-708e96f97501.png)|Blue Jet|$300|Easy to kill jet which shoots quite often.|
 |-|Grey Jet|$300|Easy to kill jet which shoots very slowly. They hover.|
 |-|Small Orange Jet|$300|Easy to kill jet which shoots very slowly.|
 |-|Brown Plane|$300|Slow jet which shoots often. They hover.|
@@ -176,11 +176,11 @@ Rank: 3. It is very similar to the forest fortress but with a desert environment
 ## Enemies
 |Image|Name|Money|Description|
 |-----|----|-----|-----------|
-|-|Green Helicopters|$300|Slow helicopter which moves in all directions and shoots.|
-|-|Orange Helicopter|$300|Slightly faster than green helicopters but there is no other difference|
-|-|Blue Jet|$300|Easy to kill jet which shoots quite often.|
-|-|Medium camouflage jet|$300|Easy to kill jet, moderate shooting velocity.|
-|-|Big camouflage jet|$600|Fast jet which moves in a horizontal 'U' shape. Sometimes they appear in groups of 4 which fly very close making a huge amount of damage if collided.|
+|![image](https://user-images.githubusercontent.com/46872250/75631669-3440d280-5bf5-11ea-8050-e0acebf532cc.png)|Green Helicopters|$300|Slow helicopter which moves in all directions and shoots.|
+|![Orange Helicopter](https://user-images.githubusercontent.com/46872250/75631724-8e419800-5bf5-11ea-943f-23376216a58b.png)|Orange Helicopter|$300|Slightly faster than green helicopters but there is no other difference|
+|![Blue Jet](https://user-images.githubusercontent.com/46872250/75632366-913f8700-5bfb-11ea-9fe6-708e96f97501.png)|Blue Jet|$300|Easy to kill jet which shoots quite often.|
+|![Medium Camuflage Jet](https://user-images.githubusercontent.com/46872250/75632359-900e5a00-5bfb-11ea-9d12-c1b81ce81e43.png)|Medium camouflage jet|$300|Easy to kill jet, moderate shooting velocity.|
+|![Big Camuflage Jet](https://user-images.githubusercontent.com/46872250/75632363-90a6f080-5bfb-11ea-92ee-e24ce2cf7672.png)|Big camouflage jet|$600|Fast jet which moves in a horizontal 'U' shape. Sometimes they appear in groups of 4 which fly very close making a huge amount of damage if collided.|
 |Truck|$300|Truck with a rocket launcher attached.|
 |-|Grey Tank|$600|Ground-moving enemy which shoots bullets.|
 |-|Grey Missile Turret|$300|Ground-static enemy which shoots missiles.|
@@ -241,12 +241,12 @@ There are no buildings on this level.
 ### Enemies
 |Image|Name|Money|Description|
 |-----|----|-----|-----------|
-|-|Green Helicopters|$300|Slow helicopter which moves in all directions and shoots.|
-|-|Orange Helicopter|$300|Slightly faster than green helicopters but there is no other difference|
+|![image](https://user-images.githubusercontent.com/46872250/75631669-3440d280-5bf5-11ea-8050-e0acebf532cc.png)|Green Helicopters|$300|Slow helicopter which moves in all directions and shoots.|
+|![Orange Helicopter](https://user-images.githubusercontent.com/46872250/75631724-8e419800-5bf5-11ea-943f-23376216a58b.png)|Orange Helicopter|$300|Slightly faster than green helicopters but there is no other difference|
 |-|Small camouflage jet|$300|Easy to kill jet, slow shooting velocity.|
-|-|Blue Jet|$300|Easy to kill jet which shoots quite often.|
-|-|Big camouflage jet|$600|Fast jet which moves in a horizontal 'U' shape. Sometimes they appear in groups of 4 which fly very close making a huge amount of damage if collided.|
-|-|Big Orange jet|$600|Fast jet which moves in a horizontal 'U' shape. Sometimes they appear in groups of 4 which fly very close making a huge amount of damage if collided.|
+|![Blue Jet](https://user-images.githubusercontent.com/46872250/75632366-913f8700-5bfb-11ea-9fe6-708e96f97501.png)|Blue Jet|$300|Easy to kill jet which shoots quite often.|
+|![Big Camuflage Jet](https://user-images.githubusercontent.com/46872250/75632363-90a6f080-5bfb-11ea-92ee-e24ce2cf7672.png)|Big camouflage jet|$600|Fast jet which moves in a horizontal 'U' shape. Sometimes they appear in groups of 4 which fly very close making a huge amount of damage if collided.|
+|![Big Orange Jet](https://user-images.githubusercontent.com/46872250/75632364-90a6f080-5bfb-11ea-8401-645308668942.png)|Big Orange jet|$600|Fast jet which moves in a horizontal 'U' shape. Sometimes they appear in groups of 4 which fly very close making a huge amount of damage if collided.|
 |-|Stealth Fighters|$300|They move slowly in diagonal to the right and then turn around very fast and go horizontally to the left while shooting.|
 |-|Boats|$300|Water enemies, when they are near us, they fire missiles vertically.|
 ### Boss
@@ -272,10 +272,10 @@ Rank: 4. Lots of enemies.
 ### Enemies
 |Image|Name|Money|Description|
 |-----|----|-----|-----------|
-|-|Green Helicopters|$300|Slow helicopter which moves in all directions and shoots.|
-|-|Orange Helicopter|$300|Slightly faster than green helicopters but there is no other difference|
-|-|Medium camouflage jet|$300|Easy to kill jet, moderate shooting velocity.|
-|-|Blue Jet|$300|Easy to kill jet which shoots quite often.|
+|![image](https://user-images.githubusercontent.com/46872250/75631669-3440d280-5bf5-11ea-8050-e0acebf532cc.png)|Green Helicopters|$300|Slow helicopter which moves in all directions and shoots.|
+|![Orange Helicopter](https://user-images.githubusercontent.com/46872250/75631724-8e419800-5bf5-11ea-943f-23376216a58b.png)|Orange Helicopter|$300|Slightly faster than green helicopters but there is no other difference|
+|![Medium Camuflage Jet](https://user-images.githubusercontent.com/46872250/75632359-900e5a00-5bfb-11ea-9d12-c1b81ce81e43.png)|Medium camouflage jet|$300|Easy to kill jet, moderate shooting velocity.|
+|![Blue Jet](https://user-images.githubusercontent.com/46872250/75632366-913f8700-5bfb-11ea-9fe6-708e96f97501.png)|Blue Jet|$300|Easy to kill jet which shoots quite often.|
 |-|Stealth Fighters|$300|They move slowly in diagonal to the right and then turn around very fast and go horizontally to the left while shooting.|
 |-|Orange Stealth Fighters|$300|They move slowly in diagonal to the right and then turn around very fast and go horizontally to the left while shooting. They are a bit faster than the Stealth Fighters.|
 |-|Grey Missile Turret|$300|Ground-static enemy which shoots missiles.|
@@ -303,16 +303,16 @@ There are no buildings on this level.
 ### Enemies
 |Image|Name|Money|Description|
 |-----|----|-----|-----------|
-|-|Medium camouflage jet|$300|Easy to kill jet, moderate shooting velocity.|
+|![Medium Camuflage Jet](https://user-images.githubusercontent.com/46872250/75632359-900e5a00-5bfb-11ea-9d12-c1b81ce81e43.png)|Medium camouflage jet|$300|Easy to kill jet, moderate shooting velocity.|
 |-|Grey Jet|$300|Easy to kill jet which shoots very slowly. They hover.| 
-|-|Blue Jet|$300|Easy to kill jet which shoots quite often.|
+|![Blue Jet](https://user-images.githubusercontent.com/46872250/75632366-913f8700-5bfb-11ea-9fe6-708e96f97501.png)|Blue Jet|$300|Easy to kill jet which shoots quite often.|
 |-|Brown Plane|$300|Slow jet which shoots often. They hover.|
 |-|Orange Plane|$300|Slow jet which shoots often. They hover.|
 |-|Small Grey Turret|$500|Static enemy, can be found in ceiling and bottom. Fires bullets.|
 |-|Small Orange Turret|$500|Static enemy, can be found in ceiling and bottom. Fires bullets.|
-|-|Green Turret|$500|Ground enemy which doesn't move. Has a cannon which aims at you and shoots.|
-|-|Orange Turret|$500|Ground enemy which doesn't move. Has a cannon which aims at you and shoots.|
-|-|Big Turret|$800|Ground enemy which doesn't move. Fires bursts of 12 bullets divided into two rows with 6 bullets each.|
+|![Green Turret](https://user-images.githubusercontent.com/46872250/75631837-9817cb00-5bf6-11ea-8105-e940f247441a.png)|Green Turret|$500|Ground enemy which doesn't move. Has a cannon which aims at you and shoots.|
+|![Orange Turret](https://user-images.githubusercontent.com/46872250/75631891-0a88ab00-5bf7-11ea-8b3d-c05ec642312d.png)|Orange Turret|$500|Ground enemy which doesn't move. Has a cannon which aims at you and shoots.|
+|![Big Turret](https://user-images.githubusercontent.com/46872250/75631961-b7fbbe80-5bf7-11ea-9bd1-e65125df5948.png)|Big Turret|$800|Ground enemy which doesn't move. Fires bursts of 12 bullets divided into two rows with 6 bullets each.|
 |-|FlameThrower|$800|Ground-static enemy which shoots flames vertically.|
 ### Boss
 |Image|Name|Description|
@@ -338,17 +338,17 @@ Rank: 6. A huge amount of enemies and a hard boss.
 ### Enemies
 |Image|Name|Money|Description|
 |-----|----|-----|-----------|
-|-|Green Helicopters|$300|Slow helicopter which moves in all directions and shoots.|
-|-|Orange Helicopter|$300|Slightly faster than green helicopters but there is no other difference|
-|-|Medium camouflage jet|$300|Easy to kill jet, moderate shooting velocity.|
-|-|Blue Jet|$300|Easy to kill jet which shoots quite often.|
+|![image](https://user-images.githubusercontent.com/46872250/75631669-3440d280-5bf5-11ea-8050-e0acebf532cc.png)|Green Helicopters|$300|Slow helicopter which moves in all directions and shoots.|
+|![Orange Helicopter](https://user-images.githubusercontent.com/46872250/75631724-8e419800-5bf5-11ea-943f-23376216a58b.png)|Orange Helicopter|$300|Slightly faster than green helicopters but there is no other difference|
+|![Medium Camuflage Jet](https://user-images.githubusercontent.com/46872250/75632359-900e5a00-5bfb-11ea-9d12-c1b81ce81e43.png)|Medium camouflage jet|$300|Easy to kill jet, moderate shooting velocity.|
+|![Blue Jet](https://user-images.githubusercontent.com/46872250/75632366-913f8700-5bfb-11ea-9fe6-708e96f97501.png)|Blue Jet|$300|Easy to kill jet which shoots quite often.|
 |-|Grey Jet|$300|Easy to kill jet which shoots very slowly. They hover.|
 |-|Brown Plane|$300|Slow jet which shoots often. They hover.|
 |-|Orange Plane|$300|Slow jet which shoots often. They hover.|
 |-|Grey Tank|$600|Ground-moving enemy which shoots bullets.|
 |-|Small Grey Turret|$500|Static enemy, can be found in ceiling and bottom. Fires bullets.|
 |-|Small Orange Turret|$500|Static enemy, can be found in ceiling and bottom. Fires bullets.|
-|-|Green Turret|$500|Ground enemy which doesn't move. Has a cannon which aims at you and shoots.|
+|![Green Turret](https://user-images.githubusercontent.com/46872250/75631837-9817cb00-5bf6-11ea-8105-e940f247441a.png)|Green Turret|$500|Ground enemy which doesn't move. Has a cannon which aims at you and shoots.|
 |-|Grey Missile Turret|$300|Ground-static enemy which shoots missiles.|
 |-|Orange Missile Turret|$300|Ground-static enemy which shoots missiles.|
 |-|Harpoon|$300|Static enemy which shoots harpoons.|
