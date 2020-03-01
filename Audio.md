@@ -46,5 +46,9 @@ The canyon: https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/musi
 
 ![image](https://user-images.githubusercontent.com/59049900/75629415-32214880-5be2-11ea-881f-c0bbffe062ba.png)
 
+Ground Carrier (Pt.2): https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/music%20un/soundtrack/desert.ogg
+
+![image](https://user-images.githubusercontent.com/59049900/75629547-38fc8b00-5be3-11ea-871e-82e300684f61.png)
 ## FX
 There are lots of sounds for the various weapons and explosions, as well as a collision sound effect that almost makes you feel the impact. These effects are all in a file called "events".
+https://github.com/Omicrxn/U.N.Squadron/tree/master/Game/Assets/music%20un/events
