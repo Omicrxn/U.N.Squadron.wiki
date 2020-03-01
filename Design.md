@@ -108,8 +108,8 @@ There are no buildings on this level
 ### Enemies
 |Image|Name|Money|Description|
 |-----|----|-----|-----------|
-|-|Medium camouflage jet|$300|Easy to kill jet, slow shooting velocity, and linear movement.|
-|-|Orange jet|$600|Fast jet which moves in a horizontal 'U' shape. Sometimes they appear in groups of 4 which fly very close making a huge amount of damage if collided.|
+|-|Medium camouflage jet|$300|Easy to kill jet, moderate shooting velocity.|
+|-|Big Orange jet|$600|Fast jet which moves in a horizontal 'U' shape. Sometimes they appear in groups of 4 which fly very close making a huge amount of damage if collided.|
 |-|Big camouflage jet|$600|Fast jet which moves in a horizontal 'U' shape. Sometimes they appear in groups of 4 which fly very close making a huge amount of damage if collided.|
 |-|Blue Jet|$300|Easy to kill jet which shoots quite often.|
 |-|Green Fighter Plane|$1200|Big aircraft which moves up and down and shoots propelled hooks|
@@ -141,15 +141,69 @@ Rank: 4. Very fast-paced level but has a high number of enemies and a quite diff
 ##Enemies
 |Image|Name|Money|Description|
 |-----|----|-----|-----------|
-|-|Small camouflage jet|$300|Easy to kill jet, slow shooting velocity, and linear movement.|
-|-|Medium camouflage jet|$600|Fast jet which moves in a horizontal 'U' shape. Sometimes they appear in groups of 4 which fly very close making a huge amount of damage if collided.|
+|-|Small camouflage jet|$300|Easy to kill jet, slow shooting velocity.|
+|-|Big camouflage jet|$600|Fast jet which moves in a horizontal 'U' shape. Sometimes they appear in groups of 4 which fly very close making a huge amount of damage if collided.|
 |-|Blue Jet|$300|Easy to kill jet which shoots quite often.|
-|Gray Jet|$300|Easy to kill jet which shoots very slowly.|
+|-|Gray Jet|$300|Easy to kill jet which shoots very slowly. They hover.|
+|-|Small Orange Jet|$300|Easy to kill jet which shoots very slowly.|
+|-|Brown Jet|$300|Slow jet which shoots often. They hover.|
 |-|Grey Missile Tank|$600|Ground-moving enemy which shoots missiles.|
 |-|Orange Missile Tank|$600|Ground-moving enemy which shoots missiles.|
 |-|Grey Missile Turret|$300|Ground-static enemy which shoots missiles.|
+|-|Orange Missile Turret|$300|Ground-static enemy which shoots missiles.|
 |FlameThrower|$800|Ground-static enemy which shoots flames vertically.|
 
+### Boss
+|Image|Name|Description|
+|-----|----|-----------|
+|-|Forest Fortress|Very large fortress that has a lot of weapons attached to it. On the left side, 4 big turrets and 2 aircraft suttle. On the center, it has a massive huge turret with 2 cannons that moves vertically. After the massive turret, it has a missile launcher that shoots 8 missiles. Finally, on the right side, it has another massive turret with double cannons and two big turrets.|
+
+## Mission 4: Ground Carrier
+### Difficulty:
+Rank: 3. It is very similar to the forest fortress but with a desert environment, the only difference is that the boss is not that large and has fewer weapons.
+### Items
+|Image|Name|Rarity|
+|-----|----|------|
+|-|Orange Power-Ups|Common|
+|-|Blue Power-Ups|Uncommon|
+|-|Mech|Uncommon|
+
+### Buildings 
+|Image|Name|Function|
+|-----|----|--------|
+|-|Caves|Small cave which has an enemy inside. It serves as a barrier.|
+
+##Enemies
+|Image|Name|Money|Description|
+|-----|----|-----|-----------|
+|-|Green Helicopters|$300|Slow helicopter which moves in all directions and shoots.|
+|-|Orange Helicopter|$300|Slightly faster than green helicopters but there is no other difference|
+|-|Blue Jet|$300|Easy to kill jet which shoots quite often.|
+|-|Medium camouflage jet|$300|Easy to kill jet, moderate shooting velocity.|
+|-|Big camouflage jet|$600|Fast jet which moves in a horizontal 'U' shape. Sometimes they appear in groups of 4 which fly very close making a huge amount of damage if collided.|
+|Truck|$300|Truck with a rocket launcher attached.|
+|-|Grey Tank|$600|Ground-moving enemy which shoots bullets.|
+|-|Grey Missile Turret|$300|Ground-static enemy which shoots missiles.|
+|-|Orange Missile Turret|$300|Ground-static enemy which shoots missiles.|
+|-|Battle Chopper|$1200|Big helicopter which shoots missiles.|
+### Boss
+|Image|Name|Description|
+|-----|----|-----------|
+|-|Ground Carrier|Large Carrier which has 3 weapons. The first one is a rocket shuttle, the second an aircraft shuttle and the third is a missile launcher with a bullet turret attached.|
+
+## Mission 5: Mini Stealth Fighters.
+### Difficulty:
+Rank: 2. This is a very short level with few enemies and the boss attacks are easy to dodge.
+### Items
+There are no items in this level.
+
+### Enemies
+|-|Small camouflage jet|$300|Easy to kill jet, slow shooting velocity.|
+|-|Gray Jet|$300|Easy to kill jet which shoots very slowly. They hover.|
+### Boss
+|Image|Name|Description|
+|-----|----|-----------|
+|-|Mini Stealth Fighters|Three mini stealth jets which shoot small bombs .|
 
 ## Gameplay
 U.N. Squadron is a side-scrolling shooter and belongs to the shoot'em up subgenre. You can choose one out of three pilots to fight against Project 4, a group of terrorists who are approaching your base named Area 88. Each pilot has slightly different abilities which will help you along with the game (_see **Playable Characters** description below to know the abilities of each pilot_).
