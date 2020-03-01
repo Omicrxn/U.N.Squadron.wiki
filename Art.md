@@ -11,4 +11,7 @@ Here we have the japanese version box cover of the game that belongs to the Supe
 
 
 ## Sprites
+In the game are used a quite variety of sprites for the different functions the game has, like the enemies, the planes that the player can buy, etc. All the sprites can be found in the file called "sprites": https://github.com/Omicrxn/U.N.Squadron/tree/master/Game/Assets/sprites
+
 ## Level Art
+In the game there are different levels, all made in pixel art and with different details that make every level unique.
