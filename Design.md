@@ -57,7 +57,7 @@ The video game has a total of 10 levels. Since we weren't able to find the sprit
 |:-----:|:----:|:-----------:|
 |![image](https://user-images.githubusercontent.com/46872250/75630764-af05ef80-5bed-11ea-899c-cd49cfb13ae4.png)|Orange Power-Up|Adds 1 to your POW total.|
 |![Untitled-1](https://user-images.githubusercontent.com/46872250/75630631-ce504d00-5bec-11ea-970a-ce8bee78334b.png)|Blue Power-Up|Adds 3 to your POW total.|
-|![Untitled-1](https://user-images.githubusercontent.com/46872250/75630816-13c14a00-5bee-11ea-9751-03d0a759532d.png)|Yashichi|Refills the fuel tank. Yashichi appears in other Capcom games, sometimes as an item, sometimes as a decoration. It is inspired by the pinwheel from the TV show [ Mito Kōmon](https://en.wikipedia.org/wiki/Mito_Kōmon)|
+|![Yashichi](https://user-images.githubusercontent.com/46872250/75630816-13c14a00-5bee-11ea-9751-03d0a759532d.png)|Yashichi|Refills the fuel tank. Yashichi appears in other Capcom games, sometimes as an item, sometimes as a decoration. It is inspired by the pinwheel from the TV show [ Mito Kōmon](https://en.wikipedia.org/wiki/Mito_Kōmon)|
 |![Untitled-1](https://user-images.githubusercontent.com/46872250/75630878-9ba75400-5bee-11ea-9849-aef6f1a1aee9.png)|Weapons Rack|Partially refills your current special Weapon.|
 |![Untitled-1](https://user-images.githubusercontent.com/46872250/75630975-2c7e2f80-5bef-11ea-8ecc-162ea1dafd13.png)|Star|Adds $5000 to your flight account.|
 |![Untitled-1](https://user-images.githubusercontent.com/46872250/75631073-1f157500-5bf0-11ea-8034-6cab5b7bae8c.png)|Mech (Mobi-Chan)| Destroys all enemies on the screen. Mobi-Chan appears in several Capcom games. It is redesigned from the Mobilsuit from [Side Arms: Hyper Dyne game](https://capcom.fandom.com/wiki/Side_Arms:_Hyper_Dyne).|
@@ -99,25 +99,25 @@ Rank:1. Only air enemies, high quantity of them but moderated number of shooting
 ### Items
 |Image|Name|Rarity|
 |-----|----|------|
-|-|Orange Power-Ups|Common|
-|-|Blue Power-Ups|Uncommon|
-|-|Mech|Uncommon|
-|-|Fuel Tank|Rare|
+|![OrangePOW](https://user-images.githubusercontent.com/46872250/75630764-af05ef80-5bed-11ea-899c-cd49cfb13ae4.png)|Orange Power-Up|Orange Power-Ups|It drops when enemies are destroyed.|Common|
+|![BluePOW](https://user-images.githubusercontent.com/46872250/75630631-ce504d00-5bec-11ea-970a-ce8bee78334b.png)|Blue Power-Up|Blue Power-Ups|It drops when enemies are destroyed.|Uncommon|
+|![Mech](https://user-images.githubusercontent.com/46872250/75631073-1f157500-5bf0-11ea-8034-6cab5b7bae8c.png)|Mech|It drops by shooting to a certain area of the sky. (Usually above the last building)|
+|![Fuel-Tank](https://user-images.githubusercontent.com/46872250/75630922-db6e3b80-5bee-11ea-8940-c05e2874acec.png)|Fuel Tank|Rare|
 ### Buildings 
 There are no buildings on this level
 ### Enemies
 |Image|Name|Money|Description|
 |-----|----|-----|-----------|
-|-|Medium camouflage jet|$300|Easy to kill jet, moderate shooting velocity.|
-|-|Big Orange jet|$600|Fast jet which moves in a horizontal 'U' shape. Sometimes they appear in groups of 4 which fly very close making a huge amount of damage if collided.|
-|-|Big camouflage jet|$600|Fast jet which moves in a horizontal 'U' shape. Sometimes they appear in groups of 4 which fly very close making a huge amount of damage if collided.|
-|-|Blue Jet|$300|Easy to kill jet which shoots quite often.|
-|-|Green Fighter Plane|$1200|Big aircraft which moves up and down and shoots propelled hooks|
-|-|Propelled hooks|$0|Bullet from the Green Fighter Plane which deals a huge amount of damage if collides with your aircraft and moves horizontally to the left. Even though it is a bullet, it behaves like an enemy.|
+|![Medium Camuflage Jet](https://user-images.githubusercontent.com/46872250/75632359-900e5a00-5bfb-11ea-9d12-c1b81ce81e43.png)|Medium camouflage jet|$300|Easy to kill jet, moderate shooting velocity.|
+|![Big Orange Jet](https://user-images.githubusercontent.com/46872250/75632364-90a6f080-5bfb-11ea-8401-645308668942.png)|Big Orange jet|$600|Fast jet which moves in a horizontal 'U' shape. Sometimes they appear in groups of 4 which fly very close making a huge amount of damage if collided.|
+|![Big Camuflage Jet](https://user-images.githubusercontent.com/46872250/75632363-90a6f080-5bfb-11ea-92ee-e24ce2cf7672.png)|Big camouflage jet|$600|Fast jet which moves in a horizontal 'U' shape. Sometimes they appear in groups of 4 which fly very close making a huge amount of damage if collided.|
+|![Blue Jet](https://user-images.githubusercontent.com/46872250/75632366-913f8700-5bfb-11ea-9fe6-708e96f97501.png)|Blue Jet|$300|Easy to kill jet which shoots quite often.|
+|![Green Fighter Plane](https://user-images.githubusercontent.com/46872250/75632355-8edd2d00-5bfb-11ea-8cb2-50d2cf3b0f67.png)|Green Fighter Plane|$1200|Big aircraft which moves up and down and shoots propelled hooks|
+|![Hook](https://user-images.githubusercontent.com/46872250/75632358-8f75c380-5bfb-11ea-9d4b-cfa24dd25b69.png)|Propelled hooks|$0|Bullet from the Green Fighter Plane which deals a huge amount of damage if collides with your aircraft and moves horizontally to the left. Even though it is a bullet, it behaves like an enemy.|
 ### Boss
 |Image|Name|Description|
 |-----|----|-----------|
-|-|Stealth Bomber|Big stealth bomber which has a manta ray shape. It shoots grenades that explode liberating bullets in a circular radius. Less often the stealth bomber will shoot a burst of bullets from his behind.|
+|![Boss 2](https://user-images.githubusercontent.com/46872250/75632095-1bd2b700-5bf9-11ea-8ec2-7f4188360102.png)|Stealth Bomber|Big stealth bomber which has a manta ray shape. It shoots grenades that explode liberating bullets in a circular radius. Less often the stealth bomber will shoot a burst of bullets from his behind.|
 
 ## Mission 3: Forst Fortress
 ### Difficulty:
@@ -125,18 +125,18 @@ Rank: 4. Very fast-paced level but has a high number of enemies and a quite diff
 ### Items
 |Image|Name|Rarity|
 |-----|----|------|
-|-|Orange Power-Ups|Common|
-|-|Blue Power-Ups|Uncommon|
-|-|Yashichi|Ultra-Rare|
-|-|Star|Ultra-Rare|
+|![OrangePOW](https://user-images.githubusercontent.com/46872250/75630764-af05ef80-5bed-11ea-899c-cd49cfb13ae4.png)|Orange Power-Up|Orange Power-Ups|It drops when enemies are destroyed.|Common|
+|![BluePOW](https://user-images.githubusercontent.com/46872250/75630631-ce504d00-5bec-11ea-970a-ce8bee78334b.png)|Blue Power-Up|Blue Power-Ups|It drops when enemies are destroyed.|Uncommon|
+|![Yashichi](https://user-images.githubusercontent.com/46872250/75630816-13c14a00-5bee-11ea-9751-03d0a759532d.png)|Yashichi|Ultra-Rare|
+|![Star](https://user-images.githubusercontent.com/46872250/75630975-2c7e2f80-5bef-11ea-8ecc-162ea1dafd13.png)|Star|Ultra-Rare|
 
 ### Buildings 
 |Image|Name|Function|
 |-----|----|--------|
-|-|Small Bunker|Structure which protects the enemy that is inside such as a flamethrower.|
-|-|Big Bunker|Protects the jets while they take-off from the structure.The jets keep spawning until the bunker is destroyed.|
-|-|Missile shuttle|Shoot a huge amount of missiles which only move vertically. Cannot be destroyed.|
-|-|Tree|Difficults the visibility. Some of them can be destroyed.|
+|![Small Bunker](https://user-images.githubusercontent.com/46872250/75632592-dcf33000-5bfd-11ea-9250-90f51a35adf5.png)|Small Bunker|Structure which protects the enemy that is inside such as a flamethrower.|
+|![Big Bunker](https://user-images.githubusercontent.com/46872250/75632594-dd8bc680-5bfd-11ea-830b-233f56a7360c.png)|Big Bunker|Protects the jets while they take-off from the structure. The jets keep spawning until the bunker is destroyed.|
+|![Missile shuttle](https://user-images.githubusercontent.com/46872250/75632590-dc5a9980-5bfd-11ea-9830-908bddd25912.png)|Missile shuttle|Shoot a huge amount of missiles that only move vertically. Cannot be destroyed.|
+|![Tree](https://user-images.githubusercontent.com/46872250/75632593-dcf33000-5bfd-11ea-9922-0915aa60e35f.png)|Tree|Difficults the visibility. Some of them can be destroyed.|
 
 ##Enemies
 |Image|Name|Money|Description|
