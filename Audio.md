@@ -55,5 +55,5 @@ Project 4: https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/music
 ![image](https://user-images.githubusercontent.com/59049900/75629609-b3c5a600-5be3-11ea-9dcc-121afeb85a24.png)
 
 ## FX
-There are lots of sounds for the various weapons and explosions, as well as a collision sound effect that almost makes you feel the impact. These effects are all in a file called "events".
+There are lots of sounds for the various weapons and explosions, as well as a collision sound effect that almost makes you feel the impact. These effects are all in a file called "events":
 https://github.com/Omicrxn/U.N.Squadron/tree/master/Game/Assets/music%20un/events
