@@ -42,15 +42,21 @@ The Capcom arcade machine that ran this game was the CPS, which is a system boar
 
 * CPU: as primary used a Motorola 68000 running at 10 MHz and as secondary a Zilog Z80 at 3.579 MHz
 * Sound chips: Yamaha YM2151 at 3.579 MHz and Oki OKI6295 at 1 MHz
-* Display: with a raster method capable of a resolution of 384x224 at 59.6294 Hz
+* Display: with a raster method capable of displaying a resolution of 384x224 at 59.6294 Hz
 * Color depth: 16-bit
 * Colors available: 65,536
 * Onscreen colors: 4096
 * Sprites: 256 that could be simultaneously displayable with sizes of 16x16 and a maximum of 16 colors.
 
 ### Super Nintendo Entertainment System
-The U.N. Squadron version on the 16-bit home console of SNES by Nintendo was released in 1990 in Japan (Super Famicom). And had this hardware inside:
+The U.N. Squadron version on the fourth-generation 16-bit home console of SNES by Nintendo was released in 1990 in Japan (Super Famicom). The SNES also used ROM cartridges to run software. The console had this hardware inside:
 
+* CPU: is a Ricoh 5A22 with a clock speed of 3.58 MHz; that is a custom model of the 16-bit WDC 65C816.
+* Sound chips: uses the S-SMP 8-bit CPU that offers stereo output through 8 channels. It is designed and produced by Sony. It is clocked at a nominal 24.576 MHz.
+* Display: uses a Picture Processing Unit (PPU) which stores 64 KB of SRAM for video data, 544 bytes of object attribute memory (OAM) for sprite data, and 256 × 15 bits of color generator RAM (CGRAM) for palette data.
+* Colors available: 32,768
+* Onscreen colors: 256
+* Sprites: 128, 32 per line with a resolution up to 64 × 64 pixels.
 
 <p align="center">
   <img width="460" height="259" src="https://user-images.githubusercontent.com/60881573/75635498-cc9b7f00-5c16-11ea-8602-f622d58ddbc2.jpg">
