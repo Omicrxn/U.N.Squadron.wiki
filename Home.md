@@ -1,8 +1,8 @@
 # B.A.T.L. Studios
 ## Team Logo
-![Logo](https://user-images.githubusercontent.com/46872250/75616551-a7453d00-5b52-11ea-9d00-1f3fe9393823.png)
+![Team Logo](https://user-images.githubusercontent.com/46872250/75616551-a7453d00-5b52-11ea-9d00-1f3fe9393823.png)
 ## Team Photo
-![MVIMG_20200228_104856](https://user-images.githubusercontent.com/60881573/75612294-69302500-5b22-11ea-8a23-da3500766ecc.jpg)
+![Team Photo](https://user-images.githubusercontent.com/60881573/75612294-69302500-5b22-11ea-8a23-da3500766ecc.jpg)
 # U.N. Squadron
 ![U.N. Squadron logo](https://www.arcade-museum.com/images/118/1181242184167.jpg)
 ## Description
