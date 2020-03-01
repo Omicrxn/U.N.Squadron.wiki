@@ -55,14 +55,14 @@ The video game has a total of 10 levels. Since we weren't able to find the sprit
 ### Items
 |Image|Name|Description|
 |:-----:|:----:|:-----------:|
-|![image](https://user-images.githubusercontent.com/46872250/75630764-af05ef80-5bed-11ea-899c-cd49cfb13ae4.png)|Orange Power-Up|Adds 1 to your POW total.|
-|![Untitled-1](https://user-images.githubusercontent.com/46872250/75630631-ce504d00-5bec-11ea-970a-ce8bee78334b.png)|Blue Power-Up|Adds 3 to your POW total.|
+|![Orange POW](https://user-images.githubusercontent.com/46872250/75630764-af05ef80-5bed-11ea-899c-cd49cfb13ae4.png)|Orange Power-Up|Adds 1 to your POW total.|
+|![Blue POW](https://user-images.githubusercontent.com/46872250/75630631-ce504d00-5bec-11ea-970a-ce8bee78334b.png)|Blue Power-Up|Adds 3 to your POW total.|
 |![Yashichi](https://user-images.githubusercontent.com/46872250/75630816-13c14a00-5bee-11ea-9751-03d0a759532d.png)|Yashichi|Refills the fuel tank. Yashichi appears in other Capcom games, sometimes as an item, sometimes as a decoration. It is inspired by the pinwheel from the TV show [ Mito Kōmon](https://en.wikipedia.org/wiki/Mito_Kōmon)|
-|![Untitled-1](https://user-images.githubusercontent.com/46872250/75630878-9ba75400-5bee-11ea-9849-aef6f1a1aee9.png)|Weapons Rack|Partially refills your current special Weapon.|
-|![Untitled-1](https://user-images.githubusercontent.com/46872250/75630975-2c7e2f80-5bef-11ea-8ecc-162ea1dafd13.png)|Star|Adds $5000 to your flight account.|
-|![Untitled-1](https://user-images.githubusercontent.com/46872250/75631073-1f157500-5bf0-11ea-8034-6cab5b7bae8c.png)|Mech (Mobi-Chan)| Destroys all enemies on the screen. Mobi-Chan appears in several Capcom games. It is redesigned from the Mobilsuit from [Side Arms: Hyper Dyne game](https://capcom.fandom.com/wiki/Side_Arms:_Hyper_Dyne).|
-|![Untitled-1](https://user-images.githubusercontent.com/46872250/75631013-972f6b00-5bef-11ea-9180-e11cf8d0264f.png)|Unicorn|Sourrounds your aircraft with a shield.|
-|![Untitled-1](https://user-images.githubusercontent.com/46872250/75630922-db6e3b80-5bee-11ea-8940-c05e2874acec.png)|Fuel Tanks|Partially refills your fuel tank.|
+|![Weapons Rack](https://user-images.githubusercontent.com/46872250/75630878-9ba75400-5bee-11ea-9849-aef6f1a1aee9.png)|Weapons Rack|Partially refills your current special Weapon.|
+|![Star](https://user-images.githubusercontent.com/46872250/75630975-2c7e2f80-5bef-11ea-8ecc-162ea1dafd13.png)|Star|Adds $5000 to your flight account.|
+|![Mech](https://user-images.githubusercontent.com/46872250/75631073-1f157500-5bf0-11ea-8034-6cab5b7bae8c.png)|Mech (Mobi-Chan)| Destroys all enemies on the screen. Mobi-Chan appears in several Capcom games. It is redesigned from the Mobilsuit from [Side Arms: Hyper Dyne game](https://capcom.fandom.com/wiki/Side_Arms:_Hyper_Dyne).|
+|![Unicorn](https://user-images.githubusercontent.com/46872250/75631013-972f6b00-5bef-11ea-9180-e11cf8d0264f.png)|Unicorn|Sourrounds your aircraft with a shield.|
+|![Fuel Tank](https://user-images.githubusercontent.com/46872250/75630922-db6e3b80-5bee-11ea-8940-c05e2874acec.png)|Fuel Tanks|Partially refills your fuel tank.|
 
 ## Mission 1: Frontline Base
 ### Difficulty:
@@ -164,9 +164,9 @@ Rank: 3. It is very similar to the forest fortress but with a desert environment
 ### Items
 |Image|Name|Rarity|
 |-----|----|------|
-|-|Orange Power-Ups|Common|
-|-|Blue Power-Ups|Uncommon|
-|-|Mech|Uncommon|
+|![image](https://user-images.githubusercontent.com/46872250/75630764-af05ef80-5bed-11ea-899c-cd49cfb13ae4.png)|Orange Power-Ups|Common|
+|![Untitled-1](https://user-images.githubusercontent.com/46872250/75630631-ce504d00-5bec-11ea-970a-ce8bee78334b.png)|Blue Power-Ups|Uncommon|
+|![Mech](https://user-images.githubusercontent.com/46872250/75631073-1f157500-5bf0-11ea-8034-6cab5b7bae8c.png)|Mech|Uncommon|
 
 ### Buildings 
 |Image|Name|Function|
@@ -232,10 +232,10 @@ Rank: 4. This level is quite difficult since you get easily surrounded by lots o
 ### Items
 |Image|Name|Rarity|
 |-----|----|------|
-|-|Orange Power-Ups|Common|
-|-|Blue Power-Ups|Uncommon|
+|![image](https://user-images.githubusercontent.com/46872250/75630764-af05ef80-5bed-11ea-899c-cd49cfb13ae4.png)|Orange Power-Ups|Common|
+|![Untitled-1](https://user-images.githubusercontent.com/46872250/75630631-ce504d00-5bec-11ea-970a-ce8bee78334b.png)|Blue Power-Ups|Uncommon|
 |-|Unicron|Legendary|
-|-|Weapons Rack|Ultra rare|
+|![Weapons Rack](https://user-images.githubusercontent.com/46872250/75630878-9ba75400-5bee-11ea-9849-aef6f1a1aee9.png)|Weapons Rack|Ultra rare|
 ### Buildings
 There are no buildings on this level.
 ### Enemies
@@ -262,8 +262,8 @@ Rank: 4. Lots of enemies.
 ### Items
 |Image|Name|Rarity|
 |-----|----|------|
-|-|Orange Power-Ups|Common|
-|-|Blue Power-Ups|Uncommon|
+|![image](https://user-images.githubusercontent.com/46872250/75630764-af05ef80-5bed-11ea-899c-cd49cfb13ae4.png)|Orange Power-Ups|Common|
+|![Untitled-1](https://user-images.githubusercontent.com/46872250/75630631-ce504d00-5bec-11ea-970a-ce8bee78334b.png)|Blue Power-Ups|Uncommon|
 
 ### Buildings
 |Image|Name|Function|
@@ -294,9 +294,9 @@ Rank: 5. A huge amount of enemies and a hard boss.
 ### Items
 |Image|Name|Rarity|
 |-----|----|------|
-|-|Orange Power-Ups|Common|
-|-|Blue Power-Ups|Uncommon|
-|-|Unicorn|Legendary|
+|![image](https://user-images.githubusercontent.com/46872250/75630764-af05ef80-5bed-11ea-899c-cd49cfb13ae4.png)|Orange Power-Ups|Common|
+|![Untitled-1](https://user-images.githubusercontent.com/46872250/75630631-ce504d00-5bec-11ea-970a-ce8bee78334b.png)|Blue Power-Ups|Uncommon|
+|![Unicorn](https://user-images.githubusercontent.com/46872250/75631013-972f6b00-5bef-11ea-9180-e11cf8d0264f.png)|Unicorn|Legendary|
 
 ### Buildings
 There are no buildings on this level.
@@ -326,10 +326,10 @@ Rank: 6. A huge amount of enemies and a hard boss.
 ### Items
 |Image|Name|Rarity|
 |-----|----|------|
-|-|Orange Power-Ups|Common|
-|-|Blue Power-Ups|Uncommon|
-|-|Mech|Uncommon|
-|-|Unicorn|Legendary|
+|![image](https://user-images.githubusercontent.com/46872250/75630764-af05ef80-5bed-11ea-899c-cd49cfb13ae4.png)|Orange Power-Ups|Common|
+|![Untitled-1](https://user-images.githubusercontent.com/46872250/75630631-ce504d00-5bec-11ea-970a-ce8bee78334b.png)|Blue Power-Ups|Uncommon|
+|![Mech](https://user-images.githubusercontent.com/46872250/75631073-1f157500-5bf0-11ea-8034-6cab5b7bae8c.png)|Mech|Uncommon|
+|![Unicorn](https://user-images.githubusercontent.com/46872250/75631013-972f6b00-5bef-11ea-9180-e11cf8d0264f.png)|Unicorn|Legendary|
 
 ### Buildings
 |Image|Name|Function|
