@@ -308,8 +308,8 @@ There are no buildings on this level.
 |![Blue Jet](https://user-images.githubusercontent.com/46872250/75632366-913f8700-5bfb-11ea-9fe6-708e96f97501.png)|Blue Jet|$300|Easy to kill jet which shoots quite often.|
 |![Brown Plane](https://user-images.githubusercontent.com/46872250/75633103-63117580-5c02-11ea-9c67-e2471b4cd0e4.png)|Brown Plane|$300|Slow jet which shoots often. They hover.|
 |![Small orange plane](https://user-images.githubusercontent.com/46872250/75633060-28a7d880-5c02-11ea-864b-ad733742f59d.png)|Orange Plane|$300|Slow jet which shoots often. They hover.|
-|-|Small Grey Turret|$500|Static enemy, can be found in ceiling and bottom. Fires bullets.|
-|-|Small Orange Turret|$500|Static enemy, can be found in ceiling and bottom. Fires bullets.|
+|![Small Grey Turret](https://user-images.githubusercontent.com/46872250/75633773-3bbda700-5c08-11ea-9cab-059332c8f03f.png)|Small Grey Turret|$500|Static enemy, can be found in ceiling and bottom. Fires bullets.|
+|![Small Orange Turret](https://user-images.githubusercontent.com/46872250/75633772-3b251080-5c08-11ea-861e-a37f0c4d96be.png)|Small Orange Turret|$500|Static enemy, can be found in ceiling and bottom. Fires bullets.|
 |![Green Turret](https://user-images.githubusercontent.com/46872250/75631837-9817cb00-5bf6-11ea-8105-e940f247441a.png)|Green Turret|$500|Ground enemy which doesn't move. Has a cannon which aims at you and shoots.|
 |![Orange Turret](https://user-images.githubusercontent.com/46872250/75631891-0a88ab00-5bf7-11ea-8b3d-c05ec642312d.png)|Orange Turret|$500|Ground enemy which doesn't move. Has a cannon which aims at you and shoots.|
 |![Big Turret](https://user-images.githubusercontent.com/46872250/75631961-b7fbbe80-5bf7-11ea-9bd1-e65125df5948.png)|Big Turret|$800|Ground enemy which doesn't move. Fires bursts of 12 bullets divided into two rows with 6 bullets each.|
@@ -317,7 +317,7 @@ There are no buildings on this level.
 ### Boss
 |Image|Name|Description|
 |-----|----|-----------|
-|-|Ceiling Machine|Big machine that moves on the ceiling, can only be destroyed shooting at the center of it. It has two flamethrowers attached. Aside from the boss, on the ground, there are multiple turrets and flamethrowers appearing from the sides.|
+|![Ceiling Machine](https://user-images.githubusercontent.com/46872250/75633808-9951f380-5c08-11ea-8fb8-3a5e2646b210.png)|Ceiling Machine|Big machine that moves on the ceiling, can only be destroyed shooting at the center of it. It has two flamethrowers attached. Aside from the boss, on the ground, there are multiple turrets and flamethrowers appearing from the sides.|
 
 ## Mission 10: Project 4 Base
 ### Difficulty: 
@@ -346,18 +346,19 @@ Rank: 6. A huge amount of enemies and a hard boss.
 |![Brown Plane](https://user-images.githubusercontent.com/46872250/75633103-63117580-5c02-11ea-9c67-e2471b4cd0e4.png)|Brown Plane|$300|Slow jet which shoots often. They hover.|
 |![Small orange plane](https://user-images.githubusercontent.com/46872250/75633060-28a7d880-5c02-11ea-864b-ad733742f59d.png)|Orange Plane|$300|Slow jet which shoots often. They hover.|
 |![Grey Tank](https://user-images.githubusercontent.com/46872250/75633290-eaabb400-5c03-11ea-8ee1-b7fb2ab1e023.png)|Grey Tank|$600|Ground-moving enemy which shoots bullets.|
-|-|Small Grey Turret|$500|Static enemy, can be found in ceiling and bottom. Fires bullets.|
-|-|Small Orange Turret|$500|Static enemy, can be found in ceiling and bottom. Fires bullets.|
+|![Small Grey Turret](https://user-images.githubusercontent.com/46872250/75633773-3bbda700-5c08-11ea-9cab-059332c8f03f.png)|Small Grey Turret|$500|Static enemy, can be found in ceiling and bottom. Fires bullets.|
+|![Small Orange Turret](https://user-images.githubusercontent.com/46872250/75633772-3b251080-5c08-11ea-861e-a37f0c4d96be.png)|Small Orange Turret|$500|Static enemy, can be found in ceiling and bottom. Fires bullets.|
 |![Green Turret](https://user-images.githubusercontent.com/46872250/75631837-9817cb00-5bf6-11ea-8105-e940f247441a.png)|Green Turret|$500|Ground enemy which doesn't move. Has a cannon which aims at you and shoots.|
 |![Grey Missile Turret](https://user-images.githubusercontent.com/46872250/75633100-6278df00-5c02-11ea-8877-6c43cec7dd3c.png)|Grey Missile Turret|$300|Ground-static enemy which shoots missiles.|
 |![Orange Missile Turret](https://user-images.githubusercontent.com/46872250/75633102-63117580-5c02-11ea-8252-7fa3835fe2d1.png)|Orange Missile Turret|$300|Ground-static enemy which shoots missiles.|
-|-|Harpoon|$300|Static enemy which shoots harpoons.|
-|-|Mini Guided Turrets|$600|
+|![Harpoon](https://user-images.githubusercontent.com/46872250/75633899-580e1380-5c09-11ea-9a39-1a97b2fdd5f2.png)|Harpoon|$300|Static enemy which shoots harpoons.|
+|![Guided Turret](https://user-images.githubusercontent.com/46872250/75633901-58a6aa00-5c09-11ea-8b72-1276aa19d7fd.png)
+|Mini Guided Turrets|$600|
 ### Boss
 |Image|Name|Description|
 |-----|----|-----------|
-|-|Sub Boss: Giant VTOL aircraft|This boss launches vertical missiles from the back, releases turrets that attach to the ground and then shoot and finally has a machine gun attached to the front part of the aircraft.|
-|-|Final Boss: Project 4 Ship|This aircraft has a lot of medium turrets attached to it, to defeat we need to destroy the center of the aircraft and destroy the blue orb inside it.|
+|![VTOL](https://user-images.githubusercontent.com/46872250/75633890-49bff780-5c09-11ea-88f6-848461a8f091.png)|Sub Boss: Giant VTOL aircraft|This boss launches vertical missiles from the back, releases turrets that attach to the ground and then shoot and finally has a machine gun attached to the front part of the aircraft.|
+|![Final Boss](https://user-images.githubusercontent.com/46872250/75633891-4a588e00-5c09-11ea-9acf-ec1f996ef623.png)|Final Boss: Project 4 Ship|This aircraft has a lot of medium turrets attached to it, to defeat we need to destroy the center of the aircraft and destroy the blue orb inside it.|
 
 ## Gameplay
 U.N. Squadron is a side-scrolling shooter and belongs to the shoot'em up subgenre. You can choose one out of three pilots to fight against Project 4, a group of terrorists who are approaching your base named Area 88. Each pilot has slightly different abilities which will help you along with the game (_see **Playable Characters** description below to know the abilities of each pilot_).
