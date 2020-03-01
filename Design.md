@@ -72,26 +72,26 @@ Rank:0. It is the first level and thus very easy.
 |-----|----|-------------|------|
 |-|Orange Power-Ups|It drops when enemies are destroyed.|Common|
 |-|Blue Power-Ups|It drops when enemies are destroyed.|Uncommon|
-|-|Mech|It drops by shooting to a certain area of the sky.(Usually above the last building)|
+|-|Mech|It drops by shooting to a certain area of the sky. (Usually above the last building)|
 ### Buildings 
 |Image|Name|Function|
 |-----|----|--------|
-|-|Platform|Damages you on collision and some of them have ground enemies on top.|
-|-|Tower|Damages you con collision|
+|![Untitled-1](https://user-images.githubusercontent.com/46872250/75631508-d52e8e00-5bf3-11ea-9c38-3e5538627090.png)|Platform|Damages you on collision and some of them have ground enemies on top.|
+|![Untitled-2](https://user-images.githubusercontent.com/46872250/75631509-d5c72480-5bf3-11ea-9370-eff945b8195e.png)|Tower|Damages you con collision|
 
 ### Enemies
 |Image|Name|Money|Description|
 |-----|----|-----|-----------|
-|-|Green Helicopters|$300|Slow helicopter which moves in all directions and shoots.|
-|-|Orange Helicopter|$300|Slightly faster than green helicopters but there is no other difference|
-|-|Tank|$300|Ground enemy which moves forwards and backward. Aims you with his cannon and shoots.|
-|-|Green Turret|$500|Ground enemy which doesn't move. Has a cannon which aims at you and shoots.|
-|-|Orange Turret|$500|Ground enemy which doesn't move. Has a cannon which aims at you and shoots.|
-|-|Big Turret|$800|Ground enemy which doesn't move. Fires bursts of 12 bullets divided into two rows with 6 bullets each.|
+|![image](https://user-images.githubusercontent.com/46872250/75631669-3440d280-5bf5-11ea-8050-e0acebf532cc.png)|Green Helicopters|$300|Slow helicopter which moves in all directions and shoots.|
+|![Untitled-1](https://user-images.githubusercontent.com/46872250/75631724-8e419800-5bf5-11ea-943f-23376216a58b.png)|Orange Helicopter|$300|Slightly faster than green helicopters but there is no other difference|
+|![Green_Tank](https://user-images.githubusercontent.com/46872250/75631934-64897080-5bf7-11ea-8eb8-c5339bf154a9.png)|Tank|$300|Ground enemy which moves forwards and backward. Aims you with his cannon and shoots.|
+|![Untitled-2](https://user-images.githubusercontent.com/46872250/75631837-9817cb00-5bf6-11ea-8105-e940f247441a.png)|Green Turret|$500|Ground enemy which doesn't move. Has a cannon which aims at you and shoots.|
+|![Orange Turret](https://user-images.githubusercontent.com/46872250/75631891-0a88ab00-5bf7-11ea-8b3d-c05ec642312d.png)|Orange Turret|$500|Ground enemy which doesn't move. Has a cannon which aims at you and shoots.|
+|![Big Turret](https://user-images.githubusercontent.com/46872250/75631961-b7fbbe80-5bf7-11ea-9bd1-e65125df5948.png)|$800|Ground enemy which doesn't move. Fires bursts of 12 bullets divided into two rows with 6 bullets each.|
 ### Boss
 |Image|Name|Description|
 |-----|----|-----------|
-|-|Missile Tank|Big Tank which has two attacks. The first one is a burst of 4 rockets, the second is single auto-aimed rocket shooting.| 
+|![Boss1](https://user-images.githubusercontent.com/46872250/75631887-f9d83500-5bf6-11ea-92a1-02f76d8a3f8b.png)|Missile Tank|Big Tank which has two attacks. The first one is a burst of 4 rockets, the second is single auto-aimed rocket shooting.| 
 
 ## Mission 2: Thunderstorm
 ### Difficulty:
