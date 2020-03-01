@@ -1,7 +1,7 @@
 ## Music
 The music of the game makes an impact on the player, due to it is more impressive and with several adventurous tracks. Despite it is an action game, there are some tracks that can have a sinister or a melancholic impact on the player.
 These are the soundtracks of every level that is in the game:
-Openning: 
+Openning: Game/Assets/music un/soundtrack/opening.ogg
 
 ## FX
 There are lots of sounds for the various weapons and explosions, as well as a collision sound effect that almost makes you feel the impact. These effects are all in a file called "events".
