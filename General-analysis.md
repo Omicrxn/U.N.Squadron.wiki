@@ -13,6 +13,8 @@ From the competition, U.N. Squadron had to stand out between games like:
 - Steel Empire (or Koutetsu Teikoku) by Hot·B (1992) released for Sega Genesis and Mega Drive.
 - Aero Fighters (or Sonic Wings) by Video System (1992) released for arcade and SNES.
 ## History of the game
+U.N. Squadron, originally known as Area 88 in Japan, is a shoot’em up single-player game (horizontal scrolling shooter) that was released by Capcom for arcade systems. Its story was originally from the Kaoru Shintani’s manga also called Area 88, featuring the same main characters, that was made a third party OVA in 1985 to create a TV series and this game. 
 
+The arcade version of Area 88 was launched in August 1989. It was followed by its SNES version that was released on 26 July, 1991 in Japan; September, 1991 for North America and December, 1992 for Europe. The main idea for the game, as Capcom director Yoshiki Okamoto commented is to use the image of known characters from other media to attract a wider audience but changing the mission of the squad; in this case to fight the terrorist group of Project 4.
 
 ## Technical Profile
