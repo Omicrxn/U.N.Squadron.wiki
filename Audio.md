@@ -34,5 +34,8 @@ Quartermasters Corps: https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/A
 
 ![image](https://user-images.githubusercontent.com/59049900/75629318-3a2cb880-5be1-11ea-8abf-9d599d8122ea.png)
 
+The seavet: https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/music%20un/soundtrack/nuclearSubmarineSea-bet.ogg
+
+
 ## FX
 There are lots of sounds for the various weapons and explosions, as well as a collision sound effect that almost makes you feel the impact. These effects are all in a file called "events".
