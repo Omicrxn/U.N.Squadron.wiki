@@ -23,6 +23,11 @@ Enemy Airforce: https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/
 Forest Forretres: https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/music%20un/soundtrack/forestsfortress.ogg
 
 ![image](https://user-images.githubusercontent.com/59049900/75629218-55e38f00-5be0-11ea-9717-0a4fd8bdc51f.png)
+
+The minks: https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/music%20un/soundtrack/battleminsk.ogg
+
+![image](https://user-images.githubusercontent.com/59049900/75629244-84fa0080-5be0-11ea-9ed0-a9e828997130.png)
+
 ## FX
 There are lots of sounds for the various weapons and explosions, as well as a collision sound effect that almost makes you feel the impact. These effects are all in a file called "events".
 ## Link to files
