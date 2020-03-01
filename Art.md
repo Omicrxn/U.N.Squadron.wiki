@@ -6,6 +6,7 @@ As I mentioned before, this game is based on the manga Area 88, that was seriali
 ![image](https://user-images.githubusercontent.com/59049900/75474493-61904500-5997-11ea-8114-64ee2f172c2b.png)
 
 Here we have the japanese version box cover of the game that belongs to the Super Famicom (SNES). In the cover we can see the main character with two planes that appear in the game.
+
 ![image](https://user-images.githubusercontent.com/59049900/75474766-dd8a8d00-5997-11ea-8d59-7e6535b6ae9c.png)
 
 
