@@ -169,9 +169,7 @@ Rank: 3. It is very similar to the forest fortress but with a desert environment
 |![Mech](https://user-images.githubusercontent.com/46872250/75631073-1f157500-5bf0-11ea-8034-6cab5b7bae8c.png)|Mech|Uncommon|
 
 ### Buildings 
-|Image|Name|Function|
-|-----|----|--------|
-|-|Caves|Small cave which has an enemy inside. It serves as a barrier.|
+There are no buildings on this level.
 
 ## Enemies
 |Image|Name|Money|Description|
@@ -234,7 +232,7 @@ Rank: 4. This level is quite difficult since you get easily surrounded by lots o
 |-----|----|------|
 |![image](https://user-images.githubusercontent.com/46872250/75630764-af05ef80-5bed-11ea-899c-cd49cfb13ae4.png)|Orange Power-Ups|Common|
 |![Untitled-1](https://user-images.githubusercontent.com/46872250/75630631-ce504d00-5bec-11ea-970a-ce8bee78334b.png)|Blue Power-Ups|Uncommon|
-|-|Unicron|Legendary|
+|![Unicorn](https://user-images.githubusercontent.com/46872250/75631013-972f6b00-5bef-11ea-9180-e11cf8d0264f.png)|Unicorn|Legendary|
 |![Weapons Rack](https://user-images.githubusercontent.com/46872250/75630878-9ba75400-5bee-11ea-9849-aef6f1a1aee9.png)|Weapons Rack|Ultra rare|
 ### Buildings
 There are no buildings on this level.
@@ -268,7 +266,7 @@ Rank: 4. Lots of enemies.
 ### Buildings
 |Image|Name|Function|
 |-----|----|--------|
-|-|Cannons in rock|Its function is to block the way and damage our plane with bullets.|
+|![Cannon Rock](https://user-images.githubusercontent.com/46872250/75634180-9c9aae80-5c0b-11ea-8919-32908f6e20d9.png)|Cannons in rock|Its function is to block the way and damage our plane with bullets.|
 ### Enemies
 |Image|Name|Money|Description|
 |-----|----|-----|-----------|
@@ -334,7 +332,7 @@ Rank: 6. A huge amount of enemies and a hard boss.
 ### Buildings
 |Image|Name|Function|
 |-----|----|--------|
-|-|Flying Rocks|Rocks that fly and when destroyed they split into three little flying rocks.|
+|![Flying Rock](https://user-images.githubusercontent.com/46872250/75634056-85a78c80-5c0a-11ea-8fc5-7b1a3e109df5.png)|Flying Rocks|Rocks that fly and when destroyed they split into three little flying rocks.|
 ### Enemies
 |Image|Name|Money|Description|
 |-----|----|-----|-----------|
