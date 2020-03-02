@@ -14,41 +14,41 @@ Here we have the japanese version box cover of the game that belongs to the Supe
 In the game are used a quite variety of sprites for the different functions the game has, like the enemies, the planes that the player can buy, etc. All the sprites can be found in the file called "sprites": https://github.com/Omicrxn/U.N.Squadron/tree/master/Game/Assets/sprites
 
 ## Level Art
-In the game there are different levels, all made in pixel art and with different details that make every level unique. The sprites of the scenarios can be found in the links that there are.
+In the game there are different levels, all made in pixel art and with different details that make every level unique. The sprites of the scenarios can be found in the links that are there.
 
-Front line base: https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/Level%201.png
+[Front line base:](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/Level%201.png)
 
 This is a military base full of helicopters and military weaponry
 
-Enemy Airforce: https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/ThunderStorm_SpriteSheet.png
+[Enemy Airforce](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/ThunderStorm_SpriteSheet.png)
 
 It is an scenario that is full covered by the clouds, which look like it is about to rain due to it's color pallet.
 
-Forest Forstress: https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/forestfortress.png
+[Forest Fortress:]( https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/forestfortress.png)
 
 Takes the concept as we first saw in the front line base, but it is integrated with the forest, making feel the player that is in a hidden military base.
 
-The minks: https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/level6.png
+[The Minks:](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/level6.png)
 
 This scenario is literally in middle of the sea, which has the same theme as the rest of levels, where the enemies do not stop comming to the player, but changing the tanks for war ships or even a submarine. Despite is the essence of the level is the same, that temathic is flying over the sea, makes the game with much variety.
 
-Quartermaster Corps: https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/level7.png
+[Quartermaster Corps:](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/level7.png)
 
 A level that does not change the main mechanics that the game gives, but in this time the player is located in the mountains.
 
-The Seavet: https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/level6.png
+[The Seavet:](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/level6.png)
 
 Mantains the same temathic as the level "The minks", which main theme is the sea, but in this level there is a submarine as the main enemy.
 
-Ground Carrier: https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/Cave_SpriteSheet1.png
+[Ground Carrier:](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/Cave_SpriteSheet1.png)
 
 A level that knows how to combine a desert level that ends in a cave. This level can make the gameplay a bit more difficult due to the position of the rocks of the cave that removes mobility.
 
-The canyon: https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/level7.png
+[The canyon:](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/level7.png)
 
 This level has the same essence of the mountain level, but its combination of colors gives the feeling that the player is in the last part of the game.
 
-Project 4: https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/level10.1.png
+[Project 4:]( https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/level10.1.png)
 
 The final stage of the game, which symbolizes the end of the hard way that the player has had to do. This concept of level is pretty good, due to it gives the feeling of being infiltrated in the enemy base.
 
