@@ -39,7 +39,7 @@ The video game has a total of 10 levels. Since we weren't able to find the sprit
 ### Weapon Systems
 *The cost of weapons depends on the aircraft chosen.
 |Image|Name|Description|
-|---------|-----|-----------|
+|:----:|:----:|:----:|
 |![Untitled-1](https://user-images.githubusercontent.com/46872250/75631273-c8a93600-5bf1-11ea-93b3-f3df3dca1520.png)|Cluster|Makes a circle of explosion around your aircraft.|
 |![Untitled-3](https://user-images.githubusercontent.com/46872250/75631275-c941cc80-5bf1-11ea-9e20-6488274a18f9.png)|Falcon Missile|An air-to-ground missile.|
 |![Untitled-2](https://user-images.githubusercontent.com/46872250/75631274-c941cc80-5bf1-11ea-9915-b196a7056226.png)|Phoenix Missile|Once fired, each missile will lock onto its own target.|
@@ -69,28 +69,28 @@ The video game has a total of 10 levels. Since we weren't able to find the sprit
 Rank:0. It is the first level and thus very easy.
 ### Items
 |Image|Name|How to obtain|Rarity|
-|-----|----|-------------|------|
+|:----:|:----:|:----:|:----:|
 |![OrangePOW](https://user-images.githubusercontent.com/46872250/75630764-af05ef80-5bed-11ea-899c-cd49cfb13ae4.png)|Orange Power-Up|Orange Power-Ups|It drops when enemies are destroyed.|Common|
 |![BluePOW](https://user-images.githubusercontent.com/46872250/75630631-ce504d00-5bec-11ea-970a-ce8bee78334b.png)|Blue Power-Up|Blue Power-Ups|It drops when enemies are destroyed.|Uncommon|
 |![Mech](https://user-images.githubusercontent.com/46872250/75631073-1f157500-5bf0-11ea-8034-6cab5b7bae8c.png)|Mech|It drops by shooting to a certain area of the sky. (Usually above the last building)|
 ### Buildings 
 |Image|Name|Function|
-|-----|----|--------|
+|:----:|:----:|:----:|
 |![Untitled-1](https://user-images.githubusercontent.com/46872250/75631508-d52e8e00-5bf3-11ea-9c38-3e5538627090.png)|Platform|Damages you on collision and some of them have ground enemies on top.|
 |![Untitled-2](https://user-images.githubusercontent.com/46872250/75631509-d5c72480-5bf3-11ea-9370-eff945b8195e.png)|Tower|Damages you con collision|
 
 ### Enemies
 |Image|Name|Money|Description|
-|-----|----|-----|-----------|
+|:----:|:----:|:----:|:----:|
 |![image](https://user-images.githubusercontent.com/46872250/75631669-3440d280-5bf5-11ea-8050-e0acebf532cc.png)|Green Helicopters|$300|Slow helicopter which moves in all directions and shoots.|
 |![Orange Helicopter](https://user-images.githubusercontent.com/46872250/75631724-8e419800-5bf5-11ea-943f-23376216a58b.png)|Orange Helicopter|$300|Slightly faster than green helicopters but there is no other difference|
 |![Green_Tank](https://user-images.githubusercontent.com/46872250/75631934-64897080-5bf7-11ea-8eb8-c5339bf154a9.png)|Tank|$300|Ground enemy which moves forwards and backward. Aims you with his cannon and shoots.|
 |![Green Turret](https://user-images.githubusercontent.com/46872250/75631837-9817cb00-5bf6-11ea-8105-e940f247441a.png)|Green Turret|$500|Ground enemy which doesn't move. Has a cannon which aims at you and shoots.|
 |![Orange Turret](https://user-images.githubusercontent.com/46872250/75631891-0a88ab00-5bf7-11ea-8b3d-c05ec642312d.png)|Orange Turret|$500|Ground enemy which doesn't move. Has a cannon which aims at you and shoots.|
-|![Big Turret](https://user-images.githubusercontent.com/46872250/75631961-b7fbbe80-5bf7-11ea-9bd1-e65125df5948.png)|$800|Ground enemy which doesn't move. Fires bursts of 12 bullets divided into two rows with 6 bullets each.|
+|![Big Turret](https://user-images.githubusercontent.com/46872250/75631961-b7fbbe80-5bf7-11ea-9bd1-e65125df5948.png)|Big Turret|$800|Ground enemy which doesn't move. Fires bursts of 12 bullets divided into two rows with 6 bullets each.|
 ### Boss
 |Image|Name|Description|
-|-----|----|-----------|
+|:----:|:----:|:----:|
 |![Boss1](https://user-images.githubusercontent.com/46872250/75631887-f9d83500-5bf6-11ea-92a1-02f76d8a3f8b.png)|Missile Tank|Big Tank which has two attacks. The first one is a burst of 4 rockets, the second is single auto-aimed rocket shooting.| 
 
 ## Mission 2: Thunderstorm
@@ -98,7 +98,7 @@ Rank:0. It is the first level and thus very easy.
 Rank:1. Only air enemies, high quantity of them but moderated number of shootings.
 ### Items
 |Image|Name|Rarity|
-|-----|----|------|
+|:----:|:----:|:----:|
 |![OrangePOW](https://user-images.githubusercontent.com/46872250/75630764-af05ef80-5bed-11ea-899c-cd49cfb13ae4.png)|Orange Power-Up|Orange Power-Ups|It drops when enemies are destroyed.|Common|
 |![BluePOW](https://user-images.githubusercontent.com/46872250/75630631-ce504d00-5bec-11ea-970a-ce8bee78334b.png)|Blue Power-Up|Blue Power-Ups|It drops when enemies are destroyed.|Uncommon|
 |![Mech](https://user-images.githubusercontent.com/46872250/75631073-1f157500-5bf0-11ea-8034-6cab5b7bae8c.png)|Mech|It drops by shooting to a certain area of the sky. (Usually above the last building)|
@@ -107,7 +107,7 @@ Rank:1. Only air enemies, high quantity of them but moderated number of shooting
 There are no buildings on this level
 ### Enemies
 |Image|Name|Money|Description|
-|-----|----|-----|-----------|
+|:----:|:----:|:----:|:----:|
 |![Medium Camuflage Jet](https://user-images.githubusercontent.com/46872250/75632359-900e5a00-5bfb-11ea-9d12-c1b81ce81e43.png)|Medium camouflage jet|$300|Easy to kill jet, moderate shooting velocity.|
 |![Big Orange Jet](https://user-images.githubusercontent.com/46872250/75632364-90a6f080-5bfb-11ea-8401-645308668942.png)|Big Orange jet|$600|Fast jet which moves in a horizontal 'U' shape. Sometimes they appear in groups of 4 which fly very close making a huge amount of damage if collided.|
 |![Big Camuflage Jet](https://user-images.githubusercontent.com/46872250/75632363-90a6f080-5bfb-11ea-92ee-e24ce2cf7672.png)|Big camouflage jet|$600|Fast jet which moves in a horizontal 'U' shape. Sometimes they appear in groups of 4 which fly very close making a huge amount of damage if collided.|
@@ -116,7 +116,7 @@ There are no buildings on this level
 |![Hook](https://user-images.githubusercontent.com/46872250/75632358-8f75c380-5bfb-11ea-9d4b-cfa24dd25b69.png)|Propelled hooks|$0|Bullet from the Green Fighter Plane which deals a huge amount of damage if collides with your aircraft and moves horizontally to the left. Even though it is a bullet, it behaves like an enemy.|
 ### Boss
 |Image|Name|Description|
-|-----|----|-----------|
+|:----:|:----:|:----:|
 |![Boss 2](https://user-images.githubusercontent.com/46872250/75632095-1bd2b700-5bf9-11ea-8ec2-7f4188360102.png)|Stealth Bomber|Big stealth bomber which has a manta ray shape. It shoots grenades that explode liberating bullets in a circular radius. Less often the stealth bomber will shoot a burst of bullets from his behind.|
 
 ## Mission 3: Forst Fortress
@@ -124,7 +124,7 @@ There are no buildings on this level
 Rank: 4. Very fast-paced level but has a high number of enemies and a quite difficult boss. It is important to dodge a lot because there will be a lot of bullets coming in all directions.
 ### Items
 |Image|Name|Rarity|
-|-----|----|------|
+|:----:|:----:|:----:|
 |![OrangePOW](https://user-images.githubusercontent.com/46872250/75630764-af05ef80-5bed-11ea-899c-cd49cfb13ae4.png)|Orange Power-Up|Orange Power-Ups|It drops when enemies are destroyed.|Common|
 |![BluePOW](https://user-images.githubusercontent.com/46872250/75630631-ce504d00-5bec-11ea-970a-ce8bee78334b.png)|Blue Power-Up|Blue Power-Ups|It drops when enemies are destroyed.|Uncommon|
 |![Yashichi](https://user-images.githubusercontent.com/46872250/75630816-13c14a00-5bee-11ea-9751-03d0a759532d.png)|Yashichi|Ultra-Rare|
@@ -132,7 +132,7 @@ Rank: 4. Very fast-paced level but has a high number of enemies and a quite diff
 
 ### Buildings 
 |Image|Name|Function|
-|-----|----|--------|
+|:----:|:----:|:----:|
 |![Small Bunker](https://user-images.githubusercontent.com/46872250/75632612-204d9e80-5bfe-11ea-9cbf-ccb1e0e31e07.png)|Small Bunker|Structure which protects the enemy that is inside such as a flamethrower.|
 |![Big Bunker](https://user-images.githubusercontent.com/46872250/75632594-dd8bc680-5bfd-11ea-830b-233f56a7360c.png)|Big Bunker|Protects the jets while they take-off from the structure. The jets keep spawning until the bunker is destroyed.|
 |![Missile shuttle](https://user-images.githubusercontent.com/46872250/75632590-dc5a9980-5bfd-11ea-9830-908bddd25912.png)|Missile shuttle|Shoot a huge amount of missiles that only move vertically. Cannot be destroyed.|
@@ -140,7 +140,7 @@ Rank: 4. Very fast-paced level but has a high number of enemies and a quite diff
 
 ## Enemies
 |Image|Name|Money|Description|
-|-----|----|-----|-----------|
+|:----:|:----:|:----:|:----:|
 |![Small Camouflage Jet](https://user-images.githubusercontent.com/46872250/75632750-84bd2d80-5bff-11ea-9763-59b9ff1f1715.png)|Small camouflage jet|$300|Easy to kill jet, slow shooting velocity.|
 |![Big Camuflage Jet](https://user-images.githubusercontent.com/46872250/75632363-90a6f080-5bfb-11ea-92ee-e24ce2cf7672.png)|Big camouflage jet|$600|Fast jet which moves in a horizontal 'U' shape. Sometimes they appear in groups of 4 which fly very close making a huge amount of damage if collided.|
 |![Blue Jet](https://user-images.githubusercontent.com/46872250/75632366-913f8700-5bfb-11ea-9fe6-708e96f97501.png)|Blue Jet|$300|Easy to kill jet which shoots quite often.|
@@ -155,7 +155,7 @@ Rank: 4. Very fast-paced level but has a high number of enemies and a quite diff
 
 ### Boss
 |Image|Name|Description|
-|-----|----|-----------|
+|:----:|:----:|:----:|
 |![Forest Fortress](https://user-images.githubusercontent.com/46872250/75633160-d3b89200-5c02-11ea-9605-0f32bd83fdfa.png)|Forest Fortress|Very large fortress that has a lot of weapons attached to it. On the left side, 4 big turrets and 2 aircraft suttle. On the center, it has a massive huge turret with 2 cannons that moves vertically. After the massive turret, it has a missile launcher that shoots 8 missiles. Finally, on the right side, it has another massive turret with double cannons and two big turrets.|
 
 ## Mission 4: Ground Carrier
@@ -163,7 +163,7 @@ Rank: 4. Very fast-paced level but has a high number of enemies and a quite diff
 Rank: 3. It is very similar to the forest fortress but with a desert environment, the only difference is that the boss is not that large and has fewer weapons.
 ### Items
 |Image|Name|Rarity|
-|-----|----|------|
+|:----:|:----:|:----:|
 |![image](https://user-images.githubusercontent.com/46872250/75630764-af05ef80-5bed-11ea-899c-cd49cfb13ae4.png)|Orange Power-Ups|Common|
 |![Untitled-1](https://user-images.githubusercontent.com/46872250/75630631-ce504d00-5bec-11ea-970a-ce8bee78334b.png)|Blue Power-Ups|Uncommon|
 |![Mech](https://user-images.githubusercontent.com/46872250/75631073-1f157500-5bf0-11ea-8034-6cab5b7bae8c.png)|Mech|Uncommon|
@@ -173,7 +173,7 @@ There are no buildings on this level.
 
 ## Enemies
 |Image|Name|Money|Description|
-|-----|----|-----|-----------|
+|:----:|:----:|:----:|:----:|
 |![image](https://user-images.githubusercontent.com/46872250/75631669-3440d280-5bf5-11ea-8050-e0acebf532cc.png)|Green Helicopters|$300|Slow helicopter which moves in all directions and shoots.|
 |![Orange Helicopter](https://user-images.githubusercontent.com/46872250/75631724-8e419800-5bf5-11ea-943f-23376216a58b.png)|Orange Helicopter|$300|Slightly faster than green helicopters but there is no other difference|
 |![Blue Jet](https://user-images.githubusercontent.com/46872250/75632366-913f8700-5bfb-11ea-9fe6-708e96f97501.png)|Blue Jet|$300|Easy to kill jet which shoots quite often.|
@@ -186,7 +186,7 @@ There are no buildings on this level.
 |![Battle Chopper](https://user-images.githubusercontent.com/46872250/75633292-eda6a480-5c03-11ea-8038-714602c05cb7.png)|Battle Chopper|$1200|Big helicopter which shoots missiles.|
 ### Boss
 |Image|Name|Description|
-|-----|----|-----------|
+|:----:|:----:|:----:|
 |![Ground Carrier](https://user-images.githubusercontent.com/46872250/75633314-19298f00-5c04-11ea-97b9-6cdda005dca6.png)|Ground Carrier|Large Carrier which has 3 weapons. The first one is a rocket shuttle, the second an aircraft shuttle and the third is a missile launcher with a bullet turret attached.|
 
 ## Mission 5: Mini Stealth Fighters
@@ -198,12 +198,12 @@ There are no items in this level.
 There are no buildings on this level.
 ### Enemies
 |Image|Name|Money|Description|
-|-----|----|-----|-----------|
+|:----:|:----:|:----:|:----:|
 |![Small Camouflage Jet](https://user-images.githubusercontent.com/46872250/75632750-84bd2d80-5bff-11ea-9763-59b9ff1f1715.png)|Small camouflage jet|$300|Easy to kill jet, slow shooting velocity.|
 |![GreyJet](https://user-images.githubusercontent.com/46872250/75632765-d4035e00-5bff-11ea-9246-8a70f85b85cf.png)|Grey Jet|$300|Easy to kill jet which shoots very slowly. They hover.|
 ### Boss
 |Image|Name|Description|
-|-----|----|-----------|
+|:----:|:----:|:----:|
 |![Boss Stealth Fighters](https://user-images.githubusercontent.com/46872250/75633361-61e14800-5c04-11ea-9abb-2783d759d413.png)|Mini Stealth Fighters|Three mini stealth jets which shoot small bombs .|
 
 ## Mission 6: Ocean 1
@@ -216,11 +216,11 @@ There are no items on this level.
 There are no buildings on this level.
 ### Enemies
 |Image|Name|Money|Description|
-|-----|----|-----|-----------|
+|:----:|:----:|:----:|:----:|
 |![Brown Jet](https://user-images.githubusercontent.com/46872250/75633418-db793600-5c04-11ea-88bc-6eb5ae13d693.png)|Brown Jet|$300|Small jet which flights diagonally while shooting a bullet or two.|
 ### Boss
 |Image|Name|Description|
-|-----|----|-----------|
+|:----:|:----:|:----:|
 |![Nuclear Submarine](https://user-images.githubusercontent.com/46872250/75633443-14b1a600-5c05-11ea-8e48-acc59c6199bb.png)|Nuclear Submarine 'Seavet'|This boss is constantly emerging and submerging from the water. It has three main attacks. The first one the submarine emerges slowly from water and launches a row of missiles, in the second attack the submarine emerges rapidly from water in diagonal and at the same time, it fires a missile, if our player is flying low, either the missile or the submarine collides with us thus damaging our aircraft. In the last attack the submarine goes under the water and fires a row of missiles, it is very similar to the first attack. If the missiles are destroyed in the first attack or they get to the sky in the third attack, the missiles will explode and release small bombs.|
 
 ## Mission 7: Ocean 2
@@ -229,7 +229,7 @@ Rank: 4. This level is quite difficult since you get easily surrounded by lots o
 
 ### Items
 |Image|Name|Rarity|
-|-----|----|------|
+|:----:|:----:|:----:|
 |![image](https://user-images.githubusercontent.com/46872250/75630764-af05ef80-5bed-11ea-899c-cd49cfb13ae4.png)|Orange Power-Ups|Common|
 |![Untitled-1](https://user-images.githubusercontent.com/46872250/75630631-ce504d00-5bec-11ea-970a-ce8bee78334b.png)|Blue Power-Ups|Uncommon|
 |![Unicorn](https://user-images.githubusercontent.com/46872250/75631013-972f6b00-5bef-11ea-9180-e11cf8d0264f.png)|Unicorn|Legendary|
@@ -238,7 +238,7 @@ Rank: 4. This level is quite difficult since you get easily surrounded by lots o
 There are no buildings on this level.
 ### Enemies
 |Image|Name|Money|Description|
-|-----|----|-----|-----------|
+|:----:|:----:|:----:|:----:|
 |![image](https://user-images.githubusercontent.com/46872250/75631669-3440d280-5bf5-11ea-8050-e0acebf532cc.png)|Green Helicopters|$300|Slow helicopter which moves in all directions and shoots.|
 |![Orange Helicopter](https://user-images.githubusercontent.com/46872250/75631724-8e419800-5bf5-11ea-943f-23376216a58b.png)|Orange Helicopter|$300|Slightly faster than green helicopters but there is no other difference|
 |![Small Camouflage Jet](https://user-images.githubusercontent.com/46872250/75632750-84bd2d80-5bff-11ea-9763-59b9ff1f1715.png)|Small camouflage jet|$300|Easy to kill jet, slow shooting velocity.|
@@ -249,7 +249,7 @@ There are no buildings on this level.
 |![Boat](https://user-images.githubusercontent.com/46872250/75633547-ef716780-5c05-11ea-9a67-9c01c779e5da.png)|Boats|$300|Water enemies, when they are near us, they fire missiles vertically.|
 ### Boss
 |Image|Name|Description|
-|-----|----|-----------|
+|:----:|:----:|:----:|
 |![Minks](https://user-images.githubusercontent.com/46872250/75633551-f8623900-5c05-11ea-8248-9da12e3c2a24.png)|Battleship 'Minks'|Minks is a battleship with a very good arsenal. It has all small and big turrets as well as small rapid fire missile launchers.|
 
 
@@ -259,17 +259,17 @@ Rank: 4. Lots of enemies.
 
 ### Items
 |Image|Name|Rarity|
-|-----|----|------|
+|:----:|:----:|:----:|
 |![image](https://user-images.githubusercontent.com/46872250/75630764-af05ef80-5bed-11ea-899c-cd49cfb13ae4.png)|Orange Power-Ups|Common|
 |![Untitled-1](https://user-images.githubusercontent.com/46872250/75630631-ce504d00-5bec-11ea-970a-ce8bee78334b.png)|Blue Power-Ups|Uncommon|
 
 ### Buildings
 |Image|Name|Function|
-|-----|----|--------|
+|:----:|:----:|:----:|
 |![Cannon Rock](https://user-images.githubusercontent.com/46872250/75634180-9c9aae80-5c0b-11ea-8919-32908f6e20d9.png)|Cannons in rock|Its function is to block the way and damage our plane with bullets.|
 ### Enemies
 |Image|Name|Money|Description|
-|-----|----|-----|-----------|
+|:----:|:----:|:----:|:----:|
 |![image](https://user-images.githubusercontent.com/46872250/75631669-3440d280-5bf5-11ea-8050-e0acebf532cc.png)|Green Helicopters|$300|Slow helicopter which moves in all directions and shoots.|
 |![Orange Helicopter](https://user-images.githubusercontent.com/46872250/75631724-8e419800-5bf5-11ea-943f-23376216a58b.png)|Orange Helicopter|$300|Slightly faster than green helicopters but there is no other difference|
 |![Medium Camuflage Jet](https://user-images.githubusercontent.com/46872250/75632359-900e5a00-5bfb-11ea-9d12-c1b81ce81e43.png)|Medium camouflage jet|$300|Easy to kill jet, moderate shooting velocity.|
@@ -282,7 +282,7 @@ Rank: 4. Lots of enemies.
 
 ### Boss
 |Image|Name|Description|
-|-----|----|-----------|
+|:----:|:----:|:----:|
 |![SR-71](https://user-images.githubusercontent.com/46872250/75633654-23995800-5c07-11ea-80de-6cc6e6c40dcb.png)|SR-71 Blackbird|Big airplane, it attacks by launching clusters that explode into small auto-aimed missiles.|
 
 ## Mission 9: Cave
@@ -291,7 +291,7 @@ Rank: 5. A huge amount of enemies and a hard boss.
 
 ### Items
 |Image|Name|Rarity|
-|-----|----|------|
+|:----:|:----:|:----:|
 |![image](https://user-images.githubusercontent.com/46872250/75630764-af05ef80-5bed-11ea-899c-cd49cfb13ae4.png)|Orange Power-Ups|Common|
 |![Untitled-1](https://user-images.githubusercontent.com/46872250/75630631-ce504d00-5bec-11ea-970a-ce8bee78334b.png)|Blue Power-Ups|Uncommon|
 |![Unicorn](https://user-images.githubusercontent.com/46872250/75631013-972f6b00-5bef-11ea-9180-e11cf8d0264f.png)|Unicorn|Legendary|
@@ -300,7 +300,7 @@ Rank: 5. A huge amount of enemies and a hard boss.
 There are no buildings on this level.
 ### Enemies
 |Image|Name|Money|Description|
-|-----|----|-----|-----------|
+|:----:|:----:|:----:|:----:|
 |![Medium Camuflage Jet](https://user-images.githubusercontent.com/46872250/75632359-900e5a00-5bfb-11ea-9d12-c1b81ce81e43.png)|Medium camouflage jet|$300|Easy to kill jet, moderate shooting velocity.|
 |![GreyJet](https://user-images.githubusercontent.com/46872250/75632765-d4035e00-5bff-11ea-9246-8a70f85b85cf.png)|Grey Jet|$300|Easy to kill jet which shoots very slowly. They hover.| 
 |![Blue Jet](https://user-images.githubusercontent.com/46872250/75632366-913f8700-5bfb-11ea-9fe6-708e96f97501.png)|Blue Jet|$300|Easy to kill jet which shoots quite often.|
@@ -314,7 +314,7 @@ There are no buildings on this level.
 |![Flame Thrower](https://user-images.githubusercontent.com/46872250/75633104-63117580-5c02-11ea-9c65-4f34726c2beb.png)|FlameThrower|$800|Ground-static enemy which shoots flames vertically.|
 ### Boss
 |Image|Name|Description|
-|-----|----|-----------|
+|:----:|:----:|:----:|
 |![Ceiling Machine](https://user-images.githubusercontent.com/46872250/75633808-9951f380-5c08-11ea-8fb8-3a5e2646b210.png)|Ceiling Machine|Big machine that moves on the ceiling, can only be destroyed shooting at the center of it. It has two flamethrowers attached. Aside from the boss, on the ground, there are multiple turrets and flamethrowers appearing from the sides.|
 
 ## Mission 10: Project 4 Base
@@ -323,7 +323,7 @@ Rank: 6. A huge amount of enemies and a hard boss.
 
 ### Items
 |Image|Name|Rarity|
-|-----|----|------|
+|:----:|:----:|:----:|
 |![image](https://user-images.githubusercontent.com/46872250/75630764-af05ef80-5bed-11ea-899c-cd49cfb13ae4.png)|Orange Power-Ups|Common|
 |![Untitled-1](https://user-images.githubusercontent.com/46872250/75630631-ce504d00-5bec-11ea-970a-ce8bee78334b.png)|Blue Power-Ups|Uncommon|
 |![Mech](https://user-images.githubusercontent.com/46872250/75631073-1f157500-5bf0-11ea-8034-6cab5b7bae8c.png)|Mech|Uncommon|
@@ -331,11 +331,11 @@ Rank: 6. A huge amount of enemies and a hard boss.
 
 ### Buildings
 |Image|Name|Function|
-|-----|----|--------|
+|:----:|:----:|:----:|
 |![Flying Rock](https://user-images.githubusercontent.com/46872250/75634056-85a78c80-5c0a-11ea-8fc5-7b1a3e109df5.png)|Flying Rocks|Rocks that fly and when destroyed they split into three little flying rocks.|
 ### Enemies
 |Image|Name|Money|Description|
-|-----|----|-----|-----------|
+|:----:|:----:|:----:|:----:|
 |![image](https://user-images.githubusercontent.com/46872250/75631669-3440d280-5bf5-11ea-8050-e0acebf532cc.png)|Green Helicopters|$300|Slow helicopter which moves in all directions and shoots.|
 |![Orange Helicopter](https://user-images.githubusercontent.com/46872250/75631724-8e419800-5bf5-11ea-943f-23376216a58b.png)|Orange Helicopter|$300|Slightly faster than green helicopters but there is no other difference|
 |![Medium Camuflage Jet](https://user-images.githubusercontent.com/46872250/75632359-900e5a00-5bfb-11ea-9d12-c1b81ce81e43.png)|Medium camouflage jet|$300|Easy to kill jet, moderate shooting velocity.|
@@ -353,7 +353,7 @@ Rank: 6. A huge amount of enemies and a hard boss.
 |![Guided Turret](https://user-images.githubusercontent.com/46872250/75633901-58a6aa00-5c09-11ea-8b72-1276aa19d7fd.png)|Mini Guided Turrets|$600|Turrets attached to a platform that moves through a railway.|
 ### Boss
 |Image|Name|Description|
-|-----|----|-----------|
+|:----:|:----:|:----:|
 |![VTOL](https://user-images.githubusercontent.com/46872250/75633890-49bff780-5c09-11ea-88f6-848461a8f091.png)|Sub Boss: Giant VTOL aircraft|This boss launches vertical missiles from the back, releases turrets that attach to the ground and then shoot and finally has a machine gun attached to the front part of the aircraft.|
 |![Final Boss](https://user-images.githubusercontent.com/46872250/75633891-4a588e00-5c09-11ea-9acf-ec1f996ef623.png)|Final Boss: Project 4 Ship|This aircraft has a lot of medium turrets attached to it, to defeat we need to destroy the center of the aircraft and destroy the blue orb inside it.|
 
