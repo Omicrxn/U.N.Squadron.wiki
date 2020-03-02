@@ -61,3 +61,10 @@ The U.N. Squadron version on the fourth-generation 16-bit home console of SNES b
 <p align="center">
   <img width="460" height="259" src="https://user-images.githubusercontent.com/60881573/75635498-cc9b7f00-5c16-11ea-8602-f622d58ddbc2.jpg">
 </p>
+
+## Index
+* [General Analysis](https://github.com/Omicrxn/U.N.Squadron/wiki/General-Analysis)
+* [Design](https://github.com/Omicrxn/U.N.Squadron/wiki/Design)
+* [UI](https://github.com/Omicrxn/U.N.Squadron/wiki/Ui)
+* [Audio](https://github.com/Omicrxn/U.N.Squadron/wiki/Audio)
+* [Art](https://github.com/Omicrxn/U.N.Squadron/wiki/Art)
