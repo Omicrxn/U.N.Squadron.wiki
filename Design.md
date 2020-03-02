@@ -1,3 +1,6 @@
+# Index
+## Narrative Structure.
+## [Level Analysis](https://github.com/Omicrxn/U.N.Squadron/wiki/Design#level-analysis)
 ## Narrative Structure
 U.N Squadron (Area 88 in Japan) is based on the manga of the same name. Shin Kazama has been lied to sign a contract to fight for the air force base named Area 88 in order to free Aslan. The kingdom of Aslan has been taken over by a group of arm dealers called Project 4. All the middle east has been destroyed except the mercenary base. In the Area 88 Shin befriends Mickey Simon and Greg Gates which are used to the war. Shin's freedom can only be accomplished in three ways: by spending 3 years on Area 88, buying his freedom for 1.000.000$ or deserting which will result in federal crime in Aslan. Shin is encouraged to buy his freedom getting the money by fighting and destroying the enemies.
 
