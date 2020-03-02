@@ -1,6 +1,24 @@
-# Index
-## Narrative Structure.
-## [Level Analysis](https://github.com/Omicrxn/U.N.Squadron/wiki/Design#level-analysis)
+# Page Index
+* [Narrative structure](#Narrative-Structure)
+* [Level Analysis](#level-analysis)
+  * [Playable Characters](#playable-characters)
+  * [Non-Playable Characters](#non-playable-characters)
+  * [Aircraft of the UN Squadron](#aircraft-of-the-un-squadron)
+  * [Weapon Systems](#weapon-systems)
+  * [Items](#items)
+  * [Mission 1: Frontline Base](#mission-1-Frontline-Base)
+  * [Mission 2: Thunderstorm](#mission-2-thunderstorm)
+  * [Mission 3:Forest Fortress](#mission-3-Forest-Fortress)
+  * [Mission 4:Ground Carrier](#mission-4-Ground-Carrier)
+  * [Mission 5: Mini Stealth Fighters](#mission-5-Mini-Stealth-Fighters)
+  * [Mission 6: Ocean 1](#mission-6-Ocean-1)
+  * [Mission 7: Ocean 2](#mission-7-Ocean-2)
+  * [Mission 8: Canyon](#mission-8-Canyon)
+  * [Mission 9:Cave](#mission-9-Cave)
+  * [Mission 10:Project 4 Base](#mission-10-Project-4-Base)
+
+* [Gameplay](#gameplay)
+* [Controls](#controls)
 ## Narrative Structure
 U.N Squadron (Area 88 in Japan) is based on the manga of the same name. Shin Kazama has been lied to sign a contract to fight for the air force base named Area 88 in order to free Aslan. The kingdom of Aslan has been taken over by a group of arm dealers called Project 4. All the middle east has been destroyed except the mercenary base. In the Area 88 Shin befriends Mickey Simon and Greg Gates which are used to the war. Shin's freedom can only be accomplished in three ways: by spending 3 years on Area 88, buying his freedom for 1.000.000$ or deserting which will result in federal crime in Aslan. Shin is encouraged to buy his freedom getting the money by fighting and destroying the enemies.
 
@@ -24,7 +42,7 @@ The video game has a total of 10 levels. Since we weren't able to find the sprit
 |![image](https://user-images.githubusercontent.com/46872250/75381571-40691f00-58d9-11ea-914d-f10531c5783b.png)|Mickey Scymon|Born in San Francisco, USA. Former US Navy pilot who served his country fighting in Vietnam. In the videogame, he can handle the most special weapons.|
 |![image](https://user-images.githubusercontent.com/46872250/75381554-39421100-58d9-11ea-9361-f191af4f0d14.png)|Greg Gates|Greg was born in Copenhagen, Denmark. He was the former instructor to the North Atlantic Treaty Organisation(N.A.T.O). Greg is the slowest pilot however he recovers from the damage the quickest. 
 
-### Non-Player Characters
+### Non-Playable Characters
 |Image|Name|Description|
 |:----: |:----: |:----: |
 |![image](https://user-images.githubusercontent.com/46872250/75629877-3b141900-5be6-11ea-9202-4ff874a81fe1.png)|Commander Saki Vashtal|The commander of Area 88. He appears at the level selection screen and tells you to choose a level and after choosing it, he describes a bit the level.|
@@ -122,7 +140,7 @@ There are no buildings on this level
 |:----:|:----:|:----:|
 |![Boss 2](https://user-images.githubusercontent.com/46872250/75632095-1bd2b700-5bf9-11ea-8ec2-7f4188360102.png)|Stealth Bomber|Big stealth bomber which has a manta ray shape. It shoots grenades that explode liberating bullets in a circular radius. Less often the stealth bomber will shoot a burst of bullets from his behind.|
 
-## Mission 3: Forst Fortress
+## Mission 3: Forest Fortress
 ### Difficulty:
 Rank: 4. Very fast-paced level but has a high number of enemies and a quite difficult boss. It is important to dodge a lot because there will be a lot of bullets coming in all directions.
 ### Items
