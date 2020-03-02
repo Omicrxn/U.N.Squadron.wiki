@@ -20,7 +20,7 @@ In the game there are different levels, all made in pixel art and with different
 
 This is a military base full of helicopters and military weaponry
 
-[Enemy Airforce](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/ThunderStorm_SpriteSheet.png)
+[Enemy Airforce:](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/ThunderStorm_SpriteSheet.png)
 
 It is an scenario that is full covered by the clouds, which look like it is about to rain due to it's color pallet.
 
