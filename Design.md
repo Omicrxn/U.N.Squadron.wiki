@@ -54,6 +54,9 @@ The video game has a total of 10 levels. Since we weren't able to find the sprit
 |:----: |:----: |:----: |
 |![image](https://user-images.githubusercontent.com/46872250/75629877-3b141900-5be6-11ea-9202-4ff874a81fe1.png)|Commander Saki Vashtal|The commander of Area 88. He appears at the level selection screen and tells you to choose a level and after choosing it, he describes a bit the level.|
 |![Untitled-1](https://user-images.githubusercontent.com/46872250/75629962-0a80af00-5be7-11ea-8ecc-fc03cf9a2525.png)|McCoy|He is the owner of the weapons and aircraft shop at Area 88. He appears after choosing the level and tells you to choose or buy an aircraft, then he proceeds to show you a list of special weapons that you can buy to use at the level. The weapons available will depend on the aircraft chosen.
+
+[Return to Page Index](#page-index)
+
 ### Aircraft of the UN Squadron
 |Image|Name|Cost|Max Level|Speed Class|Description|
 |:----: |:----: |:----: |:----: |:----: |:----: |
