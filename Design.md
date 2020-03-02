@@ -401,3 +401,10 @@ One important aspect of the SNES version of the game is that the levels behave a
 |Fire the Vulcan Cannon.|F & Space|Y|
 |Travel through the options. (Left)|A|L1|
 |Travel through the options. (Right)|D|R1|
+
+## Index
+* [General Analysis](https://github.com/Omicrxn/U.N.Squadron/wiki/General-Analysis)
+* [Design](https://github.com/Omicrxn/U.N.Squadron/wiki/Design)
+* [UI](https://github.com/Omicrxn/U.N.Squadron/wiki/Ui)
+* [Audio](https://github.com/Omicrxn/U.N.Squadron/wiki/Audio)
+* [Art](https://github.com/Omicrxn/U.N.Squadron/wiki/Art)
