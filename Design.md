@@ -1,4 +1,4 @@
-# Page Index
+## Page Index
 * [Narrative structure](#Narrative-Structure)
 * [Level Analysis](#level-analysis)
   * [Playable Characters](#playable-characters)
@@ -14,13 +14,16 @@
   * [Mission 6: Ocean 1](#mission-6-Ocean-1)
   * [Mission 7: Ocean 2](#mission-7-Ocean-2)
   * [Mission 8: Canyon](#mission-8-Canyon)
-  * [Mission 9:Cave](#mission-9-Cave)
-  * [Mission 10:Project 4 Base](#mission-10-Project-4-Base)
+  * [Mission 9: Cave](#mission-9-Cave)
+  * [Mission 10: Project 4 Base](#mission-10-Project-4-Base)
 
 * [Gameplay](#gameplay)
 * [Controls](#controls)
+
 ## Narrative Structure
 U.N Squadron (Area 88 in Japan) is based on the manga of the same name. Shin Kazama has been lied to sign a contract to fight for the air force base named Area 88 in order to free Aslan. The kingdom of Aslan has been taken over by a group of arm dealers called Project 4. All the middle east has been destroyed except the mercenary base. In the Area 88 Shin befriends Mickey Simon and Greg Gates which are used to the war. Shin's freedom can only be accomplished in three ways: by spending 3 years on Area 88, buying his freedom for 1.000.000$ or deserting which will result in federal crime in Aslan. Shin is encouraged to buy his freedom getting the money by fighting and destroying the enemies.
+
+[Return to Page Index](#page-index)
 
 ## Level Analysis
 The video game has a total of 10 levels. Since we weren't able to find the sprites of some items, even though there will be no image, a description and name of all items will be found below. 
@@ -35,12 +38,16 @@ The video game has a total of 10 levels. Since we weren't able to find the sprit
 
 -There are 10 missions and they can be played in any order. We will number the missions in the order we have played them.
 
+[Return to Page Index](#page-index)
+
 ### Playable Characters
 |Image|Name|Description|
 |:----: |:----: |:----: |
 |![image](https://user-images.githubusercontent.com/46872250/75381432-039d2800-58d9-11ea-840b-f3586df39e54.png)|Shin Kazama|In the narrative, he is the main character, born in Tokyo, Japan. He wants to marry his girlfriend Ryoko Tsugumo and become an airline pilot for the company of Ryoko's father. However, his friend Kanzaki lied tricked him and made him join Area 88 thus crushing his dreams. In the game, Shin levels his power the quickest but it is also the weakest of all three pilots.|
 |![image](https://user-images.githubusercontent.com/46872250/75381571-40691f00-58d9-11ea-914d-f10531c5783b.png)|Mickey Scymon|Born in San Francisco, USA. Former US Navy pilot who served his country fighting in Vietnam. In the videogame, he can handle the most special weapons.|
 |![image](https://user-images.githubusercontent.com/46872250/75381554-39421100-58d9-11ea-9361-f191af4f0d14.png)|Greg Gates|Greg was born in Copenhagen, Denmark. He was the former instructor to the North Atlantic Treaty Organisation(N.A.T.O). Greg is the slowest pilot however he recovers from the damage the quickest. 
+
+[Return to Page Index](#page-index)
 
 ### Non-Playable Characters
 |Image|Name|Description|
@@ -56,6 +63,8 @@ The video game has a total of 10 levels. Since we weren't able to find the sprit
 |![Untitled-1](https://user-images.githubusercontent.com/46872250/75630377-a364f980-5bea-11ea-9862-9868f37440c2.png)|A10A Thunderbolt|$350.000|3+3|D|The A10A Thunderbolt is primarily used to attack ground-based targets. It features a twin Vulcan cannon and a good selection of ground-based weapons.|
 |![image](https://user-images.githubusercontent.com/46872250/75630541-df4c8e80-5beb-11ea-8440-c12612f3c943.png)|YF23 Stealth Ray|$500.000|6|B|The YF23 is the latest design in stealth aircraft. The Stealth Ray is undetectable to homing missiles and can use the vertical missile launcher.|
 |![Untitled-2](https://user-images.githubusercontent.com/46872250/75630587-5c780380-5bec-11ea-944f-17b1b66bec0e.png)|F200 Efreet|$1.000.000|7|B|The latest in fighter technology. Developed by the Soviet Union, the Efreet is capable of handling all known weapon systems.|
+
+[Return to Page Index](#page-index)
 
 ### Weapon Systems
 *The cost of weapons depends on the aircraft chosen.
@@ -73,6 +82,8 @@ The video game has a total of 10 levels. Since we weren't able to find the sprit
 |![Untitled-10](https://user-images.githubusercontent.com/46872250/75631284-ca72f980-5bf1-11ea-8a6b-d5babfc74013.png)|Sailing Missile|Fires a missile straight up.|
 |![Untitled-11](https://user-images.githubusercontent.com/46872250/75631326-263d8280-5bf2-11ea-96f7-486fbaa27c46.png)|Mega Crush|A high altitude missile that rains down lasers.
 
+[Return to Page Index](#page-index)
+
 ### Items
 |Image|Name|Description|
 |:-----:|:----:|:-----------:|
@@ -84,6 +95,8 @@ The video game has a total of 10 levels. Since we weren't able to find the sprit
 |![Mech](https://user-images.githubusercontent.com/46872250/75631073-1f157500-5bf0-11ea-8034-6cab5b7bae8c.png)|Mech (Mobi-Chan)| Destroys all enemies on the screen. Mobi-Chan appears in several Capcom games. It is redesigned from the Mobilsuit from [Side Arms: Hyper Dyne game](https://capcom.fandom.com/wiki/Side_Arms:_Hyper_Dyne).|
 |![Unicorn](https://user-images.githubusercontent.com/46872250/75631013-972f6b00-5bef-11ea-9180-e11cf8d0264f.png)|Unicorn|Sourrounds your aircraft with a shield.|
 |![Fuel Tank](https://user-images.githubusercontent.com/46872250/75630922-db6e3b80-5bee-11ea-8940-c05e2874acec.png)|Fuel Tanks|Partially refills your fuel tank.|
+
+[Return to Page Index](#page-index)
 
 ## Mission 1: Frontline Base
 ### Difficulty:
@@ -114,6 +127,8 @@ Rank:0. It is the first level and thus very easy.
 |:----:|:----:|:----:|
 |![Boss1](https://user-images.githubusercontent.com/46872250/75631887-f9d83500-5bf6-11ea-92a1-02f76d8a3f8b.png)|Missile Tank|Big Tank which has two attacks. The first one is a burst of 4 rockets, the second is single auto-aimed rocket shooting.| 
 
+[Return to Page Index](#page-index)
+
 ## Mission 2: Thunderstorm
 ### Difficulty:
 Rank:1. Only air enemies, high quantity of them but moderated number of shootings.
@@ -139,6 +154,8 @@ There are no buildings on this level
 |Image|Name|Description|
 |:----:|:----:|:----:|
 |![Boss 2](https://user-images.githubusercontent.com/46872250/75632095-1bd2b700-5bf9-11ea-8ec2-7f4188360102.png)|Stealth Bomber|Big stealth bomber which has a manta ray shape. It shoots grenades that explode liberating bullets in a circular radius. Less often the stealth bomber will shoot a burst of bullets from his behind.|
+
+[Return to Page Index](#page-index)
 
 ## Mission 3: Forest Fortress
 ### Difficulty:
@@ -179,6 +196,8 @@ Rank: 4. Very fast-paced level but has a high number of enemies and a quite diff
 |:----:|:----:|:----:|
 |![Forest Fortress](https://user-images.githubusercontent.com/46872250/75633160-d3b89200-5c02-11ea-9605-0f32bd83fdfa.png)|Forest Fortress|Very large fortress that has a lot of weapons attached to it. On the left side, 4 big turrets and 2 aircraft suttle. On the center, it has a massive huge turret with 2 cannons that moves vertically. After the massive turret, it has a missile launcher that shoots 8 missiles. Finally, on the right side, it has another massive turret with double cannons and two big turrets.|
 
+[Return to Page Index](#page-index)
+
 ## Mission 4: Ground Carrier
 ### Difficulty:
 Rank: 3. It is very similar to the forest fortress but with a desert environment, the only difference is that the boss is not that large and has fewer weapons.
@@ -210,6 +229,8 @@ There are no buildings on this level.
 |:----:|:----:|:----:|
 |![Ground Carrier](https://user-images.githubusercontent.com/46872250/75633314-19298f00-5c04-11ea-97b9-6cdda005dca6.png)|Ground Carrier|Large Carrier which has 3 weapons. The first one is a rocket shuttle, the second an aircraft shuttle and the third is a missile launcher with a bullet turret attached.|
 
+[Return to Page Index](#page-index)
+
 ## Mission 5: Mini Stealth Fighters
 ### Difficulty:
 Rank: 2. This is a very short level with few enemies and the boss attacks are easy to dodge.
@@ -227,6 +248,8 @@ There are no buildings on this level.
 |:----:|:----:|:----:|
 |![Boss Stealth Fighters](https://user-images.githubusercontent.com/46872250/75633361-61e14800-5c04-11ea-9abb-2783d759d413.png)|Mini Stealth Fighters|Three mini stealth jets which shoot small bombs .|
 
+[Return to Page Index](#page-index)
+
 ## Mission 6: Ocean 1
 ### Difficulty:
 Rank: 3. The boss is more or less hard but since the level starts right into the boss fight, is not that difficult compared to other missions. Some small enemies appear from time to time. 
@@ -243,6 +266,8 @@ There are no buildings on this level.
 |Image|Name|Description|
 |:----:|:----:|:----:|
 |![Nuclear Submarine](https://user-images.githubusercontent.com/46872250/75633443-14b1a600-5c05-11ea-8e48-acc59c6199bb.png)|Nuclear Submarine 'Seavet'|This boss is constantly emerging and submerging from the water. It has three main attacks. The first one the submarine emerges slowly from water and launches a row of missiles, in the second attack the submarine emerges rapidly from water in diagonal and at the same time, it fires a missile, if our player is flying low, either the missile or the submarine collides with us thus damaging our aircraft. In the last attack the submarine goes under the water and fires a row of missiles, it is very similar to the first attack. If the missiles are destroyed in the first attack or they get to the sky in the third attack, the missiles will explode and release small bombs.|
+
+[Return to Page Index](#page-index)
 
 ## Mission 7: Ocean 2
 ### Difficulty:
@@ -273,6 +298,7 @@ There are no buildings on this level.
 |:----:|:----:|:----:|
 |![Minks](https://user-images.githubusercontent.com/46872250/75633551-f8623900-5c05-11ea-8248-9da12e3c2a24.png)|Battleship 'Minks'|Minks is a battleship with a very good arsenal. It has all small and big turrets as well as small rapid fire missile launchers.|
 
+[Return to Page Index](#page-index)
 
 ## Mission 8: Canyon
 ### Difficulty: 
@@ -306,6 +332,8 @@ Rank: 4. Lots of enemies.
 |:----:|:----:|:----:|
 |![SR-71](https://user-images.githubusercontent.com/46872250/75633654-23995800-5c07-11ea-80de-6cc6e6c40dcb.png)|SR-71 Blackbird|Big airplane, it attacks by launching clusters that explode into small auto-aimed missiles.|
 
+[Return to Page Index](#page-index)
+
 ## Mission 9: Cave
 ### Difficulty: 
 Rank: 5. A huge amount of enemies and a hard boss.
@@ -337,6 +365,8 @@ There are no buildings on this level.
 |Image|Name|Description|
 |:----:|:----:|:----:|
 |![Ceiling Machine](https://user-images.githubusercontent.com/46872250/75633808-9951f380-5c08-11ea-8fb8-3a5e2646b210.png)|Ceiling Machine|Big machine that moves on the ceiling, can only be destroyed shooting at the center of it. It has two flamethrowers attached. Aside from the boss, on the ground, there are multiple turrets and flamethrowers appearing from the sides.|
+
+[Return to Page Index](#page-index)
 
 ## Mission 10: Project 4 Base
 ### Difficulty: 
@@ -378,6 +408,8 @@ Rank: 6. A huge amount of enemies and a hard boss.
 |![VTOL](https://user-images.githubusercontent.com/46872250/75633890-49bff780-5c09-11ea-88f6-848461a8f091.png)|Sub Boss: Giant VTOL aircraft|This boss launches vertical missiles from the back, releases turrets that attach to the ground and then shoot and finally has a machine gun attached to the front part of the aircraft.|
 |![Final Boss](https://user-images.githubusercontent.com/46872250/75633891-4a588e00-5c09-11ea-9acf-ec1f996ef623.png)|Final Boss: Project 4 Ship|This aircraft has a lot of medium turrets attached to it, to defeat we need to destroy the center of the aircraft and destroy the blue orb inside it.|
 
+[Return to Page Index](#page-index)
+
 ## Gameplay
 U.N. Squadron is a side-scrolling shooter and belongs to the shoot'em up subgenre. You can choose one out of three pilots to fight against Project 4, a group of terrorists who are approaching your base named Area 88. Each pilot has slightly different abilities which will help you along with the game (_see **Playable Characters** description below to know the abilities of each pilot_).
 
@@ -386,6 +418,8 @@ The main objective of the game is to destroy or dodge a lot of enemies and their
 Before starting each level, the player can purchase planes and choose which one is it going to be used in the level. Each plane has its own capabilities and stats. After choosing the plane, you can purchase special weapons which will help you in specific moments, some have a huge area of effect while others are good for dealing damage to ground enemies, etc. The money is earned by destroying enemies and completing levels. The difficulty curve of this game is a bit high at the beggining but well balanced as you approach to the game this is why it takes a while to get used to this game but after it is played a several times it is not extremely difficult. One characteristic that benefits the player is that the enemies have the same behaviours along the levels so if the player memorizes the spawning and movement of the enemies the only thing that has to be taken care of is the bullets since their movement is determined by the player's position at the moment of shooting.
 
 One important aspect of the SNES version of the game is that the levels behave as an enemy itself. Every time you die or complete a level, all the levels move along the map getting closer to your base every time. When one level gets to your base it starts destroying it. The only way to avoid this is to complete the levels because each time you do it, the level icon turns to an 88 and stops moving.
+
+[Return to Page Index](#page-index)
 
 ## Controls
 ### GETTING STARTED (IN SNES)
@@ -419,6 +453,8 @@ One important aspect of the SNES version of the game is that the levels behave a
 |Fire the Vulcan Cannon.|F & Space|Y|
 |Travel through the options. (Left)|A|L1|
 |Travel through the options. (Right)|D|R1|
+
+[Return to Page Index](#page-index)
 
 ## Index
 * [General Analysis](https://github.com/Omicrxn/U.N.Squadron/wiki/General-Analysis)
