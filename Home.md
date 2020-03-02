@@ -5,9 +5,7 @@
 </p>
 
 ## Team Photo
-<p align="center">
-  <img width="1000" height="940" src="https://user-images.githubusercontent.com/60881573/75655998-4eb19500-5c63-11ea-9065-91b4b566a1df.jpg">
-</p>
+![MVIMG_20200228_104856](https://user-images.githubusercontent.com/60881573/75655998-4eb19500-5c63-11ea-9065-91b4b566a1df.jpg)
 
 # U.N. Squadron
 ![U.N. Squadron logo](https://www.arcade-museum.com/images/118/1181242184167.jpg)
