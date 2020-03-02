@@ -1,5 +1,5 @@
 ## History of the game
-U.N. Squadron, originally known as **Area 88** in Japan, was released by Capcom for arcade systems which used the CPS arcade hardware, developed by Capcom itself and was directed by Kihaji Okamoto. Its story was originally from the Kaoru Shintani’s manga also called **Area 88**, that was made a third party OVA in 1985 to create a TV series and this game, but featuring the same main characters. 
+U.N. Squadron, originally known as **Area 88** in Japan, was released by Capcom for arcade systems which used the CPS arcade hardware, developed by Capcom itself and was directed by Kihaji Okamoto. Its story was originally from the Kaoru Shintani’s manga also called **Area 88**, that was made a third party OVA in 1985 to create a TV series and this game, but featuring the same main characters.
 
 <p align="center">
   <img width="300" height="466" src="https://user-images.githubusercontent.com/60881573/75635539-47649a00-5c17-11ea-8240-f51b98ced7ab.jpg">
