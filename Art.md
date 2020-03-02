@@ -50,3 +50,10 @@ This level has the same essence of the mountain level, but its combination of co
 Project 4: https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/level10.1.png
 
 The final stage of the game, which symbolizes the end of the hard way that the player has had to do. This concept of level is pretty good, due to it gives the feeling of being infiltrated in the enemy base.
+
+## Index
+* [General Analysis](https://github.com/Omicrxn/U.N.Squadron/wiki/General-Analysis)
+* [Design](https://github.com/Omicrxn/U.N.Squadron/wiki/Design)
+* [UI](https://github.com/Omicrxn/U.N.Squadron/wiki/Ui)
+* [Audio](https://github.com/Omicrxn/U.N.Squadron/wiki/Audio)
+* [Art](https://github.com/Omicrxn/U.N.Squadron/wiki/Art)
