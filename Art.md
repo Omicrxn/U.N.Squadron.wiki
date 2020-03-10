@@ -12,6 +12,7 @@ Here we have the japanese version box cover of the game that belongs to the Supe
 
 ## Sprites
 In the game are used a quite variety of sprites for the different functions the game has, like the enemies, the planes that the player can buy, etc.
+
 Levels and enemies:
 
 [First Level:](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/Level%201.png)
@@ -61,7 +62,7 @@ Enemies:
 Enemies:
 [planes](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/squadronshet15.png)
 
-[Boss]()
+[Boss](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/squadronshet20.png)
 
 ## Level Art
 In the game there are different levels, all made in pixel art and with different details that make every level unique. The sprites of the scenarios can be found in the links that are there.
