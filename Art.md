@@ -121,6 +121,18 @@ Enemies:
 
 [Boss](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/squadronshet32.png)
 
+Explosions used in the game:
+
+[Explosions](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/explosions/explotions.png)
+
+HUD used during the level:
+
+[HUD](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/hud/HUD.png)
+
+Playable characters:
+
+
+
 ## Level Art
 In the game there are different levels, all made in pixel art and with different details that make every level unique. The sprites of the scenarios can be found in the links that are there.
 
