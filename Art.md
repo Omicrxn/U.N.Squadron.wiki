@@ -16,16 +16,16 @@ In the game are used a quite variety of sprites for the different functions the 
 
 [First Level:](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/Level%201.png)
 
-[Enemies](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/lvl1enemies.png). These enemies appear in the first level, being the firsts that we fight. They are mainly different types of helicopters and tanks that attack the player.
-
-[Boss:](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/nultirocketlauncher.png)
+[Enemies](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/lvl1enemies.png)
+[Boss](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/nultirocketlauncher.png)
 
 [Second Level:](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/ThunderStorm_SpriteSheet.png)
 
-[Enemies:]
-(https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/squadronshet9.png). In the second level, [enemies and objects that the player can find:](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/enemies%26objects.png)
+[Enemies]
+(https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/squadronshet9.png)
+[Enemies and objects](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/enemies%26objects.png)
 
-[Boss:](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/spirit.png)
+[Boss](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/spirit.png)
 
 [Third Level:](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/Level%204.png)
 
@@ -34,11 +34,10 @@ In the game are used a quite variety of sprites for the different functions the 
 [tanks](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/squadronshet21.png)
 [planes](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/enemies%26objects.png)
 [miniboss](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/squadronshet22.png) 
-Boss: [Ground Carrier](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/landmobilearicraft.png)
+[Boss](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/landmobilearicraft.png)
 
 [Fourth level:](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/forestfortress.png)
 
-In this level there are enemies that we saw
 
 ## Level Art
 In the game there are different levels, all made in pixel art and with different details that make every level unique. The sprites of the scenarios can be found in the links that are there.
