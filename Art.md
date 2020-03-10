@@ -35,14 +35,21 @@ In the game are used a quite variety of sprites for the different functions the 
 
 [Second part of the level:](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/Level%204.png)
 [tanks](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/squadronshet21.png)
+
 [planes](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/enemies%26objects.png)
-[miniboss](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/squadronshet22.png) 
+
+[miniboss](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/squadronshet22.png)
+ 
 [Boss](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/landmobilearicraft.png)
 
 [Fourth level:](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/forestfortress.png)
 Enemies:
+
 [tanks](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/squadronshet21.png)
+
 [planes](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/enemies%26objects.png)
+
+[missile tanks](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/squadronshet14.png)
 
 ## Level Art
 In the game there are different levels, all made in pixel art and with different details that make every level unique. The sprites of the scenarios can be found in the links that are there.
