@@ -131,7 +131,21 @@ HUD used during the level:
 
 Playable characters:
 
+[Icons of the characters](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/playable%20characters/SNES%20-%20UN%20Squadron%20-%20Character%20Icons.png)
 
+[Ports used for the characters](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/playable%20characters/UNSquadronCharPorts.png)
+
+[Aircrafts of each character](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/playable%20characters/aircrafts.png)
+
+[Character selection](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/playable%20characters/choose%20character.png)
+
+Different targets when we select the area:
+
+[Target 1](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/playable%20characters/targer%20area%20selection%203.PNG)
+
+[Target 2](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/playable%20characters/target%20area%20selection%202.PNG)
+
+[Target 3](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/playable%20characters/target%20area%20selection.PNG)
 
 ## Level Art
 In the game there are different levels, all made in pixel art and with different details that make every level unique. The sprites of the scenarios can be found in the links that are there.
