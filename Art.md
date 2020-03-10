@@ -16,13 +16,13 @@ In the game are used a quite variety of sprites for the different functions the 
 
 [First Level:](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/Level%201.png)
 
-[First enemies:](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/lvl1enemies.png). These enemies appear in the first level, being the firsts that we fight. They are mainly different types of helicopters and tanks that attack the player.
+[First enemies](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/lvl1enemies.png). These enemies appear in the first level, being the firsts that we fight. They are mainly different types of helicopters and tanks that attack the player.
 
 [Multi Rocket Launcher:](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/nultirocketlauncher.png) This is the first boss that appears in the game, being basically a war vehicle that launches rockets.
 
 [Second Level:](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/ThunderStorm_SpriteSheet.png)
 
-Enemies of the next level, the [enemy airforce:](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/squadronshet9.png). In the second level, the player locates in the middle of the air, so the enemies are different types of planes. More [enemies and objects that the player can find:](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/enemies%26objects.png)
+Enemies of the next level, the [enemy airforce](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/squadronshet9.png). In the second level, the player locates in the middle of the air, so the enemies are different types of planes. More [enemies and objects that the player can find:](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/enemies%26objects.png)
 
 [Boss of the air:](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/spirit.png). The boss of this stage is a plane with a manta ray shape. It shoots granades that explode in bullets in a circular radius.
 
