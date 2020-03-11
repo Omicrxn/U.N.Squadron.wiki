@@ -36,6 +36,7 @@ Starting from the title screen, we can clearly see the logo of the video game, w
 
 ![Title screen](https://user-images.githubusercontent.com/59050279/75387595-dd30ba00-58e3-11ea-87ca-3c276de7f036.jpg)
 [Return to Page Index](#page-index)
+
 ### Option Mode
 To enter the OPTION MODE at the beginning of the game, we just have to move the pointer next to OPTION MODE and press the START button. We can move the control pad up and down to highlight the option we wish to change.
 So, if we go into the option mode, we have another screen, now with the shape of the unicorn and the following different sections.
@@ -48,6 +49,7 @@ So, if we go into the option mode, we have another screen, now with the shape of
 
 ![Option mode](https://user-images.githubusercontent.com/59050279/75387607-e3269b00-58e3-11ea-9000-7980543bd1c8.jpg)
 [Return to Page Index](#page-index)
+
 ### Player selection 1
 If we choose "GAME START", we will get into the player selection. We will be able to choose between three different players (all of them with an image built-in). Before to choose, we will also be able to read the descriptions of each of them, which are based on the story (in another section of the wiki).
 Each pilot begins his tour of duty with $3000 in his flight account and an unlimited number of F8E Crusader aircraft. As we destroy air and ground targets, money will be added to our flight account. This money can be used to purchase additional aircraft and weapon systems to help increase our chance of survival. And only the best survive.
@@ -58,6 +60,7 @@ Each pilot begins his tour of duty with $3000 in his flight account and an unlim
 ### Player selection 3
 ![Player selection 3](https://user-images.githubusercontent.com/59050279/75387671-f6d20180-58e3-11ea-9130-9309f921ec44.jpg)
 [Return to Page Index](#page-index)
+
 ### Target area selection 1
 As we enter the Briefing Room, Commander Saki will ask us to choose a target area on the map behind him.
 We will see a map with the different target areas and the enemies scattered around the map. We will be able to press the control pad up or down to highlight the various enemy installations within our area.
@@ -73,6 +76,7 @@ After the briefing is over, we will head to the hangar for a preflight inspectio
 
 ![Target area selection 3](https://user-images.githubusercontent.com/59050279/75387778-1d903800-58e4-11ea-8475-29b62bcc79bc.jpg)
 [Return to Page Index](#page-index)
+
 ### Fighter selection 1
 After choosing the target area, we will have to choose our fighter. We will see a kind of boss that for the decoration we suppose is located in a kind of hangar or a weapon warehouse. When we walk into the hangar, we will be greated by our crew chief, McCoy. We will need to use our control pad to move the brackets around the fighter we wish to use and then press the we B button. Depending on the level we are and the money that we have earned in each of them, we will be able to buy more advanced or less advanced fighters; although that, we will always have the possibility to choose the F8E Crusader aircraft, that is available in level one and hasn't got any cost. If a fighter is locked, we will clearly see it because it will appear in a darker way than the others. It should be noted that on the top to the left side of the screen we will also have the face of our character, and below the available money.
 
@@ -82,6 +86,7 @@ After choosing the fighter we want, the crew chief will ask us for a confirmatio
 
 ![Fighter selection 2](https://user-images.githubusercontent.com/59050279/75387814-2da81780-58e4-11ea-8945-69b191dfebc1.jpg)
 [Return to Page Index](#page-index)
+
 ### Weapons selection 1
 After we have completed the preflight inspection of our aircraft, McCoy will sell us any special weapons we wish to purchase and we press the B button. We can also press the button again if we wish to return the item.
 So, the next step before starting the game is the weapon selection. It goes exactly like the fighter selection (in terms of money) but with one difference: we do not necessarily have to choose one each time we start a game/level. Like I have already explained with the fighters, we will be able to buy more advanced or less advanced weapons depending on the money. Depending on the weapon we are looking at, the crew chief will tell us if we are able to buy it or not (although the locked weapons are very clear because they appear in a darker way).
@@ -104,11 +109,13 @@ Once we have finished arming our aircraft, we move the brackets to the EXIT sign
 
 ![Weapons selection 5](https://user-images.githubusercontent.com/59050279/75387936-5f20e300-58e4-11ea-8bb8-067813bb8a46.jpg)
 [Return to Page Index](#page-index)
+
 ### In-game
 After all the preparations we enter the battlefield.
 
 ![In-game](https://user-images.githubusercontent.com/59050279/75387946-634d0080-58e4-11ea-8cc2-b41f3b2381b5.jpg)
 [Return to Page Index](#page-index)
+
 ### Game over 1 (Continue)
 If we die, don't worry, we will be able to resurrect (CONTINUE) up to 3 times.
 
@@ -118,12 +125,14 @@ Although that, if we die during the last opportunity, the game will definetly en
 
 ![Game over 2](https://user-images.githubusercontent.com/59050279/75387965-6d6eff00-58e4-11ea-871f-5ddfc1ffba08.jpg)
 [Return to Page Index](#page-index)
+
 ## HUD Analysis
 ### In-game image
 To do the HUD analysis, because of the fact that we did not find the spritesheet of it, we took an image from a gameplay and through Photoshop we started extracting the different parts of it.
 
 ![In-game image](https://user-images.githubusercontent.com/59050279/75388108-b3c45e00-58e4-11ea-8954-9faf84c39d5d.png)
 [Return to Page Index](#page-index)
+
 ### Full HUD
 As you can see, we deleted all the elements of the gameplay except the HUD (the landscape, the fighter, the enemies, the bullets, etc.), and to explain each part of it, we have saved the different parts separately, but always mantaining the position on the screen. We are already in the cockpit!
 
@@ -162,12 +171,14 @@ Near the score we find a picture of the character we have selected. A very impor
 ![Character](https://user-images.githubusercontent.com/59050279/75457859-4b758b00-597d-11ea-8764-77828b9cccdd.jpg)
 
 [Return to Page Index](#page-index)
+
 ## UI elements spritesheet
 ### Typography
 ![Typography](https://user-images.githubusercontent.com/59050279/75467907-a2cf2780-598c-11ea-9df9-1342a598adf0.png)
 The typography can be downloaded [here](https://github.com/Omicrxn/U.N.Squadron/files/4270375/U.N.Squadron.E.zip).
 
 [Return to Page Index](#page-index)
+
 ### Option selection icon
 ![Option selection icon](https://user-images.githubusercontent.com/59050279/75467209-a0b89900-598b-11ea-94c8-2ee098d5a48e.png)
 ### Player selection buttons
@@ -182,6 +193,7 @@ The typography can be downloaded [here](https://github.com/Omicrxn/U.N.Squadron/
 ![HUD](https://user-images.githubusercontent.com/59050279/75636498-a1695d80-5c1f-11ea-8c7d-b7083502b59f.png)
 
 [Return to Page Index](#page-index)
+
 ## Index
 * [General Analysis](https://github.com/Omicrxn/U.N.Squadron/wiki/General-Analysis)
 * [Design](https://github.com/Omicrxn/U.N.Squadron/wiki/Design)
