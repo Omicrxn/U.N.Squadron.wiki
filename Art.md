@@ -26,19 +26,14 @@ Levels and enemies:
 [Enemies and objects](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/enemies%26objects.png)
 [Boss](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/spirit.png)
 
-[Third Level:](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/Level%204.png)
-
+|_[Third Level:](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/Level%204.png)_|
+|-----------------------------------------------------------------------------------------------------------------|
 [First part of the level:](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/level7.png)
-
 [Enemies](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/squadronshet24.png)
-
 [Second part of the level:](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/Level%204.png)
 [tanks](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/squadronshet21.png)
-
 [planes](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/enemies%26objects.png)
-
 [miniboss](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/squadronshet22.png)
- 
 [Boss](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/landmobilearicraft.png)
 
 [Fourth level:](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/forestfortress.png)
