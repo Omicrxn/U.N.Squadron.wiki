@@ -27,12 +27,16 @@ The main idea for the game, as Capcom director Yoshiki Okamoto commented is to u
   <img width="400" height="300" src="https://user-images.githubusercontent.com/60881573/75634931-39f8e100-5c12-11ea-8fef-480387ca2094.png">
 </p>
 
+[Return to Page Index](#page-index)
+
 ## The Game
 U.N. Squadron is a shoot’em up single-player game (horizontal arcade scrolling shooter game) released by Capcom in 1989. The title was competing with other Capcom games such as 1942 and 1943: The Battle of Midway (but these were vertical scrolling games), and its descendant: Carrier Air Wing that brought the best from the last three.
 
 About its market positioning, U.N. Squadron's base was difficulty which made it stand out among similar games. Moreover, it incorporated a money system that created a motivation in the player to play more and unlock all the fighters and special weapons, which was pretty innovative within the genre besides adding a RPG essence. 
 
 The Japanese gaming magazine, Weekly Famitsu gave the Super Famicom (or SNES) version a 28 out of 40 score; IGN placed the title in the 37th position on the "Top 100 Super Nintendo Games" ranking that, in fact, is the highest ranked scroller shooter game. Furthermore, Entertainment Weekly gave the SNES version an A and ranked the game as the #12 greatest game of 1991.
+
+[Return to Page Index](#page-index)
 
 ### Similar games
 From the competition, U.N. Squadron had to stand out between games like: 
@@ -61,6 +65,8 @@ From the competition, U.N. Squadron had to stand out between games like:
   <img width="640" height="360" src="https://user-images.githubusercontent.com/60881573/76451104-34985500-63cf-11ea-8b25-ff367ac4940c.jpg">
 </p>
 
+[Return to Page Index](#page-index)
+
 ## Technical Profile
 ### CPS 
 The Capcom arcade machine that ran this game was the CPS, which is a system board developed that executed game software stored on removable ROM cartridges. Capcom wanted to create a single machine able to run multiple games, in order to reduce hardware costs and make the system more efficient to arcade operators.
@@ -77,6 +83,8 @@ The Capcom arcade machine that ran this game was the CPS, which is a system boar
 * Onscreen colors: 4096
 * Sprites: 256 that could be simultaneously displayable with sizes of 16x16 and a maximum of 16 colors.
 
+[Return to Page Index](#page-index)
+
 ### Super Nintendo Entertainment System
 The U.N. Squadron version on the fourth-generation 16-bit home console of SNES by Nintendo was released in 1990 in Japan (Super Famicom). The SNES also used ROM cartridges to run software. The console had this hardware inside:
 
@@ -90,6 +98,8 @@ The U.N. Squadron version on the fourth-generation 16-bit home console of SNES b
 <p align="center">
   <img width="460" height="259" src="https://user-images.githubusercontent.com/60881573/75635498-cc9b7f00-5c16-11ea-8602-f622d58ddbc2.jpg">
 </p>
+
+[Return to Page Index](#page-index)
 
 ## Index
 * [General Analysis](https://github.com/Omicrxn/U.N.Squadron/wiki/General-Analysis)
