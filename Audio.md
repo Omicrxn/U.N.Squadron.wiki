@@ -1,3 +1,7 @@
+## Page Index
+* [Music](#Music)
+* [FX](#FX)
+
 ## Music
 The music of the game makes an impact on the player, due to it is more impressive and with several adventurous tracks. Despite it is an action game, there are some tracks that can have a sinister or a melancholic impact on the player.
 These are the soundtracks of every level that is in the game:
