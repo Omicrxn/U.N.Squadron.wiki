@@ -10,9 +10,25 @@
   * [Game Over](#Game-Over-1)
 
 * [HUD Analysis](#HUD-Analysis)
-  * [Playable Characters](#playable-characters)
-  * [Non-Playable Characters](#non-playable-characters)
-  * [Aircraft of the UN Squadron](#aircraft-of-the-un-squadron)
+  * [In-game image](#In-game-image)
+  * [Full HUD](#Full-HUD)
+  * [1. Score](#1.-Score)
+  * [2. Level](#2.-Level)
+  * [3. Pow & 4. Total](#3.-Pow-&-4.-Total)
+  * [5. Dollars](#5.-Dollars)
+  * [6. Fuel](#6.-Fuel)
+  * [7. Special Weapons](#7.-Special-Weapons)
+  * [8. Helmets](#8.-Helmets)
+  * [9. Character](#9.-Character)
+  
+* [UI elements spritesheet](#UI-elements-spritesheet)
+  * [Typography](#Typography)
+  * [Option selection icon](#Option-selection-icon)
+  * [Player selection buttons](#Player-selection-buttons)
+  * [Target area selection indicator](#Target-area-selection-indicator)
+  * [Fighter selection buttons](#Fighter-selection-buttons)
+  * [Weapon selection buttons](#Weapon-selection-buttons)
+  * [HUD](#HUD)
 
 ## Menu Workflow
 ### Title screen
