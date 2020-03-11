@@ -110,14 +110,12 @@ Playable characters:
 Different targets when we select the area:
 
 |[Target 1](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/playable%20characters/targer%20area%20selection%203.PNG)|
-|------|
 [Target 2](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/playable%20characters/target%20area%20selection%202.PNG)
 [Target 3](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/playable%20characters/target%20area%20selection.PNG)
 
 Menus of the game:
 
 |[Pointer of the title screen](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/menus/U.N.%20Squadron%20(USA)002.png)|
-|-------------------------------------------------------------------------------------------------------------|
 [Title screen (start game/ choose difficulty)](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/menus/U.N.%20Squadron%20(USA)003.png)
 [Unicorn animation](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/menus/startingmenu.png)
 [Title of the game](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/menus/U.N.%20Squadron%20(USA)005.png)
