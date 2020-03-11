@@ -20,6 +20,7 @@ Here we have the japanese version box cover of the game that belongs to the Supe
   <img width="600" height="548" src="https://user-images.githubusercontent.com/59049900/75474766-dd8a8d00-5997-11ea-8d59-7e6535b6ae9c.png">
 </p>
 
+[Return to Page Index](#page-index)
 
 ## Sprites
 In the game are used a quite variety of sprites for the different functions the game has, like the enemies, the planes that the player can buy, etc.
@@ -146,6 +147,7 @@ Shop menu:
 [Selection of plane/item](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/menus/shop/selectionplane.png)
 [Menu of the shop](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/menus/shop/shopmenu.png)
 
+[Return to Page Index](#page-index)
 
 ## Level Art
 In the game there are different levels, all made in pixel art and with different details that make every level unique. The sprites of the scenarios can be found in the links that are there.
@@ -185,6 +187,8 @@ This level has the same essence of the mountain level, but its combination of co
 [Project 4:]( https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/level10.1.png)
 
 The final stage of the game, which symbolizes the end of the hard way that the player has had to do. This concept of level is pretty good, due to it gives the feeling of being infiltrated in the enemy base.
+
+[Return to Page Index](#page-index)
 
 ## Index
 * [General Analysis](https://github.com/Omicrxn/U.N.Squadron/wiki/General-Analysis)
