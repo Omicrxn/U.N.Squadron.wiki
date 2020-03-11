@@ -116,44 +116,32 @@ Different targets when we select the area:
 
 Menus of the game:
 
-[Pointer of the title screen](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/menus/U.N.%20Squadron%20(USA)002.png)
-
+|[Pointer of the title screen](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/menus/U.N.%20Squadron%20(USA)002.png)|
+|-------------------------------------------------------------------------------------------------------------|
 [Title screen (start game/ choose difficulty)](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/menus/U.N.%20Squadron%20(USA)003.png)
-
 [Unicorn animation](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/menus/startingmenu.png)
-
 [Title of the game](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/menus/U.N.%20Squadron%20(USA)005.png)
-
 [Map icons](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/menus/icons.png)
 
 Shop menu:
 
-[Map grid](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/menus/shop/Map%20Grid.png)
-
+|[Map grid](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/menus/shop/Map%20Grid.png)|
+|-------------------------------------------------------------------------------------------------------------|
 [World map](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/menus/shop/Map%20Map.png)
-
 [Plane selector and money](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/menus/shop/Shop_Plane_selector_and_money.png)
-
 [Items of the shop](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/menus/shop/items.png)
-
 [Planes in the shop](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/menus/shop/planes.png)
-
 [Selection of plane/item](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/menus/shop/selectionplane.png)
-
 [Menu of the shop](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/menus/shop/shopmenu.png)
 
 Different ships:
 
-[Ship 1](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/menus/shop/ship1.png)
-
+|[Ship 1](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/menus/shop/ship1.png)|
+|------------------------------------------------------------------------------------------------------|
 [Ship 2](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/menus/shop/ship2.png)
-
 [Ship 3](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/menus/shop/ship3.png)
-
 [Ship 4](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/menus/shop/ship4.png)
-
 [Ship 5](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/menus/shop/ship5.png)
-
 [Ship 6](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/menus/shop/ship6.png)
 
 ## Level Art
