@@ -135,15 +135,6 @@ Shop menu:
 [Selection of plane/item](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/menus/shop/selectionplane.png)
 [Menu of the shop](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/menus/shop/shopmenu.png)
 
-Different ships:
-
-|[Ship 1](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/menus/shop/ship1.png)|
-|------------------------------------------------------------------------------------------------------|
-[Ship 2](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/menus/shop/ship2.png)
-[Ship 3](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/menus/shop/ship3.png)
-[Ship 4](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/menus/shop/ship4.png)
-[Ship 5](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/menus/shop/ship5.png)
-[Ship 6](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/menus/shop/ship6.png)
 
 ## Level Art
 In the game there are different levels, all made in pixel art and with different details that make every level unique. The sprites of the scenarios can be found in the links that are there.
