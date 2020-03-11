@@ -181,6 +181,7 @@ The typography can be downloaded [here](https://github.com/Omicrxn/U.N.Squadron/
 ### HUD
 ![HUD](https://user-images.githubusercontent.com/59050279/75636498-a1695d80-5c1f-11ea-8c7d-b7083502b59f.png)
 
+[Return to Page Index](#page-index)
 ## Index
 * [General Analysis](https://github.com/Omicrxn/U.N.Squadron/wiki/General-Analysis)
 * [Design](https://github.com/Omicrxn/U.N.Squadron/wiki/Design)
