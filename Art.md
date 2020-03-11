@@ -1,3 +1,8 @@
+## Page Index
+* [Mood Analysis](#Mood-Analysis)
+* [Sprites](#Sprites)
+* [Level Art](#Level-Art)
+
 ## Mood Analysis
 U.N. Squadron is a game that mainly uses pixel art, but mixed with a manga style, due to this videogame is an adaptation of the manga named Area 88. Despite this game has different versions on consoles,he SNES version is considered the best, because it offered a better visual experience for the player (because at mechanics all versions are tied). What CAPCOM did in this version was to redesign all the levels and add a map.
 
