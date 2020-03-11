@@ -16,7 +16,7 @@ In the game are used a quite variety of sprites for the different functions the 
 Levels and enemies:
 
 |_[First Level:](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/Level%201.png)_|
-
+|-----------------------------------------------------------------------------------------------------------------|
 [Enemies](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/lvl1enemies.png)
 [Boss](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/nultirocketlauncher.png)
 
