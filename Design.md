@@ -138,9 +138,9 @@ Rank:1. Only air enemies, high quantity of them but moderated number of shooting
 ### Items
 |Image|Name|Rarity|
 |:----:|:----:|:----:|
-|![OrangePOW](https://user-images.githubusercontent.com/46872250/75630764-af05ef80-5bed-11ea-899c-cd49cfb13ae4.png)|Orange Power-Up|Orange Power-Ups|It drops when enemies are destroyed.|Common|
-|![BluePOW](https://user-images.githubusercontent.com/46872250/75630631-ce504d00-5bec-11ea-970a-ce8bee78334b.png)|Blue Power-Up|Blue Power-Ups|It drops when enemies are destroyed.|Uncommon|
-|![Mech](https://user-images.githubusercontent.com/46872250/75631073-1f157500-5bf0-11ea-8034-6cab5b7bae8c.png)|Mech|It drops by shooting to a certain area of the sky. (Usually above the last building)|
+|![OrangePOW](https://user-images.githubusercontent.com/46872250/75630764-af05ef80-5bed-11ea-899c-cd49cfb13ae4.png)|Orange Power-Up|Orange Power-Ups|Common|
+|![BluePOW](https://user-images.githubusercontent.com/46872250/75630631-ce504d00-5bec-11ea-970a-ce8bee78334b.png)|Blue Power-Up|Blue Power-Ups|Uncommon|
+|![Mech](https://user-images.githubusercontent.com/46872250/75631073-1f157500-5bf0-11ea-8034-6cab5b7bae8c.png)|Mech|Uncommon|
 |![Fuel-Tank](https://user-images.githubusercontent.com/46872250/75630922-db6e3b80-5bee-11ea-8940-c05e2874acec.png)|Fuel Tank|Rare|
 ### Buildings 
 There are no buildings on this level
