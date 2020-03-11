@@ -61,6 +61,8 @@ Ground Carrier:
 
 ![image](https://user-images.githubusercontent.com/59049900/75629609-b3c5a600-5be3-11ea-9dcc-121afeb85a24.png)
 
+[Return to Page Index](#page-index)
+
 ## FX
 |[Airplane sound](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/music/events/airplane.wav)|
 |-----------------------------------------------------------------------------------------------------------|
@@ -82,6 +84,8 @@ Ground Carrier:
 [Collision of the plane with objects](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/music/events/collisionswithobjects.wav)
 [Base in danger](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/music/events/dangerbase.wav)
 [You died](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/music/events/die.wav)
+
+[Return to Page Index](#page-index)
 
 ## Index
 * [General Analysis](https://github.com/Omicrxn/U.N.Squadron/wiki/General-Analysis)
