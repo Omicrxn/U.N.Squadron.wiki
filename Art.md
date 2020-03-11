@@ -36,108 +36,80 @@ Levels and enemies:
 [miniboss](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/squadronshet22.png)
 [Boss](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/landmobilearicraft.png)
 
-[Fourth level:](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/forestfortress.png)
-
+|_[Fourth level:](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/forestfortress.png)_|
+|-----------------------------------------------------------------------------------------------------------------------|
 Enemies:
-
 [tanks](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/squadronshet21.png)
-
 [planes](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/enemies%26objects.png)
-
 [missile tanks](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/squadronshet14.png)
-
 [turrets](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/squadronshet15.png)
-
 [Boss](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/squadronshet16.png)
 
-[Fifth Level:](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/level5.png)
-
+|_[Fifth Level:](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/level5.png)_|
+|--------------------------------------------------------------------------------------------------------------|
 Enemies:
-
 [planes](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/squadronshet15.png)
-
 [Boss](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/squadronshet20.png)
 
-[Sixth level:](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/level6.png)
-
+|_[Sixth level:](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/level6.png)_|
+|--------------------------------------------------------------------------------------------------------------|
 Enemies:
-
 [jet](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/squadronshet17.png)
-
 [Boss](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/squadronshet19.png)
 
-[Seventh level](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/level6.png)
-
+|_[Seventh level](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/level6.png)_|
+|---------------------------------------------------------------------------------------------------------------|
 Enemies:
-
 [planes and helicopters](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/lvl1enemies.png)
-
 [boats](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/squadronshet15.png)
-
 [Boss](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/battleshipminks.png)
 
-[Eighth level](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/level7.png)
-
+|_[Eighth level](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/level7.png)_|
+|--------------------------------------------------------------------------------------------------------------|
 [planes and helicopters](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/lvl1enemies.png)
-
 [turrets and mountains](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/squadronshet27.png)
-
 [Boss](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/squadronshet7.png)
 
-[Ninth level](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/Cave_SpriteSheet1.png)
-
+|_[Ninth level](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/Cave_SpriteSheet1.png)_|
+|------------------------------------------------------------------------------------------------------------------------|
 [jet](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/squadronshet17.png)
-
 [planes](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/enemies%26objects.png)
-
 [small turrets](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/squadronshet25.png)
-
 [turrets](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/squadronshet15.png)
-
 [Boss](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/squadronshet26.png)
 
-[Tenth level](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/level10.1.png)
-
+|_[Tenth level](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/level10.1.png)_|
+|----------------------------------------------------------------------------------------------------------------|
 Enemies:
-
 [mini guided turrets and harpoons](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/squadronshet29.png)
-
 [planes and helicopters](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/lvl1enemies.png)
-
 [missile tanks](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/squadronshet14.png)
-
 [turrets](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/squadronshet15.png)
-
 [tanks](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/squadronshet21.png)
-
 [Sub-Boss](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/squadronshet30.png)
-
 [Boss](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/squadronshet32.png)
 
 Explosions used in the game:
 
-[Explosions](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/explosions/explotions.png)
+|_[Explosions](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/explosions/explotions.png)_|
 
 HUD used during the level:
 
-[HUD](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/hud/HUD.png)
+|_[HUD](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/hud/HUD.png)_|
 
 Playable characters:
 
-[Icons of the characters](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/playable%20characters/SNES%20-%20UN%20Squadron%20-%20Character%20Icons.png)
-
+|[Icons of the characters](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/playable%20characters/SNES%20-%20UN%20Squadron%20-%20Character%20Icons.png)|
+|--------------------------------------------|
 [Ports used for the characters](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/playable%20characters/UNSquadronCharPorts.png)
-
 [Aircrafts of each character](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/playable%20characters/aircrafts.png)
-
 [Character selection](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/playable%20characters/choose%20character.png)
 
 Different targets when we select the area:
 
-[Target 1](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/playable%20characters/targer%20area%20selection%203.PNG)
-
+|[Target 1](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/playable%20characters/targer%20area%20selection%203.PNG)|
+|------|
 [Target 2](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/playable%20characters/target%20area%20selection%202.PNG)
-
 [Target 3](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/playable%20characters/target%20area%20selection.PNG)
 
 Menus of the game:
