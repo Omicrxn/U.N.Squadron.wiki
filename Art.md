@@ -1,6 +1,8 @@
 ## Page Index
 * [Mood Analysis](#Mood-Analysis)
+
 * [Sprites](#Sprites)
+
 * [Level Art](#Level-Art)
 
 ## Mood Analysis
