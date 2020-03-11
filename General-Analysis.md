@@ -26,11 +26,30 @@ The Japanese gaming magazine, Weekly Famitsu gave the Super Famicom (or SNES) ve
 
 ### Similar games
 From the competition, U.N. Squadron had to stand out between games like: 
-- R-Type by Irem (1987) released for arcade that was ported to consoles and PC.
-- Gradius (or Nemesis) by Konami (1985) released for arcade, NES and Playstation. 
-- Space Megaforce (or Super Aleste) by Compile (1992) released for SNES.
-- Steel Empire (or Koutetsu Teikoku) by Hot·B (1992) released for Sega Genesis and Mega Drive.
-- Aero Fighters (or Sonic Wings) by Video System (1992) released for arcade and SNES.
+- R-Type by Irem (1987) released for arcade that was ported to consoles and PC. It consists on a side-scrolling shoot'em up and the first from the R-Type series. The story is placed in the year 2163 where the player controls the spaceship to free humanity from the "Bydo" threat. 
+<p align="center">
+  <img width="800" height="400" src="https://user-images.githubusercontent.com/60881573/76446159-eb440780-63c6-11ea-844c-25fba111733b.jpg">
+</p>
+
+- Gradius (or Nemesis) by Konami (1985) released for arcade, NES and Playstation. It is a horizontally scrolling shoot'em up and the first from the Gradius series. About the gameplay, the user controls the "Vic Ciper", a future spaceship that has to survive enemy waves through the different levels. 
+<p align="center">
+  <img width="640" height="360" src="https://user-images.githubusercontent.com/60881573/76446992-34488b80-63c8-11ea-822b-68e9fd4dae9e.jpg">
+</p>
+
+- Space Megaforce (or Super Aleste) by Compile (1992) released for SNES. Its genre is vertically scrolling shoot'em up that is part of the Aleste series. In the game, the player controls a spaceship that has to destroy all enemies from a list of levels.
+<p align="center">
+  <img width="512" height="448" src="https://user-images.githubusercontent.com/60881573/76447438-f8fa8c80-63c8-11ea-8ec0-74297ebad334.png">
+</p>
+
+- Steel Empire (or Koutetsu Teikoku) by Hot·B (1992) released for Sega Genesis and Mega Drive. It is a shoot'em up where the player experiences an old-time war film which future happens in the Steel Age. There is a military dictatorship called "Motorhead" that enslaved the whole humanity but the only group of people that can save them is the "Republic of Silverhead".
+<p align="center">
+  <img width="640" height="360" src="https://user-images.githubusercontent.com/60881573/76447679-5c84ba00-63c9-11ea-8978-fe31b7bb648f.jpg">
+</p>
+
+- Aero Fighters (or Sonic Wings) by Video System (1992) released for arcade and SNES. It is a vertically scrolling shooter part of the Aero Fighters series and sucessor of the game Turbo Force. The gameplay consists on selecting a specific pilot from an army that has to destroy other country's militar bases.
+<p align="center">
+  <img width="640" height="360" src="https://user-images.githubusercontent.com/60881573/76451104-34985500-63cf-11ea-8b25-ff367ac4940c.jpg">
+</p>
 
 ## Technical Profile
 ### CPS 
