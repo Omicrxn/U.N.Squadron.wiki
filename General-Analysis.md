@@ -1,7 +1,7 @@
 ## Page Index
 * [History of the game](#History-of-the-game)
-* [The Game](#The-Game)
-  * [Similar games](#Similar-games)
+  * [The Game](#The-Game)
+* [Similar games](#Similar-games)
 * [Technical Profile](#Technical-Profile)
   * [CPS](#CPS)
   * [SNES](#Super-Nintendo-Entertainment-System)
