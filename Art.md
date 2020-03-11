@@ -92,10 +92,12 @@ Enemies:
 Explosions used in the game:
 
 |_[Explosions](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/explosions/explotions.png)_|
+|-----------------------------------------------------------------------------------------------------------------|
 
 HUD used during the level:
 
 |_[HUD](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/hud/HUD.png)_|
+|--------------------------------------------------------------------------------------------|
 
 Playable characters:
 
