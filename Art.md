@@ -22,8 +22,8 @@ Levels and enemies:
 
 |_[Second Level:](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/scenarios/ThunderStorm_SpriteSheet.png)_|
 |----------------------------------------------------------------------------------------------------------------|
-[Enemies](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/squadronshet9.png)
-
+|[Enemies](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/squadronshet9.png)|
+|------------------------------------------------------------------------------------------------------------|
 [Enemies and objects](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/enemies%26objects.png)
 
 [Boss](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/sprites/enemies/spirit.png)
