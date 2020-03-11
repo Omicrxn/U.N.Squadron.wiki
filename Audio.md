@@ -57,7 +57,26 @@ Ground Carrier:
 ![image](https://user-images.githubusercontent.com/59049900/75629609-b3c5a600-5be3-11ea-9dcc-121afeb85a24.png)
 
 ## FX
-There are lots of sounds for the various weapons and explosions, as well as a collision sound effect that almost makes you feel the impact. These effects are all in a file called [events](https://github.com/Omicrxn/U.N.Squadron/tree/master/Game/Assets/music/events).
+|[Airplane sound](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/music/events/airplane.wav)|
+|-----------------------------------------------------------------------------------------------------------|
+[Change of screen in game](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/music/events/changescreen.wav)
+[Choose options](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/music/events/chooseoption.wav)
+[Enemies' explosions](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/music/events/enemiesexplotion.wav)
+[Explosions of bombs](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/music/events/explotions.wav)
+[Game Over](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/music/events/gameover.wav)
+[Mission Clear](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/music/events/missionclear.wav)
+[Mission Completed](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/music/events/missioncomplete.ogg)
+[Earn money](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/music/events/moremoney.wav)
+[Not enough money](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/music/events/nomoney.wav)
+[Press pause](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/music/events/pause.wav)
+[Shooting](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/music/events/shoot.wav)
+[Press start](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/music/events/start.wav)
+[Thank you for playing](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/music/events/thankyouforplaying(youarecrazy).wav)
+[Turn around](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/music/events/turnaround.wav)
+[Weapon](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/music/events/weapon.wav)
+[Collision of the plane with objects](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/music/events/collisionswithobjects.wav)
+[Base in danger](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/music/events/dangerbase.wav)
+[You died](https://github.com/Omicrxn/U.N.Squadron/blob/master/Game/Assets/music/events/die.wav)
 
 ## Index
 * [General Analysis](https://github.com/Omicrxn/U.N.Squadron/wiki/General-Analysis)
