@@ -24,7 +24,7 @@ While at the moment Capcom was developing vertically scrolling shooters, U.N.Squ
 |Alejandro Ávila|Programmer and Management|[Omicrxn](https://github.com/Omicrxn)|
 |Bosco Barber|Programmer|[boscobarberesbert](https://github.com/boscobarberesbert)|
 |Carles López|Art & Design|[carlesli](https://github.com/carlesli)|
-|Yeray Tarifa|QA|[yeraytm](https://github.com/yeraytm)
+|Yeray Tarifa|QA|[yeraytm](https://github.com/yeraytm)|
 ## Index
 * [General Analysis](https://github.com/Omicrxn/U.N.Squadron/wiki/General-Analysis)
 * [Design](https://github.com/Omicrxn/U.N.Squadron/wiki/Design)
